@@ -221,6 +221,8 @@ tbody tr:last-child td{border-bottom:none}
 .legend .pick-dot{flex-shrink:0}
 .site-footer{margin-top:56px;padding-top:28px;border-top:1px solid var(--border-soft);font-size:14px;color:var(--stone)}
 .site-footer .visit-count{margin:0 0 10px;font-size:13px;color:var(--stone)}
+/* Text columns align left (the code header skips the pick-dot slot); badge and count columns are centred. */
+@media not all and (max-width:960px){#course-table th:first-child::before{content:"";display:inline-block;width:12px}#course-table :is(th,td):nth-child(n+5){text-align:center}#course-table .recall-index{align-items:center}}
 @media(max-width:1100px){#course-table th,#course-table td{padding-left:4px;padding-right:4px}}
 @media(max-width:960px){.page{padding:24px 22px 64px}.layout{display:block}.sidebar{display:none}.hero h1{font-size:30px}.course-hero h1,.prose h1{font-size:26px}.site-nav{margin-left:-8px}.site-nav a{padding:10px 8px}.chip{padding:10px 14px}.course-search{margin-left:0;max-width:none;flex:1 1 170px}.course-search input{font-size:16px;padding:9px 14px}
 /* Course table becomes one card per course; column names come from data-label. */
