@@ -15,12 +15,12 @@
   },
   "CS5222": {
     "tips": [
-      "必修。期末开卷约占七成，题型多与 Tutorial/Assignment 相近，考前过一遍并带打印 PPT 即可；无小组项目、无期中、无考勤。",
-      "教材为自顶向下计网，与本科谢希仁/408 侧重不同；作业多为课后题改写，勿直接抄答案，TA 给分较严。"
+      "必修。26 Fall 期末开卷约占七成，题量明显大于往年，约十一道大题；仅约一半题型接近 Tutorial/Assignment，且不能打印教材，其他资料不限页数。",
+      "平时约三成（三次作业、Wireshark、研究报告），无小组、无期中；有人反馈答题纸写在试题册空白处，勿误用分发的草稿纸。"
     ],
     "dropNoteIds": [],
     "dropCommentIds": [],
-    "note": "多源一致：开卷、tutorial 导向、无 group project。",
+    "note": "26 Fall 以 6b1dbbeb、6b2555ab 为准；旧学期 tutorial 占比更高的说法作历史参考。",
     "excerpts": {
       "677bb65b000000001b0013a4": "教材为《计算机网络：自顶向下》，与本科谢希仁/408 侧重不同。三个 Problem Set、一篇 Research Report、一次 Wireshark，难度不高。老师讲解清楚，有 Zoom。期末开卷可带打印 PPT。考题约七成类似 Tutorial/Assignment，题量不小。",
       "68345b41000000002100ef66": "授课教师 Man Hon Michael Cheung。内容基于计网教材，与本科计网重合度高。Tutorial 带练对期末帮助大，有线上课。无小组项目，仅较简单的 Wireshark。作业多为课后题改写，直接抄答案有被抓风险。期末完全开卷、覆盖课上内容，题量大。",
@@ -29,17 +29,214 @@
       "695cf7a800000000220313b8": "约 15% 三次作业、10% Wireshark、5% 研究报告、70% 开卷期末。Wireshark 指导书较细。期末题量该来源认为不多，九成以上为 tutorial/assignment 变形。无小组作业、不考勤。",
       "676793ee000000000b00d2b1": "必修。老师英语清晰，每节有 Zoom 回放。平时分约 30%（三次 assignment、research paper、Wireshark），期末 70% 开卷。有人几乎不去课、考前跟 tutorial 也能过，属速成个例。",
       "66bb33d10000000025030553": "成绩为 assignment 加 final。每章结束后有作业，另有 Wireshark 和网络技术调查报告。final 占比最大、题量较多。知识点较碎，需要听课。",
-      "677ca41c000000001703a42a": "三次 assignment 15%、research report 5%、Wireshark 10%、开卷期末 70%。assignment 来自自顶向下课后题，整份照抄可能零分。final 宜重点复习 tutorial。有人遇到十一个大题写不完，零基础压力大。"
-    }
+      "677ca41c000000001703a42a": "三次 assignment 15%、research report 5%、Wireshark 10%、开卷期末 70%。assignment 来自自顶向下课后题，整份照抄可能零分。final 宜重点复习 tutorial。有人遇到十一个大题写不完，零基础压力大。",
+      "6b1dbbeb000000000c00e7bb": "2026/27 Sem A：30% 平时 + 70% 开卷期末，不限页数但不能带教材。期末约十一道大题，题量大、范围广，仅约一半接近 Tutorial/Assignment；含 TCP、IP、Dijkstra、CSMA/CD、无线等。",
+      "6b2555ab000000002901302b": "26 Fall：30% 三次作业 + Wireshark + report，70% 开卷期末，无小组、有回放。今年期末题量偏大，内容来自 Tutorial 变体与 PPT 案例，含时延、Reno、IP 掩码与分片等。",
+      "6ad19468000000000a0241d6": "26 Fall 中期记录：计网对非科班偏难，有教科书习题、Tutorial 与作业；考核含 Wireshark、研究报告与期末。"
+    },
+    "gradeBreakdown": {
+      "homework": "30%",
+      "midterm": "无",
+      "final": "70%",
+      "group": "无",
+      "other": "含三次作业 15%、Wireshark 10%、研究报告 5%（26 Fall 单源）",
+      "note": "26 Fall 与多数旧帖一致为 30/70；旧帖拆分为 15/10/5/70。",
+      "confidence": "reported"
+    },
+    "examRecalls": [
+      {
+        "term": "26 Fall",
+        "summary": "开卷纸笔 2 小时，十一道左右大题，每道含若干小题，覆盖广、题量大。含 TCP（慢启动、丢包序号）、时延、拥塞 Reno、IP 掩码与分片、Dijkstra、CSMA/CD、GBN、无线等；仅部分题能在材料里找到高度相似题，不能带自顶向下教材。",
+        "url": "https://www.xiaohongshu.com/explore/6b1dbbeb000000000c00e7bb?xsec_token=ABK3s33NWVqMayb-if5zv714PXw4tctvrkqlvfCMSyX2s=",
+        "noteId": "6b1dbbeb000000000c00e7bb",
+        "academicYear": "2026/27 Sem A",
+        "detailLevel": "topics",
+        "questions": [
+          {
+            "prompt": "时延计算。另一来源还提到拥塞 Reno、IP 有类/无类掩码、拆分 IP 数据报后倒推。"
+          },
+          {
+            "prompt": "TCP：慢启动折线图。"
+          },
+          {
+            "prompt": "TCP：字节编号与丢包。"
+          },
+          {
+            "prompt": "文件分发。"
+          },
+          {
+            "prompt": "BitTorrent。"
+          },
+          {
+            "prompt": "Dijkstra 最短路径。"
+          },
+          {
+            "prompt": "交换机相关题。回忆未给出具体问法。"
+          },
+          {
+            "prompt": "IP 地址相关题。"
+          },
+          {
+            "prompt": "CSMA/CD。"
+          },
+          {
+            "prompt": "GBN。"
+          },
+          {
+            "prompt": "窗口利用率。"
+          },
+          {
+            "prompt": "IPv4。"
+          },
+          {
+            "prompt": "无线，回忆为最后一道。第七章另有一题，具体题干未给出。"
+          }
+        ]
+      },
+      {
+        "term": "25 Fall",
+        "summary": "开卷回忆，题目顺序不完全确定。多为计算与协议分析，部分题由 Tutorial 或更早试卷改数据。缺图、缺数值处按回忆保留，不补造条件。",
+        "url": "https://www.yuque.com/mjwade/brgxr1/ztpmkrffqppp3iac",
+        "questions": [
+          {
+            "prompt": "计算 propagation delay。考生不确定是否同时要求计算 transmission delay。"
+          },
+          {
+            "prompt": "Annie 用浏览器发邮件，Bob 使用类似 Outlook 的非网页客户端。两人互发邮件共经历 6 段传输，写出每一段使用的协议。考场图在回忆配图基础上有改动，每条箭头对应一段传输。",
+            "figure": {
+              "type": "svg",
+              "id": "cs5222-mail",
+              "caption": "回忆配图：浏览器客户端经 SMTP 到邮件服务器，再经 SMTP 到另一服务器，最后由 mail access protocol（如 POP/IMAP）交给非网页客户端。考试图在此基础上有改动，未按考场原图复原。"
+            }
+          },
+          {
+            "prompt": "Tutorial 1 第 1 题 (b) 的变形：Tutorial 给出了具体数值，考试改为求通用公式。"
+          },
+          {
+            "prompt": "Tutorial 3 第 3 题的变形：Tutorial 中的 8 个 small objects 改为 15 个。"
+          },
+          {
+            "prompt": "计算 TCP 报文按 16-bit word 划分后的 checksum。"
+          },
+          {
+            "prompt": "Tutorial 8 第 2 题的变形：datagram 由 1600 bytes 改为 2020 bytes，MTU 由 500 bytes 改为 820 bytes。问产生多少 fragments，以及每个 fragment 的大小与 offset。"
+          },
+          {
+            "prompt": "回忆写作「21Fall 的期末考试卷第 4 题」，未给出该题题干。"
+          },
+          {
+            "prompt": "子网划分：两个子网地址均为 192.168.23.1/x 形式。一个子网需容纳 46 台主机，另一个主机数考生未记清（可能约 84，且小于 128）。考生记得题干可能出现 continuous 和最少 IP 数量，但具体表述不确定，后半句曾由回忆者借助 AI 补写。求各子网 address block，并判断这些地址是私有还是公有。"
+          },
+          {
+            "prompt": "Dijkstra 最短路径：按给定表格逐步填写，并画出 shortest-path tree。",
+            "figure": {
+              "type": "table",
+              "caption": "回忆配图中的 Dijkstra 表。原图下方网络拓扑被截断，未补画缺失的边与节点。",
+              "headers": [
+                "Step",
+                "N'",
+                "D(t),p(t)",
+                "D(u),p(u)",
+                "D(v),p(v)",
+                "D(w),p(w)",
+                "D(y),p(y)",
+                "D(z),p(z)"
+              ],
+              "rows": [
+                [
+                  "0",
+                  "x",
+                  "∞",
+                  "∞",
+                  "3,x",
+                  "6,x",
+                  "6,x",
+                  "8,x"
+                ],
+                [
+                  "1",
+                  "xv",
+                  "7,v",
+                  "6,v",
+                  "",
+                  "6,x",
+                  "6,x",
+                  "8,x"
+                ],
+                [
+                  "2",
+                  "xvu",
+                  "7,v",
+                  "",
+                  "",
+                  "6,x",
+                  "6,x",
+                  "8,x"
+                ],
+                [
+                  "3",
+                  "xvuw",
+                  "7,v",
+                  "",
+                  "",
+                  "",
+                  "6,x",
+                  "8,x"
+                ],
+                [
+                  "4",
+                  "xvuwy",
+                  "7,v",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "8,x"
+                ],
+                [
+                  "5",
+                  "xvuwyt",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "8,x"
+                ],
+                [
+                  "6",
+                  "xvuwytz",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ]
+            },
+            "missing": "原回忆配图中的网络拓扑只露出一部分，节点与边无法完整复原。"
+          },
+          {
+            "prompt": "多节点接入效率题，接近更早试卷并改动：节点发送概率 p = 0.3；删去原 a 小问，新增一问——p 取何值时该 four-node system 的 efficiency 最高。"
+          },
+          {
+            "prompt": "计算 CRC：generator 为 4 bit，数据为 8 bit，求 remainder。可对照 Assignment 3 第 1 问的做法。"
+          }
+        ],
+        "academicYear": "2025/26 Sem A",
+        "detailLevel": "questions"
+      }
+    ]
   },
   "CS5351": {
     "tips": [
-      "必修，无考勤。本科有软件工程背景可尝试申请免修。",
-      "6–8 人大组 project 占比较高，组队比个人努力更影响体验；期中期末多为 case 简答题，期末一般可带 3 张 A4。"
+      "必修。26 Fall 课程重心转向 AI Agent 软件工程，大组 Project 负担重；Quiz 开卷，期末改为上机开卷（无网、禁自带设备），阅读量与题量都很大，与 25 Fall 手写卷体验不同。",
+      "有软工背景可申请免修；组队质量直接影响 Project，宜尽早开工。"
     ],
     "dropNoteIds": [],
     "dropCommentIds": [],
-    "note": "免修与大组项目、case 考试为多源重复信息。",
+    "note": "26 Fall 上机期末与 Agent 方向以 6b1dbbeb 为准；旧帖三张 A4 手写卷为以往学期。",
     "excerpts": {
       "68ab30eb000000001d034d6b": "必修。覆盖软件开发全周期，本科软工背景会觉得是旧课综合。tutorial 常有小组小活动。几乎无个人作业。有 project 与 research 两项小组任务。约 20% 开卷期中、10% research、30% project、40% 期末（可带 3 张 cheatsheet）。考试多为 case 简答。project 重流程应用，宜早点开始。",
       "68345b41000000002100ef66": "Ricky Chan 授课，有线上直播。上课形式丰富，口音较重，需自学。约 8 人项目，宜在开源上扩展并走软工流程（如 Jira），无需现场 presentation、需录视频。另有论文阅读需线下 presentation。无平时作业，有期中。期中期末都是大段简答。期中开卷甚至可带不联网设备，期末 3 页双面 cheatsheet。给分有人认为高。",
@@ -48,17 +245,89 @@
       "676793ee000000000b00d2b1": "分数由 group project、research paper、期中和期末构成。期中可带手机，期末三张 cheatsheet，全是主观题。research paper 有人觉得负担不重。",
       "6a0c17bd000000000702ea2c": "内容含 code review、debug 等。两次 quiz 多为场景题，合计约 20%。期末题量大，题型多在 quiz 出现过。group project 要求多，工作量偏大。",
       "677ca41c000000001703a42a": "约 quiz 20%、research 10%、group project 30%、期末 40%（三张正反 A4）。期中全开卷、可带电脑。Java 不熟会较吃力。",
-      "68c2dbe2000000001d00a87b": "内容杂。期中期末像软工场景加阅读理解。小组作业 6–8 人，组队质量影响大。选题宜靠近就业方向或复用已有经验。"
+      "68c2dbe2000000001d00a87b": "内容杂。期中期末像软工场景加阅读理解。小组作业 6–8 人，组队质量影响大。选题宜靠近就业方向或复用已有经验。",
+      "6b1dbbeb000000000c00e7bb": "2026/27 Sem A：平时 60%（含 Assignment、Quiz、Project）+ 期末 40%。Quiz 开卷；期末上机开卷、无网，画图另发 A4。内容偏 AI Agent 软件工程，大组 Project 很重，期末题量大。",
+      "6ad19468000000000a0241d6": "26 Fall 中期：含 assessment（作业与 Quiz）、大组 Project 与期末；覆盖需求、设计与实现，作业含 Agent 方向实践。"
     },
     "commentExcerpts": {
       "69f49b60000000002803ba2f": "想学开发流程可以上。两次 quiz、大型项目、给分偏低、考试难，是有人一学期最烦的课。本科有软工背景可考虑申请免修。",
       "69f1a70500000000270235bb": "也有人认为比本科软工轻松，本科时每一步都要自己网上找资料。"
+    },
+    "gradeBreakdown": {
+      "homework": "20%",
+      "midterm": "20%",
+      "final": "40%",
+      "group": "20%",
+      "other": "26 Fall：Assignment 20%（含 P1/P2 细分）、Quiz 20%、Project 20%；旧学期常见三张 A4 手写期末",
+      "note": "Quiz 在当学期充当期中考核；期末 26 Fall 为上机开卷。",
+      "confidence": "reported"
+    },
+    "examRecalls": [
+      {
+        "term": "26 Fall",
+        "summary": "上机开卷，无网，禁用自带电子设备，可带不限页打印材料；画图题另发 A4。阅读材料很长。回忆提到要在两小时内完成项目的需求分析与补充、架构图设计与分析、CI/CD 设计与改进、质量评估。未给出逐题原文。",
+        "url": "https://www.xiaohongshu.com/explore/6b1dbbeb000000000c00e7bb?xsec_token=ABK3s33NWVqMayb-if5zv714PXw4tctvrkqlvfCMSyX2s=",
+        "noteId": "6b1dbbeb000000000c00e7bb",
+        "academicYear": "2026/27 Sem A",
+        "detailLevel": "topics",
+        "questions": [
+          {
+            "prompt": "需求分析与补充。回忆者称第一个部分就花了一个多小时，阅读材料很长。"
+          },
+          {
+            "prompt": "架构图设计与分析。画图题另发 A4 答题纸。"
+          },
+          {
+            "prompt": "CI/CD 设计与改进。"
+          },
+          {
+            "prompt": "质量评估。"
+          }
+        ]
+      },
+      {
+        "term": "25 Fall",
+        "summary": "手写场景简答卷，共约 10 道大题。覆盖过程模型、技术债、需求、质量属性、设计原则、测试与调试、code review 流程和 MVC。与 26 Fall 上机开卷不是同一形态。",
+        "url": "https://www.yuque.com/mjwade/brgxr1/cql8bhiavtz5cfak",
+        "questions": [
+          "场景：项目持续错过截止日期，客户需求不断变化，且没有可交付的产品增量（原回忆写作 no product changing）。其一，说明为什么 incremental development 不适合处理该场景（约 4 分）。其二，指出可用何种软件过程方法，并说明该方法的哪些特性分别对应上述问题（约 6 分）。",
+          "场景：代码中存在大量 quick fix，团队尚未决定后续如何处理。分析该技术债的 4 个维度（约 4 分），并给出 3 种处理当前技术债的策略及解释（约 6 分）。",
+          "场景：客户需求很多，且彼此矛盾。分别说明如何处理需求过多，以及如何处理需求自相矛盾。",
+          "场景涉及向团队解释某一概念，并判断是否需要同时考虑全部质量属性（QA）及原因。考生另记得可能问到：为何不能把系统分解为子系统，并要求每个子系统都满足全部 QA。后半题干回忆不完整。",
+          "各举一个遵守和违反 Open-Closed Principle（OCP）的例子，可用代码、框图或文字说明。",
+          "给出一段写在 int main 中、用 if-else 统计字符串里字母/数字/其他字符个数的代码，数字计数存在翻倍错误。第 6 至 8 题共用这段代码。本题要求修改代码，使其同时满足封装、SRP、DIP、LSP 中的任意两项。",
+          "围绕 metamorphic testing：说明其特征；为上述程序写出一条 metamorphic relation；并判断 metamorphic testing 能否发现该代码中的缺陷。",
+          "对输入字符串 “CS5351 Software Debugging Semester A 2025/2026” 做 Delta debugging，将其最小化。题目给出 Actual Output 与 Expected Output。",
+          "给出课件中的 Modern Code Review 流程图，以及 Company A 的 5 条需求，大意包括：缺少对 last-minute commit 的单人审查；作者准备了 review material 但未用自动分析工具生成报告；评审意见经 Email、GitHub、电话等多渠道返回导致难以追踪；需由 team leader 做最终合并；评审人被过多请求淹没，需要能够拒绝请求。要求修改流程图，并说明 stakeholder actions；另一项作图要求考生未记住。可用框图替代原图。",
+          "MVC 架构改进。Model 周围有 persistent storage、redundancy、read data once 等说明，其余图示考生未记全。要求修改流程，以展示数据中的 k-top 元素，并说明 k-top 是对 data 某一子集排序后的前 k 个元素。"
+        ],
+        "academicYear": "2025/26 Sem A",
+        "detailLevel": "questions"
+      }
+    ],
+    "fieldOverrides": {
+      "examFormat": {
+        "value": "computer",
+        "label": "上机考",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "26 Fall 期末为上机开卷；旧学期多为手写开卷。"
+      },
+      "hasRecording": {
+        "value": "false",
+        "label": "无回放",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "26 Fall 该学期无授课回放。"
+      }
     }
   },
   "CS5481": {
     "tips": [
-      "必修。作业与小组项目给分较松，闭卷期末常考 SQL、B+ 树、正则；只看 review PPT 不够。无考勤。",
-      "老师语速偏慢、有录播的学期体验更好；可视化类选题容易扎堆，高分需额外投入。"
+      "必修。26 Fall 闭卷期末题量很大：前半概念陈述、后半应用；B+ 树与 SQL 手写常考，该届未考正则。作业与项目给分仍偏松。",
+      "老师语速慢；复习宜覆盖全部课件而不只 review PPT，含 LLM 与数据质量相关概念题。"
     ],
     "dropNoteIds": [
       "6a7729bb0000000005020799"
@@ -66,14 +335,206 @@
     "dropCommentIds": [
       "69624d1f000000000f029af9"
     ],
-    "note": "6a7729bb 摘录实为软工（八人项目/quiz/三张小抄），属串课。",
+    "note": "26 Fall 期末细节以 6b1dbbeb 为准。",
     "excerpts": {
       "67584bb70000000002016c6b": "内地老师，语速适中。内容含数据抓取、处理、可视化、一点大模型、B+/B 树、SQL/NoSQL、推荐系统等。tutorial 多为当堂编程。两次作业不难，小组项目可选老师题目，可视化类易划水。最后一节复习课过重点。有的学期有直播和录播。期末多为课上提过的内容。",
       "68345b41000000002100ef66": "Linqi Song 授课，发音易懂、语速慢。tutorial 提供可运行代码。有线上课。选题难度差大，多数组选数据可视化，该题分数往往一般。需线下 presentation。两次 assignment 含简答、计算和编程，给分很松。完全闭卷。复习 PPT 不能覆盖全部，可能含 tutorial/作业甚至默写代码。",
       "677ca41c000000001703a42a": "两次作业 30%、小组项目 30%、闭卷期末 40%。期末出现过正则、SQL、B+ 树、推荐系统。只看 review PPT 不够，宜过全部课件。",
       "676793ee000000000b00d2b1": "语速慢、能听懂。该来源学期无回放。平时为作业加 group project，作业给分高，项目约一周也能做完。闭卷，考前划重点但不完全。老师称不要空着会捞。B+ 树和简单 SQL 是常见考点。",
       "695c948d000000002102ad0b": "无 quiz，两作业给分高，小组项目，无期中，闭卷期末。口音清晰、语速慢。项目需全体线下 presentation。期末大题，宜重点复习 SQL、B+ 树、正则。",
-      "695cf7a800000000220313b8": "30% 两次作业、30% 小组项目（可自拟或选给定题，验收问题通常不深）、40% 闭卷期末约五道题。B 树、SQL、正则几乎必现，难度不超过平时作业。"
+      "695cf7a800000000220313b8": "30% 两次作业、30% 小组项目（可自拟或选给定题，验收问题通常不深）、40% 闭卷期末约五道题。B 树、SQL、正则几乎必现，难度不超过平时作业。",
+      "6b1dbbeb000000000c00e7bb": "2026/27 Sem A：HW 各 15%、小组 30%、闭卷期末 40%。期末题量大，概念+应用；B+ 树与 SQL 必练，该届未考正则。",
+      "6ad19468000000000a0241d6": "26 Fall 中期：作业、小组项目与期末；含数据清洗、B+ 树、SQL、正则表达式等，循序渐进但作业量不小。"
+    },
+    "gradeBreakdown": {
+      "homework": "30%",
+      "midterm": "无",
+      "final": "40%",
+      "group": "30%",
+      "other": "HW1/HW2 各 15%",
+      "note": "26 Fall 单源；与多数旧帖 30/30/40 一致。",
+      "confidence": "reported"
+    },
+    "examRecalls": [
+      {
+        "term": "26 Fall",
+        "summary": "闭卷纸笔 2 小时。概念题广（联邦学习、Centrality、爬取与质量、推荐、LLM、图表与 Prompt 等）；应用题含 B+ 树（非例题阶数设定）、手写 SQL、关系代数与 Min-Max、accuracy/precision、随机化回答估计等；该届未考正则。前半约 50 分概念陈述，后半约 50 分应用，小问多为三四分。",
+        "url": "https://www.xiaohongshu.com/explore/6b1dbbeb000000000c00e7bb?xsec_token=ABK3s33NWVqMayb-if5zv714PXw4tctvrkqlvfCMSyX2s=",
+        "noteId": "6b1dbbeb000000000c00e7bb",
+        "academicYear": "2026/27 Sem A",
+        "detailLevel": "topics",
+        "questions": [
+          {
+            "prompt": "联邦学习：给出示例，问具体 type。回忆者事后查对，认为可能是 Cross-Silo FL，此判断未经原卷核对。"
+          },
+          {
+            "prompt": "列举两个 Centrality 的类型并介绍。"
+          },
+          {
+            "prompt": "陈述 Crawling 和 Scraping 的区别。"
+          },
+          {
+            "prompt": "数据质量。"
+          },
+          {
+            "prompt": "推荐方法。"
+          },
+          {
+            "prompt": "若干 LLM 相关题。具体问法未记住。"
+          },
+          {
+            "prompt": "选择图表类型、写画图表的 Prompt，并亲手画出图表。"
+          },
+          {
+            "prompt": "列举并介绍一个聚类算法；回忆者提到描述 k-means 过程。"
+          },
+          {
+            "prompt": "其他概念题记不太清。"
+          },
+          {
+            "prompt": "B+ 树：手画树，多个小问。设定不同于例题，回忆写作「左 3 右 2」。原树图未给出。",
+            "missing": "原回忆未给出这棵 B+ 树的图或键值。"
+          },
+          {
+            "prompt": "SQL：手写代码，多个小问。题目下方提供常用语句的名称和顺序。"
+          },
+          {
+            "prompt": "关系代数：一小问，分数不多。具体式子未给出。"
+          },
+          {
+            "prompt": "计算 Min-Max。具体数据未给出。"
+          },
+          {
+            "prompt": "根据文字陈述计算 accuracy 和 precision，未给表格。具体数据未给出。"
+          },
+          {
+            "prompt": "随机化回答中的强制回答设计：给出说真话的比例、必须回答 True 的比例、必须回答 False 的比例（三者之和为 1），以及观测到回答为 True 的比例，反推真实比例。具体数值未给出。"
+          },
+          {
+            "prompt": "该届未考正则表达式，也未考分箱。"
+          }
+        ]
+      },
+      {
+        "term": "25 Fall",
+        "summary": "闭卷回忆，约五道大题，小题多为 3–4 分。覆盖数据概念、分箱与正则、B+ 树、SQL，以及图/异常检测与 LLM 相关简答。Q1 第 8 小题原回忆为空。",
+        "url": "https://www.yuque.com/mjwade/brgxr1/imdsnvn82h05urhk",
+        "questions": [
+          {
+            "prompt": "Q1（约 36 分）概念简答。每道小题基本上都是 3、4 分。"
+          },
+          {
+            "prompt": "区分 structured / unstructured / semi-structured data types，至少给出 1 个关键特征和 2 个例子（约 6 分）。"
+          },
+          {
+            "prompt": "什么是 web scraper，并给 2 个应用例子。原回忆写作 web scapar。"
+          },
+          {
+            "prompt": "给出 3 种 data transformation 方法。"
+          },
+          {
+            "prompt": "比较 bar chart 与 histogram，并各给一个适用场景。"
+          },
+          {
+            "prompt": "什么是 Matrix Factorization，它在推荐系统中的至少一项关键作用。"
+          },
+          {
+            "prompt": "处理 missing values 的方法，以及如何用 LLM 实现。"
+          },
+          {
+            "prompt": "描述一种 anomaly detection 方法。问法考生不完全确定。"
+          },
+          {
+            "prompt": "Q1 第 8 小题原回忆为空。",
+            "missing": "原回忆此处空白。"
+          },
+          {
+            "prompt": "说明 binning 的作用，并给出一种 bin 方法。"
+          },
+          {
+            "prompt": "对含 15 个整数的数组做 equal-frequency binning，分成 3 组，分别给出 bin means 与 bin boundaries 处理后的结果。边界情况包含分组后等于分割值的数据（约 3 分）。原数组未给出。",
+            "missing": "原回忆未给出这 15 个整数。"
+          },
+          {
+            "prompt": "正则：提取电话号码。"
+          },
+          {
+            "prompt": "正则：提取以 ing 结尾的单词。"
+          },
+          {
+            "prompt": "正则：提取 IPv4 地址。"
+          },
+          {
+            "prompt": "Q3 B+ 树（约 18 分）：给定一棵阶数为 4 的树。问叶节点至少应有多少 entries，内部节点至少应有多少指针；然后做插入，再基于插入后的树做删除。",
+            "missing": "原回忆未给出这棵 B+ 树的图或键值。"
+          },
+          {
+            "prompt": "Q4 SQL（约 18 分）。各小题通常要求 2–3 个排序键，升降序都可能出现。卷面提供关系代数写法、常用 SQL 关键字和 IF 函数。",
+            "figure": {
+              "type": "schema",
+              "caption": "回忆给出的表结构，未给出具体行数据。",
+              "tables": [
+                {
+                  "name": "Players",
+                  "columns": [
+                    "player_id",
+                    "name",
+                    "mask"
+                  ]
+                },
+                {
+                  "name": "Grades",
+                  "columns": [
+                    "Grade（A–F）",
+                    "min_mask",
+                    "max_mask"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "prompt": "列出 mask ≥ 75 的 player_id, name, mask。"
+          },
+          {
+            "prompt": "列出所有 player 的 player_id, name, grade。"
+          },
+          {
+            "prompt": "列出等级为 A 或 B 的 player_id, name, mask。"
+          },
+          {
+            "prompt": "列出所有 player 的 name, mask, grade；当 grade 为 F 时 name 显示为 REMEDIAL（约 6 分）。"
+          },
+          {
+            "prompt": "Q5（约 16 分）：如何表示题目中的网络（约 2 分）。原网络图未给出。",
+            "missing": "原回忆未给出该网络图。"
+          },
+          {
+            "prompt": "写出 adjacency matrix（约 3 分）。"
+          },
+          {
+            "prompt": "说明 LLM 如何利用时间、地点与文本语义，比传统统计或聚类方法更好地检测异常（约 4 分）。"
+          },
+          {
+            "prompt": "若数据集没有异常标签，应选 supervised / semi-supervised / unsupervised 中的哪一类，并简述步骤（约 4 分）。"
+          },
+          {
+            "prompt": "最后一小题考生只记得与 random choice 有关（约 3 分）。"
+          }
+        ],
+        "academicYear": "2025/26 Sem A",
+        "detailLevel": "questions"
+      }
+    ],
+    "fieldOverrides": {
+      "hasRecording": {
+        "value": "false",
+        "label": "无回放",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "26 Fall 该学期无授课回放。"
+      }
     }
   },
   "CS5487": {
@@ -105,7 +566,17 @@
       "67591a470000000007016316": "体系接近 PRML / B 站白板推导，关键是熟悉解题套路。",
       "6758e9af0000000007001dfe": "录播有时下不了。有人用 B 站白板机器学习课作补充，覆盖面可能更广。",
       "675c04a5000000000e00d00f": "即使题目在 cheatsheet 上，时间紧也可能抄不完。"
-    }
+    },
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
   },
   "CS6493": {
     "tips": [
@@ -128,7 +599,17 @@
     },
     "commentExcerpts": {
       "6821ee1f000000000b014148": "有人复习时觉得会很难，实际给分/试卷比预期宽松。"
-    }
+    },
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
   },
   "CS5296": {
     "tips": [
@@ -146,7 +627,17 @@
       "6a0f2914000000003501f1b4": "作业三次，鼓捣 AWS，难度不大。论文阅读两次。project 可选偏业务主题，一天也能交，但分数会低。考试开卷、题非常多。",
       "6a0bd76e000000003700f86f": "无 quiz。三作业、两 paper review、一小组项目。无期中，期末全开卷。作业偏多。期末内容与计算都多，两小时常写不完，即使打印全部 PPT 也未必找得到。",
       "669e38ab0000000027018fc3": "Weifa Liang 授课。内容含 Linux 与云计算基本原理。作业难度一般，考试难，给分一般。"
-    }
+    },
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
   },
   "CS5489": {
     "tips": [
@@ -170,7 +661,17 @@
     },
     "commentExcerpts": {
       "681a17a6000000000b0174a8": "tutorial、assignment、project 工作量都大。不做这些练习则很难学懂。"
-    }
+    },
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
   },
   "CS5293": {
     "tips": [
@@ -191,7 +692,17 @@
     },
     "commentExcerpts": {
       "695bacc6000000001702ff5c": "作业量大，实验报告长，网上能找到对应 seedlab 材料。有信安背景则考试相对好过、给分尚可。只完成实验流程、不理解代码，考试代码题会吃亏。"
-    }
+    },
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
   },
   "CS6290": {
     "tips": [
@@ -218,7 +729,17 @@
     },
     "commentExcerpts": {
       "66d93f2d0000000020021f2c": "相对其他课压力不大，给分有人觉得高于预期。"
-    }
+    },
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
   },
   "CS5188": {
     "tips": [
@@ -236,23 +757,89 @@
       "6a016b410000000035021175": "口音较清晰。考试多为概念题、无计算。项目有技术门槛，尤其建模。有人提到常规交互可在公开蓝图站点查找参考，但仍需自己集成。",
       "6a0c2c9d0000000006033f16": "香港本地口音，有人听不太懂。无平时作业，1–3 人 project 加期中期末，均为闭卷。无 UE5 基础则项目很耗时。期中为选择加概念，期末为选择、简答加综合，都出在 PPT 里，但需记忆的内容很多。"
     },
-    "commentExcerpts": {}
+    "commentExcerpts": {},
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
   },
   "CS6382": {
     "tips": [
-      "前半算法、后半博弈论；作业偏证明、期中很难，无基础会很吃力。",
-      "期末开卷且常有送分计算题，通过不难，想学懂仍需预习和课堂跟进。"
+      "26 Fall 考试侧重博弈论；期中闭卷、期末可带一张单面手写 A4。前几道常来自作业/tutorial 套路，压轴证明难。",
+      "算法作业对基础弱的人很吃力；开卷单词表类材料复习性价比高。"
     ],
     "dropNoteIds": [],
     "dropCommentIds": [],
-    "note": "去掉「笨笨折磨」等情绪，保留难度结构。",
+    "note": "26 Fall 以 6b1dbbeb 与 6b2735b9 期末回忆为准。",
     "excerpts": {
       "677bef1a000000001800eca7": "有期中 quiz，期末开卷。宜有算法和博弈论基础。三次 assignment 题量小但难度递增。期中只考算法、很难，有学期均分不到 50。期末常有较易计算题、一道可尝试的证明、一道很难的压轴。课上爱互动但不点名，预习更容易跟上。",
-      "6a0be10c00000000350215c2": "前半算法、后半博弈论，作业难度递增。课堂互动多，回答问题可能有 bonus。考试有送分题，通过不难。英文阅读差会在试卷上吃亏。本科算法弱会很吃力。"
+      "6a0be10c00000000350215c2": "前半算法、后半博弈论，作业难度递增。课堂互动多，回答问题可能有 bonus。考试有送分题，通过不难。英文阅读差会在试卷上吃亏。本科算法弱会很吃力。",
+      "6b1dbbeb000000000c00e7bb": "26 Fall：In-class 10%、两次 Assignment 各 5%、Quiz 20%、期末 60%。期中闭卷、期末单面手写 A4；该届期末偏博弈论，套路题+难题组合。",
+      "6b2735b9000000000a03fa99": "26 Fall 期末回忆：Shapley/Core、Hedonic、VCG、选址市场新题与 MMS；非原卷，细节或有出入。"
     },
     "commentExcerpts": {
       "68a68db00000000030015c5b": "前半算法、后半博弈论。作业证明题偏难。考试有难有易，通过相对容易。老师英文清楚，课上互动多。"
-    }
+    },
+    "gradeBreakdown": {
+      "homework": "20%",
+      "midterm": "20%",
+      "final": "60%",
+      "group": "无",
+      "other": "In-class 10%（可 +5% bonus）；Assignment 2×5%",
+      "note": "26 Fall 单源拆分；期中按 Quiz 计入。",
+      "confidence": "reported"
+    },
+    "examRecalls": [
+      {
+        "term": "26 Fall",
+        "summary": "单面手写 A4 半开卷。五道大题各 20 分：单调性/Shapley/Core、Hedonic envy 小例、VCG 咖啡蛋糕、选址与市场新题（Nash 与 subconvex）、MMS 分配算法设计。前三道偏套路，后两道费时。回忆可能有记忆或概念理解偏差。",
+        "url": "https://www.xiaohongshu.com/explore/6b2735b9000000000a03fa99?xsec_token=ABmNF6cSKqUpWMV1rWx87pXashoZny2MSbhXItMOhBwG4=",
+        "noteId": "6b2735b9000000000a03fa99",
+        "academicYear": "2026/27 Sem A",
+        "detailLevel": "questions",
+        "questions": [
+          {
+            "prompt": "经典的单调、超可加、Shapley、Core。Core 部分回忆为只判断 Shapley 在不在 Core 里，没有要求算出所有 Core。具体博弈数值未给出。",
+            "missing": "原回忆未给出该题的具体数值或联盟函数。"
+          },
+          {
+            "prompt": "Hedonic。定义和见过的题略有区别：在严格大于之外，还引入等于、大于等于。以及三个 envy 概念。几道小题都是三个人互相嫉妒的小例子。",
+            "options": [
+              "a 严格嫉妒 b，想替代 b 进入 b 的家庭。",
+              "在第一条的基础上，b 的家人也都能接受这个替身变化（大于等于）。",
+              "在第一条的基础上，b 的家人也都更喜欢这个替身变化（严格大于）。"
+            ],
+            "missing": "原回忆未给出具体三人例子的偏好表。"
+          },
+          {
+            "prompt": "经典 VCG，三人抢咖啡和蛋糕。算要付的钱：如果我退出后别人拿到多少，与我未退出时别人拿到多少，这两个差价。第二小题：为什么会有人不满意——预算明明比实际其他两人付的总价更高，却什么也没得到。回忆称与期中和作业同类，只改了数字。",
+            "missing": "原回忆未给出咖啡、蛋糕与三人估值/预算的具体数字。"
+          },
+          {
+            "prompt": "选址与市场新概念题。图为三列：N 人、L 地点、M 市场。每个人 i 连接若干地点 l，每个市场 j 连接若干地点 l。地点 l 到市场 j 的边有 cost c_lj，未连边视为正无穷。每个市场 j 有 value v_j。人可以到地点给市场提供服务。分配方案 s = {s1, …, sn}，T 为被选中的地点集合。市场由 charge 最少的人占据；若多人相同则随机选一个。payoff 等于 charge 减去 cost。第一小问的竞争设定：市场 j 愿意被 charge 的金额为 min{value_j, 第二小的 cost_lj}（对所有属于 T 的 l）。第一小问给了数字例子，要求计算 pure Nash 均衡并证明。",
+            "figure": {
+              "type": "svg",
+              "id": "cs6382-q4",
+              "caption": "按考后回忆重绘，非原卷。图中 ℓ1 到 M1 的 cost 标为 2，ℓ2 到 M2 的 cost 标为 3；回忆注明这两个数值待核对。未连线的 cost 为正无穷。"
+            }
+          },
+          {
+            "prompt": "第四题第二小问：charge 表达式改为 min{value_j, 最小的 cost_lj}（对所有属于 T 的 l）。社会福利函数 W = Σ(v_j − charge_j)，W 只和 T 相关。要求证明 W 对于 T 满足 subconvex。题目给出的定义：若 T 是 S 的子集，另有不属于 S 的 u，则 f(T ∪ {u}) − f(T) ≥ f(S ∪ {u}) − f(S)。",
+            "note": "回忆者的做法是把 u 分三类讨论：给两个 min 都没带来改变、只给一个带来改变、给两个都带来改变。此为考生自述，不是官方解答。"
+          },
+          {
+            "prompt": "MMS，两个小问，都要求设计多项式时间分配算法并说明。n 个人，m 个不可分割资源，多对一。x = {x1, …, xm} 表示每个资源的人数，总和为 n。人 i 若选资源 j，价值为 v_i(j, x_j)，且单调不增：v_i(j, x_j + 1) ≤ v_i(j, x_j)。第一小问：对特定的 i，用什么算法分配 x，使 i 的 MMS 大于等于阈值 t。第二小问：已知每个人的 MMS，用什么算法分配 x，使每个人无论属于哪一个资源，都至少拿到自己的 MMS。",
+            "note": "小问表述来自考生回忆，用了「应该是」。"
+          }
+        ]
+      }
+    ]
   },
   "CS6487": {
     "tips": [
@@ -263,21 +850,59 @@
     "dropCommentIds": [],
     "excerpts": {
       "6a0f8368000000003700faf0": "约 20% 期中、20% 演讲、30% 项目、30% 期末。内容硬核：Transformer、多目标优化、图机器学习、凸优化等。项目多为某一领域文献综述，演讲老师不太追问。期中覆盖面广、深度一般。期末难：约 40 分选择、60 分综合，优化数学题有人完全下不了笔。单源提到全班觉得难、仍有人拿到 B-。"
-    }
+    },
+    "gradeBreakdown": {
+      "homework": "无",
+      "midterm": "20%",
+      "final": "30%",
+      "group": "30%",
+      "other": "演讲约 20%",
+      "note": "单源给出期中 20%、演讲 20%、项目 30%、期末 30%。",
+      "confidence": "reported"
+    },
+    "examRecalls": []
   },
   "CS6520": {
     "tips": [
-      "6 学分、跨两学期的小毕设，要求有实验、最好有一点创新，不能拿 Guided Study 旧内容充数。",
-      "可从学院题目列表或直接找老师；多数老师不刁难，完全划水难拿 A。"
+      "CS6520 是学生主导的 6 学分学术项目，需自己做文献、设计、实现、实验和报告展示。",
+      "它与 CS6521 / CS6538 / EC6001 互斥；若做过 Guided Study，不能把旧内容直接拿来充数。"
     ],
     "dropNoteIds": [],
     "dropCommentIds": [],
     "excerpts": {
       "66c2b41e0000000025031b7f": "6 学分、跨两学期，接近小毕设。Guided Study 为 3 学分、一学期，偏调研。Project 要求有实验、最好有创新。若 Sem A 做过 GS，后续 Project 不能拿旧内容充数。题目可从学院列表选或直接找老师。多数老师不刁难。完全划水难拿 A，B- 也少见。"
+    },
+    "gradeBreakdown": {
+      "homework": "无",
+      "midterm": "无",
+      "final": "无",
+      "group": "无",
+      "other": "项目报告与展示，具体比例以导师和课程大纲为准",
+      "note": "无笔试期末；社区未给出统一百分比。",
+      "confidence": "unknown"
+    },
+    "examRecalls": [],
+    "officialNotes": [
+      "按 AY2026-27 实习课指引的对照说明：CS6520 是学术、研究导向课程，学生在导师指导下独立完成项目，包括文献综述、系统设计、实现、实验、分析和报告，并以期末报告与展示收尾。",
+      "CS6520 与 CS6521、CS6538、EC6001 互斥，整个修业期间只能选其中一门。",
+      "社区经验提到，近年 Project 对 GPA 更严：有说法称 3.3 以上较容易获批，3.0–3.3 需额外审批。具体以当学期系里通知为准。"
+    ],
+    "fieldOverrides": {
+      "examFormat": {
+        "value": "project",
+        "label": "项目考核",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "以项目报告和展示考核。"
+      }
     }
   },
   "CS6521": {
-    "tips": [],
+    "tips": [
+      "6 学分、跨 Year 2 两个学期；可做外部实习，或做导师发起的研究助理式项目。须先获批再开始。",
+      "与 CS6520 / CS6538 互斥。2026 cohort 须在 2027-01-10 前提交选课意向，2027-04-23 前提交实习证明。"
+    ],
     "dropNoteIds": [
       "6a705e7f0000000024027251"
     ],
@@ -285,12 +910,57 @@
       "6a706b9f000000001500436d",
       "6a70937a00000000090140c1"
     ],
-    "note": "现有帖是选课犹豫提问，不是评价。"
+    "note": "现有帖是选课犹豫提问，不是评价。",
+    "gradeBreakdown": {
+      "homework": "无",
+      "midterm": "无",
+      "final": "无",
+      "group": "无",
+      "other": "Pass/Fail；报告与校内、企业导师评价",
+      "note": "依据 AY2026-27 CS6538 & CS6521 实习课指引。",
+      "confidence": "reported"
+    },
+    "examRecalls": [],
+    "officialNotes": [
+      "资格：全日制 MSCS；已修满至少 21 学分且完成三门必修 CS5222、CS5351、CS5481；此前未修 CS6520、CS6521、CS6538 或 EC6001。上述 Project / Internship 课程互斥，整个学位期间只能选一门。指引写明面向 2026 cohort。",
+      "成绩模式为 Pass/Fail。考核可包括报告与校内、企业导师评价。成绩于 Year 2 Semester B 结束时公布。",
+      "实习须为全职（约每周 40 小时），兼职不被接受；工作内容须与 Computer Science 或 IT 相关。学生需自行落实实习，学院可能提供雇主信息。实习地点可在香港境内或境外。",
+      "原则上只接受现场实习，远程或混合需特别批准。本人或家庭拥有的公司不能作为实习单位。",
+      "不能自行在系统里加选。须先把材料发到 csmscs@cityu.edu.hk，经实习协调人按个案批准后，由系里安排注册。未经批准就开始的实习可能不被承认。若实习未获批准，需在 Year 1 Summer Term 和/或 Year 2 补修课程以凑足毕业学分。",
+      "正式实习信须写明公司名称、岗位与职责、实习期限、每周工时，以及企业导师邮箱。学习计划须列出毕业前各学期拟修课程和预计毕业时间。逾期材料不受理。",
+      "也可改做导师指导的研究项目，但须与已修 Guided Study 区分，并提交系里规定、由导师和学生签署的确认信。",
+      "CS6521 为 6 学分，开设于 Year 2 的 Semester A 和 B。实习须完全落在 2027 年 9 月至 2028 年 4 月，时长 180 至 210 个日历日。",
+      "可拆到两家公司，但合计仍须 180–210 天、都在上述窗口内，并在 2027-04-23 前提交两份正式证明。不能提前到 2027 年 8 月开始，也不能延到 2028 年 5 月结束。",
+      "2026 cohort：2027-01-10 前提交选课意向和学习计划做预审；2027-04-23 前提交正式实习信。预审通过不等于最终批准。",
+      "修读 CS6521 意味着 Year 1 少修 6 学分，正常学制改为 2 年，最长 3 年。Year 2 Semester A 需按学校安排缴纳 6 学分学费；非本地学生须自行办理签证延期。实习期不得超出学生签证有效期。",
+      "若不及格，可在 Year 2 Summer Term 补修课程以凑足学分和 CGPA。",
+      "若走研究项目路径：题目须由导师发起，学生角色接近 Research Assistant，而不是像 CS6520 那样独立定义并主导课题。"
+    ],
+    "fieldOverrides": {
+      "examFormat": {
+        "value": "pass_fail",
+        "label": "Pass/Fail",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "无笔试期末。",
+        "official": true
+      },
+      "workload": {
+        "value": "heavy",
+        "label": "繁重",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "全职实习约每周 40 小时，持续 180–210 天。",
+        "official": true
+      }
+    }
   },
   "CS6537": {
     "tips": [
-      "自选题目跟导师做小研究再汇报；体验几乎完全取决于导师风格（放养或每周组会）。",
-      "选题最好是自己有兴趣的，否则写报告会很耗。"
+      "信息安全方向 Guided Study：无笔试，按报告和展示给分；体验仍很依赖导师是放养还是定期组会。",
+      "AY2026-27 指引要求 CGPA 达标、自寻导师；只做文献综述最高 B+。"
     ],
     "dropNoteIds": [
       "692ff3710000000019026fb6"
@@ -298,6 +968,56 @@
     "dropCommentIds": [],
     "excerpts": {
       "6a0be1210000000035024644": "自选题目找导师做小研究，最后汇报。选题最好是自己有兴趣的，否则写报告很耗。导师风格差很大：有放养、也有每周组会。给分总体上可以。"
+    },
+    "gradeBreakdown": {
+      "homework": "无",
+      "midterm": "无",
+      "final": "无",
+      "group": "无",
+      "other": "Proposal 5% + 进度管理 5% + 中期报告 10% + 期末报告 60%（质量 20% + 技术 40%）+ 展示 20%",
+      "note": "依据 AY2026-27 Guided Study 学生指引；无笔试期末。",
+      "confidence": "reported"
+    },
+    "examRecalls": [],
+    "officialNotes": [
+      "Guided Study 是一学期的项目型课程，可单独修读，也可作为后续 Project 的准备。学生按兴趣自拟题目，并与导师讨论范围和可行性。",
+      "须自行联系研究方向匹配的导师。建议同一导师同时指导的 Guided Study / Project 学生不超过 6 人。",
+      "选课资格：CGPA 达到 3.30 或以上方可修读；CGPA 低于 3.00 不能选修。3.00 至 3.29 如何处理，这份指引没有单独写明。",
+      "是否需要实现取决于题目，须与导师确认交付物。部分题目可做初步实验，理论或分析型题目也可以只做研究。",
+      "考核：选题 0%；一页 Proposal 5%；进度管理 5%；中期报告约 10–15 页，占 10%；期末报告约 30 页（不含代码），报告质量 20% + 技术含量 40%；展示 20%。展示约 15 分钟，另加 3–5 分钟问答，导师与 Second Reader 参加，可通过 Zoom。",
+      "仅做文献综述的 Guided Study 最高 B+；要拿到 A 或 A+，需要有较强的创新部分。期末报告与中期报告重叠不得超过 50%。Turnitin 相似度超过 25% 可能被重罚。迟交每天扣该次考核满分的 20%。",
+      "可使用生成式 AI，但必须声明和引用；只做语言润色也要写明。报告用 Times New Roman 12 pt、单倍行距、页边距 2.54 cm，封面含姓名、学号、题目和导师姓名。",
+      "AY2026-27 Semester B：选题 2027-01-12，Proposal 2027-01-26，中期报告 2027-03-09，期末报告 2027-04-13，展示 2027-04-19 至 04-23。Summer Term：选题 2027-06-01，Proposal 2027-06-08，中期报告 2027-06-29，期末报告 2027-07-20，展示 2027-07-26 至 07-30。",
+      "选题阶段需把题目、学生信息、导师姓名及导师同意邮件发给课程协调人 Prof. HOU Junhui（jh.hou@cityu.edu.hk），并抄送 Ms LEE Kitson（kitson.lee@cityu.edu.hk）。"
+    ],
+    "fieldOverrides": {
+      "examFormat": {
+        "value": "none",
+        "label": "无笔试",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "按报告与展示考核，无笔试期末。",
+        "official": true
+      },
+      "attendance": {
+        "value": "not_strict",
+        "label": "考勤松",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "无常规课堂考勤，但需参加展示。",
+        "official": true
+      },
+      "hasRecording": {
+        "value": "false",
+        "label": "无回放",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "项目型课程，无常规授课回放。",
+        "official": true
+      }
     }
   },
   "CS5491": {
@@ -324,12 +1044,22 @@
     },
     "commentExcerpts": {
       "6840f9990000000003037a8e": "考试和课堂内容不含编程。编程主要在组队项目里。"
-    }
+    },
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
   },
   "CS5187": {
     "tips": [
-      "传统 CV，老师讲课口碑很好；作业对零基础会有点折腾，考试很少卡后半段很难的内容。",
-      "project 会给选题参考；认真听课的人普遍觉得考试好应对。"
+      "传统 CV，口碑稳定；26 Fall 期末题量相对不大，前 50 分选择/判断、后 50 分计算大题。",
+      "作业对零基础略费劲；个人 project，无线下 pre。"
     ],
     "dropNoteIds": [
       "6a68c369000000000401d020",
@@ -342,8 +1072,260 @@
       "6a7729bb0000000005020799": "吴老师讲课口碑好，课程难度不高。两次作业加单人 project，都不必做 presentation。期末完全开卷。有人提到第一次作业对电脑性能要求略高。",
       "677ca41c000000001703a42a": "成绩构成约为两次作业 30%、个人 project 20%、开卷期末 50%。考试为选择题加大题。最后一节复习课较重要。project 题目自拟。有人转述老师很少给 B 以下。",
       "695c948d000000002102ad0b": "无 quiz，两次作业给分高，个人项目给分中等，无期中，期末全开卷。最后一次课有复习 PPT，按复习材料对照平时课件复习即可。",
-      "676793ee000000000b00d2b1": "平时分为两次 assignment 和一个单人 project。有人认为主观题偏送分，几乎不去上课、考前短时复习也能过。该说法偏速成个例，请对照其他来源。"
-    }
+      "676793ee000000000b00d2b1": "平时分为两次 assignment 和一个单人 project。有人认为主观题偏送分，几乎不去上课、考前短时复习也能过。该说法偏速成个例，请对照其他来源。",
+      "6b1dbbeb000000000c00e7bb": "26 Fall：作业 30%、个人 Project 20%、开卷期末 50%。期末 10 道选择+几道简单计算，题量相对小；选择仍有一定区分度。",
+      "6b2734f4000000000f0283f3": "26 Fall 期末回忆：50 分选择与 50 分大题，覆盖卷积、pooling、平移估计与 Harris 等。"
+    },
+    "gradeBreakdown": {
+      "homework": "30%",
+      "midterm": "无",
+      "final": "50%",
+      "group": "无",
+      "other": "个人 Project 20%",
+      "note": "26 Fall 依据期末回忆帖；旧帖多源为 30/20/50。",
+      "confidence": "reported"
+    },
+    "examRecalls": [
+      {
+        "term": "26 Fall",
+        "summary": "开卷纸笔 2 小时。10 道不定项选择/判断（仿射、光流、特征、锐化、边缘、CNN pooling、Harris、相机参数、SIFT、插值）+ 4 道计算（卷积、pooling、平移最小二乘、Harris 窗口变大影响）。题面措辞与选项顺序按考后回忆整理。",
+        "url": "https://www.xiaohongshu.com/explore/6b2734f4000000000f0283f3?xsec_token=ABmNF6cSKqUpWMV1rWx87pXRlRBeFaxI4GnwcfME1y_CI=",
+        "noteId": "6b2734f4000000000f0283f3",
+        "academicYear": "2026/27 Sem A",
+        "detailLevel": "questions",
+        "questions": [
+          {
+            "prompt": "affine transformation（回忆标注选 TRUE）。",
+            "options": [
+              "A. rotating a camera → new image can be obtained by affine of previous image",
+              "B. translating …",
+              "C. zooming-in …",
+              "D. None above"
+            ],
+            "note": "B、C 选项后半句回忆未写全。"
+          },
+          {
+            "prompt": "L-K 方程（光流）需要的最小像素数。选项为 1 / 2 / 3 / 4。"
+          },
+          {
+            "prompt": "什么算 image 的 feature。",
+            "options": [
+              "角点",
+              "Blob",
+              "Bag-of-words representation",
+              "Color"
+            ]
+          },
+          {
+            "prompt": "回忆标题写作 shaping（回忆标注选 TRUE）。选项内容是 sharpening。",
+            "options": [
+              "A. to high-frequency details 可以 sharpen",
+              "B. linear filter 可以 achieve",
+              "C. mean filter can",
+              "D. Subtracting a blurry version of the image from the original image can"
+            ],
+            "note": "回忆备注：这题也可能记反了，原题或许是「选 NOT true」。两种问法答案相反。"
+          },
+          {
+            "prompt": "edge detection（回忆标注选 NOT true）。",
+            "options": [
+              "A. LoG filter cannot",
+              "B. Image gradient can",
+              "C. Canny is based on 2 阶 Gaussian",
+              "D. Filter banks can help"
+            ]
+          },
+          {
+            "prompt": "Max pooling in CNN（回忆标注选 NOT true）。",
+            "options": [
+              "A. 它 blurs 图",
+              "B. less sensitive to scaling",
+              "C. helps increase effective size of the receptive field",
+              "D. helps reduce feature size"
+            ]
+          },
+          {
+            "prompt": "Harris：λ1 ≤ λ2，threshold t（回忆标注选 not appropriate for 角点 detection）。",
+            "options": [
+              "A. λ2 < t",
+              "B. λ1λ2 / (λ1 + λ2) < t",
+              "C. λ1 < t",
+              "D. λ2 > t"
+            ]
+          },
+          {
+            "prompt": "上采样 by a factor of 8 per dimension，哪个相机参数会 change。",
+            "options": [
+              "A. cx & cy",
+              "B. k & l",
+              "C. Rotation angle",
+              "D. F",
+              "E. None above"
+            ],
+            "note": "回忆备注：原题在 B 选项后有括号，解释 k 与 l 为大意是每个单位长度对应多少像素，即 pixels per unit length。"
+          },
+          {
+            "prompt": "SIFT（回忆标注选 TRUE）。",
+            "options": [
+              "A. 它 rotation invariant",
+              "B. Cannot run in real-time",
+              "C. robust against changes in camera pose",
+              "D. 不能 cope with significant changes in lighting conditions"
+            ]
+          },
+          {
+            "prompt": "image interpolation（回忆标注选 NOT require）。",
+            "options": [
+              "A. Backward warping",
+              "B. L-K 光流",
+              "C. Harris",
+              "D. up-sampling"
+            ]
+          },
+          {
+            "prompt": "计算卷积：5×5 图像，卷积核 k 如下。回忆说明第 11 题是填中间 3×3。",
+            "figure": {
+              "type": "matrices",
+              "caption": "按考后回忆重排的卷积核与输入图像。",
+              "items": [
+                {
+                  "label": "卷积核 k = 1/8 ×",
+                  "rows": [
+                    [
+                      "0",
+                      "1",
+                      "0"
+                    ],
+                    [
+                      "1",
+                      "4",
+                      "1"
+                    ],
+                    [
+                      "0",
+                      "1",
+                      "0"
+                    ]
+                  ]
+                },
+                {
+                  "label": "输入图像",
+                  "rows": [
+                    [
+                      "10",
+                      "10",
+                      "20",
+                      "20",
+                      "20"
+                    ],
+                    [
+                      "10",
+                      "10",
+                      "20",
+                      "20",
+                      "20"
+                    ],
+                    [
+                      "20",
+                      "20",
+                      "30",
+                      "10",
+                      "10"
+                    ],
+                    [
+                      "30",
+                      "30",
+                      "20",
+                      "10",
+                      "10"
+                    ],
+                    [
+                      "30",
+                      "30",
+                      "20",
+                      "10",
+                      "10"
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "prompt": "计算 pooling。回忆只给出结果：Average 为 2、5、2；Maximum 为 3、6、4、2。",
+            "note": "以上数字来自回忆给出的计算结果，不是本站补算。",
+            "missing": "原回忆未给出 pooling 的输入矩阵、窗口大小与步长。"
+          },
+          {
+            "prompt": "已知平移的 least square 估计。点的对应关系如下。",
+            "figure": {
+              "type": "table",
+              "caption": "回忆给出的平移对应点。",
+              "headers": [
+                "原坐标",
+                "平移后"
+              ],
+              "rows": [
+                [
+                  "(7, 12)",
+                  "(8, 14)"
+                ],
+                [
+                  "(21, 48)",
+                  "(23, 51)"
+                ],
+                [
+                  "(88, 31)",
+                  "(90, 35)"
+                ]
+              ]
+            },
+            "note": "回忆答案写作 (5/3, 3)。此为考生回忆，不是官方答案。"
+          },
+          {
+            "prompt": "Harris 窗口从 3×3 改成 5×5 会发生什么，为什么。"
+          }
+        ]
+      },
+      {
+        "term": "25 Fall",
+        "summary": "开卷回忆：前半为选择/判断，后半为卷积、仿射、光流窗口与双相机投影等计算或简答。题目顺序与个别选项按考生回忆编排，缺漏处已标明。",
+        "url": "https://www.yuque.com/mjwade/brgxr1/bpa85p78l48q556b",
+        "questions": [
+          "下列哪些是 SIFT 具备尺度不变性的原因？回忆到的选项包括：构建 scale space 并在某一尺度上计算 keypoint；按各方向计算权重；根据 orientation 计算 SIFT 特征。另有一个选项考生未记住。",
+          "在 Brightness Constancy Constraint 中，未知数的个数是多少？选项为 1、2、3、4。",
+          "下列关于 SIFT 的说法哪一项不正确？选项包括：尺度不变；旋转不变；对相机姿态变化鲁棒；无法应对明显光照变化。",
+          "下列哪一项不能视为图像特征？回忆选项包括 LBP、SIFT feature、Blob feature（考生不确定是否为此项）、单个原始像素。",
+          "下列关于图像锐化的说法哪一项不正确？选项包括：锐化可以降噪；锐化可以增强高频分量；加入高频可以锐化图像；以上都不是。",
+          "下列哪些不用于边缘检测？回忆到 histogram、gradient、non-maximum suppression，另有选项未记住。",
+          {
+            "prompt": "给定 3×3 图像及 LBP 规则：邻域像素小于等于中心 p 则 bit 为 0，否则为 1；从左上角起顺时针编号。计算该窗口的 LBP 编码。四个选项中，正确项以 1 开头。",
+            "missing": "原回忆未给出这张 3×3 图像的像素值。"
+          },
+          "下列关于 RANSAC 的说法哪一项不正确？回忆选项大意包括：RANSAC 对 outlier 鲁棒；SIFT 需要数据不含 outlier 才能得到正确结果；迭代次数可自适应；同一数据集总是得到相同结果。考生对题干记忆不完全。",
+          {
+            "prompt": "若相机位置改变，下列哪些量会变化？回忆选项包括主点相关量、k 与 l（像素尺度）、焦距、以上都不是。题干中部分符号考生未记全。",
+            "missing": "原回忆配图中的主点符号未完整保留。"
+          },
+          "下列哪一项需要插值？选项包括 backward warping、upsampling、Lucas-Kanade、以上都不是。",
+          {
+            "prompt": "大题（约 15 分）：对 4×4 灰度图做卷积，像素值均为 10 的倍数；卷积核为 [[0,1,0],[1,4,1],[0,1,0]]。求卷积后 3×3 结果。",
+            "missing": "原回忆未给出这张 4×4 灰度图的具体像素值。"
+          },
+          {
+            "prompt": "大题（约 10 分）：给出 3 个点及其仿射变换后的坐标，六点坐标均由 0 和 1 组成，求仿射变换矩阵。",
+            "missing": "原回忆未给出这六个点的具体坐标。"
+          },
+          "大题（约 10 分）：为什么 optical flow 公式使用局部窗口（例如 5×5），而不是单个像素？",
+          {
+            "prompt": "大题（约 15 分）：给出内参矩阵 K，以及相机 C2 的投影矩阵 M = K[I|0]。C2 坐标系与世界坐标系对齐；C1 在 C2 中的坐标为 [100, 0, 0]；两相机内参相同、光轴平行。求某空间点经 C2 投影后的二维图像坐标。个别相机编号考生不确定。",
+            "missing": "原回忆配图中的内参矩阵数值与空间点坐标未完整保留。"
+          }
+        ],
+        "academicYear": "2025/26 Sem A",
+        "detailLevel": "questions"
+      }
+    ]
   },
   "CS5486": {
     "tips": [
@@ -356,7 +1338,17 @@
     "dropCommentIds": [],
     "excerpts": {
       "6896d8f6000000002501cfe6": "按神经网络发展史从早期模型讲到现代网络。内地老教授授课，口音/听课体验因人而异。作业用 MATLAB，无 project。考试为大题：推导与不同网络特点对比。没接触过神经网络又听不懂课，则课件对考试帮助有限。"
-    }
+    },
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
   },
   "CS5483": {
     "tips": [
@@ -374,20 +1366,164 @@
       "682dfcfd00000000120000d9": "与 CS5489 在聚类、决策树等有挂钩。有 Zoom 和回放。tutorial 占比低但量大，用 Weka。期中期末均为机房机考、半交互系统，需提前熟悉。有个人 project 和小组作业，多在 Jupyter 提交。",
       "6a0c1fc800000000080325e9": "讲课质量口碑好。机考有 check，考完能大致知道分数。大量 tutorial 合计仅 5 分，对考试帮助不大。期中偏 evaluation 与信息熵。期末大题含 DBSCAN、OPTICS、BUC 与 evaluation。",
       "669e38ab0000000027018fc3": "Chung Chan。内容为数据挖掘基本算法：决策树、分类聚类等。作业多，考试略难，给分一般。"
-    }
+    },
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
   },
   "CS5488": {
     "tips": [
-      "作业量较大，大多能拿满，贯穿并行（Spark 等）。小组项目可小做，但必须体现并行。无回放，无考勤。",
-      "闭卷期末既有代码/实践也有概念默写，复习负担不轻。"
+      "作业与 Lab 认真做则期末压力较小；闭卷期末贴合 Canvas 习题、Lab 与最后一课随堂测，代码题吃平时积累。",
+      "小组项目须体现并行思想；期末卷面需达到约 30% 才算过线（课程硬性要求）。"
     ],
     "dropNoteIds": [],
     "dropCommentIds": [],
     "excerpts": {
       "677bdd60000000001a034fd9": "含多次 assignment、期末、小组项目。assignment 大多能拿满。project 约 3–4 人，可以做得较小。课程贯穿并行（Spark、Python/R 并行库等），作业和 tutorial 认真做则期末较有把握。闭卷期末既有写代码等实践题，也有需记忆的概念。老师会在课上讲重点。",
       "695c948d000000002102ad0b": "无 quiz，约七个作业（平均一两周一交），一个小组项目，无期中，闭卷期末。作业简单能满分但耗精力。项目可自选题或用老师题，必须用并行、数据量宜大。期末记忆点多（如 5V、并行算法例子、SQL vs NoSQL）。",
-      "66bb33d10000000025030553": "成绩含 assignment、project、期中、期末。assignment 基于实验课、不难。期中开卷、题量大。project 3–4 人。期末需理解 PPT，并含实验课内容。有时讲不完会加快念课件。"
-    }
+      "66bb33d10000000025030553": "成绩含 assignment、project、期中、期末。assignment 基于实验课、不难。期中开卷、题量大。project 3–4 人。期末需理解 PPT，并含实验课内容。有时讲不完会加快念课件。",
+      "6b213f65000000000a03f4fe": "26 Fall 闭卷期末四大题：概念+Lab/作业代码+Spark/Pig；Lab 20%、小组 30%、期末 50%，期末须达 30% 卷面。"
+    },
+    "gradeBreakdown": {
+      "homework": "20%",
+      "midterm": "无",
+      "final": "50%",
+      "group": "30%",
+      "other": "平时 Lab 10 次",
+      "note": "26 Fall 考生回忆；旧帖偶有期中，以当学期 Canvas 为准。",
+      "confidence": "reported"
+    },
+    "examRecalls": [
+      {
+        "term": "26 Fall",
+        "summary": "闭卷四大题各 25%：并行与体系结构概念；作业/Lab 风格代码（Kmeans、OpenMP、MPI、Spark 操作分类）；Pig/Hive/Spark/RDD 概念；并行设计因素、Pig Latin WordCount 与双表统计等。",
+        "url": "https://www.xiaohongshu.com/explore/6b213f65000000000a03f4fe?xsec_token=ABdFbyWPIZXlqL4GALsOT2UTRWKnoyhP2Jt0QCG0_86ho=",
+        "noteId": "6b213f65000000000a03f4fe",
+        "academicYear": "2026/27 Sem A",
+        "detailLevel": "questions",
+        "questions": [
+          {
+            "label": "第 1 题",
+            "prompt": "本大题占 25%。",
+            "parts": [
+              {
+                "prompt": "Flynn 并行分类。"
+              },
+              {
+                "prompt": "冯诺依曼架构组成。",
+                "note": "评论区有人记得这一点考的是内存模型，共享与分布式两种。两处说法并存。"
+              },
+              {
+                "prompt": "大数据四层结构。"
+              },
+              {
+                "prompt": "BASE 四大特性。"
+              },
+              {
+                "prompt": "CAP 定理。"
+              }
+            ]
+          },
+          {
+            "label": "第 2 题",
+            "prompt": "本大题占 25%，题目来自平时作业与上机实验。",
+            "parts": [
+              {
+                "prompt": "Kmeans Scala 实验知识点。",
+                "missing": "原回忆未给出具体问法。"
+              },
+              {
+                "prompt": "OpenMP + C 语言代码题：并行打印 16 次 Hello World。"
+              },
+              {
+                "prompt": "MPI 八大函数分类。",
+                "missing": "原回忆未列出这八个函数名。"
+              },
+              {
+                "prompt": "课堂 Lab 四大核心函数的定义与解释。",
+                "missing": "原回忆未列出这四个函数名。"
+              },
+              {
+                "prompt": "区分 Spark 操作是 Transformation 还是 Action，判断 5 个操作。",
+                "missing": "原回忆未列出这 5 个操作。"
+              }
+            ]
+          },
+          {
+            "label": "第 3 题",
+            "prompt": "本大题占 25%。",
+            "parts": [
+              {
+                "prompt": "Pig Latin 与 Hive 的核心区别。"
+              },
+              {
+                "prompt": "Apache Spark 的核心优势与特点。"
+              },
+              {
+                "prompt": "催生 Spark 的四大行业趋势。"
+              },
+              {
+                "prompt": "RDD 定义，以及三大核心特性。"
+              }
+            ]
+          },
+          {
+            "label": "第 4 题",
+            "prompt": "本大题占 25%。",
+            "parts": [
+              {
+                "prompt": "5 个并行程序设计需要考量的核心因素。",
+                "note": "来自最后一节课随堂测验原题。",
+                "missing": "原回忆未列出这 5 个因素。"
+              },
+              {
+                "prompt": "Pig Latin 手写 WordCount：读取 hadoop.log 文件实现词频统计。"
+              },
+              {
+                "prompt": "Pig Latin 表格统计：双表联查，根据用户访问数据，统计每个 Category 下 Top10 高热度页面。",
+                "figure": {
+                  "type": "schema",
+                  "caption": "回忆给出的表结构，未给出具体行数据。",
+                  "tables": [
+                    {
+                      "name": "表1",
+                      "columns": [
+                        "user",
+                        "url",
+                        "time"
+                      ]
+                    },
+                    {
+                      "name": "表2",
+                      "columns": [
+                        "user",
+                        "url",
+                        "category",
+                        "pagerank"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "label": "Quiz 与课堂练习整理",
+        "url": "https://null1024-ws.github.io/CS5488-Final-Exercise/",
+        "note": "26 Fall 期末出现过其中原题。学生整理的 Canvas Exercise 1–8 与课堂 quiz 练习，可在浏览器作答评分；不是官方试卷。"
+      }
+    ]
   },
   "CS5285": {
     "tips": [
@@ -417,7 +1553,17 @@
     "commentExcerpts": {
       "6789144d000000001b02d716": "有人认为是体验较好的课之一，PPT 带 notes，便于自学和复习。",
       "68eccbf40000000033027d2a": "期末题型为计算加简答，大约五道大题。课件加 tutorial 复习即可。"
-    }
+    },
+    "gradeBreakdown": {
+      "homework": "20%",
+      "midterm": "20%",
+      "final": "60%",
+      "group": "无",
+      "other": "两次 problem set 各约 10%",
+      "note": "多源给出约 20/20/60；有学期把作业与期中合计调到约 50%。",
+      "confidence": "confirmed"
+    },
+    "examRecalls": []
   },
   "CS5288": {
     "tips": [],
@@ -425,7 +1571,17 @@
       "692ff3710000000019026fb6"
     ],
     "dropCommentIds": [],
-    "note": "仅课名罗列，无评价。"
+    "note": "仅课名罗列，无评价。",
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
   },
   "CS5294": {
     "tips": [],
@@ -434,7 +1590,17 @@
       "6aae05f5000000000b00fea0"
     ],
     "dropCommentIds": [],
-    "note": "仅课名罗列，无评价。"
+    "note": "仅课名罗列，无评价。",
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
   },
   "CS5182": {
     "tips": [
@@ -452,7 +1618,17 @@
       "6a0f2914000000003501f1b4": "无作业。期中期末闭卷。GitHub 有往年期中题可参考。有人认为会做矩阵 transformation 较易通过。project 1–3 人，点云分类选的人很多。",
       "682e95a7000000002301c25e": "成绩构成约 15% 期中、25% project、60% 期末。平时无作业、无回放，考前会划重点。老师口音为大陆口音但较易懂。project 最多 3 人，点云 Neural Rendering 需要较好显卡。期末需会算 Matrix Transformation。",
       "6878c023000000002400e000": "该学期为内地老师，内容为经典图形学算法。成绩由期中、项目、期末构成，无作业。项目选题广但要求用深度学习、不能只用传统方法。无图形学和深度学习基础会较吃力。考试有人认为不难。"
-    }
+    },
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
   },
   "CS6491": {
     "tips": [
@@ -464,7 +1640,17 @@
     "excerpts": {
       "6a0be10c00000000350215c2": "四次需线下交的 tutorial、四次 assignment、期中、期末，基本全闭卷。纯数学优化，有人觉得比算法课更好上手。建议先复习微积分与导数，考前做 past paper。",
       "6a0be1210000000035024644": "张老师上课把课件重新推导并补细节。期中期末有人觉得留了活路。数学底子弱须谨慎。题目是否沿用往年因学期而异。"
-    }
+    },
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
   },
   "EC5001": {
     "tips": [
@@ -482,6 +1668,325 @@
       "695ba7b0000000000e03fbfc": "有人只上前半学期，点名不多，期末短时复习。属低投入个例。",
       "6a0c17bd000000000702ea2c": "两段老师，第一位会查出勤。类似通识课。不追 GPA 可以投入很少。有人期末前一天看 PPT。CS 其他课多无考勤，这门例外。",
       "693da5fb000000001e023bc0": "前半偏商科、有考勤，基本每周小组作业但量不大，需商业计划并录 presentation。后半讲商业技术、无考勤、一次简单作业。期末闭卷、主观题多。"
+    },
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
+  },
+  "CS5185": {
+    "tips": [],
+    "dropNoteIds": [],
+    "dropCommentIds": [],
+    "excerpts": {},
+    "note": "暂无足够课评，欢迎补充来源。",
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
+  },
+  "CS5282": {
+    "tips": [],
+    "dropNoteIds": [],
+    "dropCommentIds": [],
+    "excerpts": {},
+    "note": "暂无足够课评，欢迎补充来源。",
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
+  },
+  "CS5286": {
+    "tips": [],
+    "dropNoteIds": [],
+    "dropCommentIds": [],
+    "excerpts": {},
+    "note": "暂无足够课评，欢迎补充来源。",
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
+  },
+  "CS5348": {
+    "tips": [],
+    "dropNoteIds": [],
+    "dropCommentIds": [],
+    "excerpts": {},
+    "note": "暂无足够课评，欢迎补充来源。",
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
+  },
+  "CS5367": {
+    "tips": [],
+    "dropNoteIds": [],
+    "dropCommentIds": [],
+    "excerpts": {},
+    "note": "暂无足够课评，欢迎补充来源。",
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
+  },
+  "CS6175": {
+    "tips": [],
+    "dropNoteIds": [],
+    "dropCommentIds": [],
+    "excerpts": {},
+    "note": "暂无足够课评，欢迎补充来源。",
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
+  },
+  "CS6187": {
+    "tips": [],
+    "dropNoteIds": [],
+    "dropCommentIds": [],
+    "excerpts": {},
+    "note": "暂无足够课评，欢迎补充来源。",
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
+  },
+  "CS6480": {
+    "tips": [],
+    "dropNoteIds": [],
+    "dropCommentIds": [],
+    "excerpts": {},
+    "note": "暂无足够课评，欢迎补充来源。",
+    "gradeBreakdown": {
+      "homework": "暂无",
+      "midterm": "暂无",
+      "final": "暂无",
+      "group": "暂无",
+      "other": "",
+      "note": "社区尚未给出可核对的成绩构成。",
+      "confidence": "unknown"
+    },
+    "examRecalls": []
+  },
+  "CS6535": {
+    "tips": [
+      "人工智能方向的一学期 Guided Study，无笔试；先确认 CGPA 与导师，再按 Proposal、中期报告、期末报告和展示推进。",
+      "只做文献综述最高 B+；想冲高分需要有方法或系统上的新意，并尽早和导师对齐交付物。"
+    ],
+    "dropNoteIds": [],
+    "dropCommentIds": [],
+    "excerpts": {},
+    "note": "暂无足够课评，欢迎补充来源。",
+    "gradeBreakdown": {
+      "homework": "无",
+      "midterm": "无",
+      "final": "无",
+      "group": "无",
+      "other": "Proposal 5% + 进度管理 5% + 中期报告 10% + 期末报告 60%（质量 20% + 技术 40%）+ 展示 20%",
+      "note": "依据 AY2026-27 Guided Study 学生指引；无笔试期末。",
+      "confidence": "reported"
+    },
+    "examRecalls": [],
+    "officialNotes": [
+      "Guided Study 是一学期的项目型课程，可单独修读，也可作为后续 Project 的准备。学生按兴趣自拟题目，并与导师讨论范围和可行性。",
+      "须自行联系研究方向匹配的导师。建议同一导师同时指导的 Guided Study / Project 学生不超过 6 人。",
+      "选课资格：CGPA 达到 3.30 或以上方可修读；CGPA 低于 3.00 不能选修。3.00 至 3.29 如何处理，这份指引没有单独写明。",
+      "是否需要实现取决于题目，须与导师确认交付物。部分题目可做初步实验，理论或分析型题目也可以只做研究。",
+      "考核：选题 0%；一页 Proposal 5%；进度管理 5%；中期报告约 10–15 页，占 10%；期末报告约 30 页（不含代码），报告质量 20% + 技术含量 40%；展示 20%。展示约 15 分钟，另加 3–5 分钟问答，导师与 Second Reader 参加，可通过 Zoom。",
+      "仅做文献综述的 Guided Study 最高 B+；要拿到 A 或 A+，需要有较强的创新部分。期末报告与中期报告重叠不得超过 50%。Turnitin 相似度超过 25% 可能被重罚。迟交每天扣该次考核满分的 20%。",
+      "可使用生成式 AI，但必须声明和引用；只做语言润色也要写明。报告用 Times New Roman 12 pt、单倍行距、页边距 2.54 cm，封面含姓名、学号、题目和导师姓名。",
+      "AY2026-27 Semester B：选题 2027-01-12，Proposal 2027-01-26，中期报告 2027-03-09，期末报告 2027-04-13，展示 2027-04-19 至 04-23。Summer Term：选题 2027-06-01，Proposal 2027-06-08，中期报告 2027-06-29，期末报告 2027-07-20，展示 2027-07-26 至 07-30。",
+      "选题阶段需把题目、学生信息、导师姓名及导师同意邮件发给课程协调人 Prof. HOU Junhui（jh.hou@cityu.edu.hk），并抄送 Ms LEE Kitson（kitson.lee@cityu.edu.hk）。"
+    ],
+    "fieldOverrides": {
+      "examFormat": {
+        "value": "none",
+        "label": "无笔试",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "按报告与展示考核，无笔试期末。",
+        "official": true
+      },
+      "attendance": {
+        "value": "not_strict",
+        "label": "考勤松",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "无常规课堂考勤，但需参加展示。",
+        "official": true
+      },
+      "hasRecording": {
+        "value": "false",
+        "label": "无回放",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "项目型课程，无常规授课回放。",
+        "official": true
+      }
+    }
+  },
+  "CS6536": {
+    "tips": [
+      "数据科学方向的一学期 Guided Study，无笔试；先确认 CGPA 与导师，再按 Proposal、中期报告、期末报告和展示推进。",
+      "只做文献综述最高 B+；想冲高分需要有方法或系统上的新意，并尽早和导师对齐交付物。"
+    ],
+    "dropNoteIds": [],
+    "dropCommentIds": [],
+    "excerpts": {},
+    "note": "暂无足够课评，欢迎补充来源。",
+    "gradeBreakdown": {
+      "homework": "无",
+      "midterm": "无",
+      "final": "无",
+      "group": "无",
+      "other": "Proposal 5% + 进度管理 5% + 中期报告 10% + 期末报告 60%（质量 20% + 技术 40%）+ 展示 20%",
+      "note": "依据 AY2026-27 Guided Study 学生指引；无笔试期末。",
+      "confidence": "reported"
+    },
+    "examRecalls": [],
+    "officialNotes": [
+      "Guided Study 是一学期的项目型课程，可单独修读，也可作为后续 Project 的准备。学生按兴趣自拟题目，并与导师讨论范围和可行性。",
+      "须自行联系研究方向匹配的导师。建议同一导师同时指导的 Guided Study / Project 学生不超过 6 人。",
+      "选课资格：CGPA 达到 3.30 或以上方可修读；CGPA 低于 3.00 不能选修。3.00 至 3.29 如何处理，这份指引没有单独写明。",
+      "是否需要实现取决于题目，须与导师确认交付物。部分题目可做初步实验，理论或分析型题目也可以只做研究。",
+      "考核：选题 0%；一页 Proposal 5%；进度管理 5%；中期报告约 10–15 页，占 10%；期末报告约 30 页（不含代码），报告质量 20% + 技术含量 40%；展示 20%。展示约 15 分钟，另加 3–5 分钟问答，导师与 Second Reader 参加，可通过 Zoom。",
+      "仅做文献综述的 Guided Study 最高 B+；要拿到 A 或 A+，需要有较强的创新部分。期末报告与中期报告重叠不得超过 50%。Turnitin 相似度超过 25% 可能被重罚。迟交每天扣该次考核满分的 20%。",
+      "可使用生成式 AI，但必须声明和引用；只做语言润色也要写明。报告用 Times New Roman 12 pt、单倍行距、页边距 2.54 cm，封面含姓名、学号、题目和导师姓名。",
+      "AY2026-27 Semester B：选题 2027-01-12，Proposal 2027-01-26，中期报告 2027-03-09，期末报告 2027-04-13，展示 2027-04-19 至 04-23。Summer Term：选题 2027-06-01，Proposal 2027-06-08，中期报告 2027-06-29，期末报告 2027-07-20，展示 2027-07-26 至 07-30。",
+      "选题阶段需把题目、学生信息、导师姓名及导师同意邮件发给课程协调人 Prof. HOU Junhui（jh.hou@cityu.edu.hk），并抄送 Ms LEE Kitson（kitson.lee@cityu.edu.hk）。"
+    ],
+    "fieldOverrides": {
+      "examFormat": {
+        "value": "none",
+        "label": "无笔试",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "按报告与展示考核，无笔试期末。",
+        "official": true
+      },
+      "attendance": {
+        "value": "not_strict",
+        "label": "考勤松",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "无常规课堂考勤，但需参加展示。",
+        "official": true
+      },
+      "hasRecording": {
+        "value": "false",
+        "label": "无回放",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "项目型课程，无常规授课回放。",
+        "official": true
+      }
+    }
+  },
+  "CS6538": {
+    "tips": [
+      "3 学分，只在 Year 1 Summer Term 开设；须全职实习至少 61 天，并覆盖 2027-06-07 至 08-06 的考核期。",
+      "与 CS6520 / CS6521 互斥。2026 cohort 须在 2027-01-10 前提交正式实习信和学习计划，获批后才能开始。"
+    ],
+    "dropNoteIds": [],
+    "dropCommentIds": [],
+    "excerpts": {},
+    "note": "页面说明主要来自系里 AY2026-27 实习课指引。",
+    "gradeBreakdown": {
+      "homework": "无",
+      "midterm": "无",
+      "final": "无",
+      "group": "无",
+      "other": "Pass/Fail；报告与校内、企业导师评价",
+      "note": "依据 AY2026-27 CS6538 & CS6521 实习课指引。",
+      "confidence": "reported"
+    },
+    "examRecalls": [],
+    "officialNotes": [
+      "资格：全日制 MSCS；已修满至少 21 学分且完成三门必修 CS5222、CS5351、CS5481；此前未修 CS6520、CS6521、CS6538 或 EC6001。上述 Project / Internship 课程互斥，整个学位期间只能选一门。指引写明面向 2026 cohort。",
+      "成绩模式为 Pass/Fail。考核可包括报告与校内、企业导师评价。成绩于 Year 1 Summer Term 结束时公布。",
+      "实习须为全职（约每周 40 小时），兼职不被接受；工作内容须与 Computer Science 或 IT 相关。学生需自行落实实习，学院可能提供雇主信息。实习地点可在香港境内或境外。",
+      "原则上只接受现场实习，远程或混合需特别批准。本人或家庭拥有的公司不能作为实习单位。",
+      "不能自行在系统里加选。须先把材料发到 csmscs@cityu.edu.hk，经实习协调人按个案批准后，由系里安排注册。未经批准就开始的实习可能不被承认。若实习未获批准，需在 Year 1 Summer Term 和/或 Year 2 补修课程以凑足毕业学分。",
+      "正式实习信须写明公司名称、岗位与职责、实习期限、每周工时，以及企业导师邮箱。学习计划须列出毕业前各学期拟修课程和预计毕业时间。逾期材料不受理。",
+      "也可改做导师指导的研究项目，但须与已修 Guided Study 区分，并提交系里规定、由导师和学生签署的确认信。",
+      "CS6538 为 3 学分，只在 Year 1 Summer Term 开设，不能改到 Year 2 的 Semester A 或 B。",
+      "实习最早可从 2027-04-19（Semester B 复习期开始）起算，但必须覆盖 2027-06-07 至 2027-08-06 共 61 个日历日，且不得超出签证或预计毕业日期。",
+      "2026 cohort 须在 2027-01-10 前提交正式实习 offer 和学习计划。正常学制仍为 1 年，最长 2.5 年。",
+      "实习期不得超出学生签证有效期。若不及格，可在 Year 2 补修课程以凑足学分和 CGPA。"
+    ],
+    "fieldOverrides": {
+      "examFormat": {
+        "value": "pass_fail",
+        "label": "Pass/Fail",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "无笔试期末。",
+        "official": true
+      },
+      "workload": {
+        "value": "heavy",
+        "label": "繁重",
+        "confidence": "reported",
+        "sourceCount": 1,
+        "distinctSources": 1,
+        "note": "全职实习约每周 40 小时，考核期至少 61 天。",
+        "official": true
+      }
     }
   }
 }

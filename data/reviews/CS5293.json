@@ -2,32 +2,51 @@
   "courseCode": "CS5293",
   "fields": {
     "difficulty": {
-      "value": "medium",
-      "label": "适中",
-      "confidence": "reported",
-      "sourceCount": 1,
-      "distinctSources": 1
+      "value": "hard",
+      "label": "较难",
+      "confidence": "disputed",
+      "sourceCount": 3,
+      "distinctSources": 3,
+      "noteIds": [
+        "669e38ab0000000027018fc3",
+        "6a0be1210000000035024644",
+        "6a0f8368000000003700faf0"
+      ],
+      "variants": {
+        "hard": 2,
+        "medium": 1
+      }
     },
     "grading": {
       "value": "generous",
       "label": "给分友好",
       "confidence": "confirmed",
       "sourceCount": 2,
-      "distinctSources": 2
+      "distinctSources": 2,
+      "noteIds": [
+        "68346d6e000000002102f801",
+        "6a0f8368000000003700faf0"
+      ]
     },
     "workload": {
       "value": "heavy",
       "label": "繁重",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "6a0f8368000000003700faf0"
+      ]
     },
     "examFormat": {
       "value": "closed_book",
       "label": "闭卷",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "6a772a610000000028031cd2"
+      ]
     },
     "hasRecording": {
       "value": "unknown",
@@ -57,15 +76,6 @@
       "postTitle": "CityU Msc CS选课指南SEMB（中）（划水版）"
     },
     {
-      "noteId": "68346d6e000000002102f801",
-      "url": "https://www.xiaohongshu.com/explore/68346d6e000000002102f801?xsec_token=ABD3MHiD_BCmA_DFiXj_aOjeyDV0dSYkdlI3uoWEP1r38=",
-      "excerpt": "Qingchuan Zhao 授课。覆盖面广（密码学、栈溢出、网络安全、比特币、蓝牙等），深度不大。作业偏实操（如 XSS），多基于 seedlab，网上能找到原题，但题量大。无项目。老师称题目 tricky 但不难。实际题量支撑满 120 分钟，给分有人认为还行。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "Cityu Msc CS SemB课程评价（上）"
-    },
-    {
       "noteId": "6a0f8368000000003700faf0",
       "url": "https://www.xiaohongshu.com/explore/6a0f8368000000003700faf0?xsec_token=ABJk6pYInA2XD2gIhb6orjMubXjrHgsVSn3zl8-LlSy2g=",
       "excerpt": "约 50% 作业 + 50% 期末。内容含密码学、网络、区块链与常见攻击，与 CS5285、CS5222 有重叠。四次作业（一次名为 project，形式与作业类似），繁琐但给分不错。期末内容杂、部分题需较深理解。",
@@ -82,6 +92,15 @@
         "post_body"
       ],
       "postTitle": "CityU MSc CS Sem B课程评价（全A上岸啦）"
+    },
+    {
+      "noteId": "68346d6e000000002102f801",
+      "url": "https://www.xiaohongshu.com/explore/68346d6e000000002102f801?xsec_token=ABD3MHiD_BCmA_DFiXj_aOjeyDV0dSYkdlI3uoWEP1r38=",
+      "excerpt": "Qingchuan Zhao 授课。覆盖面广（密码学、栈溢出、网络安全、比特币、蓝牙等），深度不大。作业偏实操（如 XSS），多基于 seedlab，网上能找到原题，但题量大。无项目。老师称题目 tricky 但不难。实际题量支撑满 120 分钟，给分有人认为还行。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "Cityu Msc CS SemB课程评价（上）"
     },
     {
       "noteId": "669e38ab0000000027018fc3",
@@ -103,10 +122,21 @@
       ],
       "postTitle": "cityu港硕CS SemB结束啦",
       "commentId": "695bacc6000000001702ff5c",
-      "author": "想喝椰云拿铁",
       "likes": 0,
       "role": "supplement"
     }
   ],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-08-08",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "暂无",
+    "midterm": "暂无",
+    "final": "暂无",
+    "group": "暂无",
+    "other": "",
+    "note": "社区尚未给出可核对的成绩构成。",
+    "confidence": "unknown"
+  },
+  "examRecalls": [],
+  "resources": []
 }

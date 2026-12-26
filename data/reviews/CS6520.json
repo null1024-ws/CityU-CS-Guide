@@ -2,16 +2,10 @@
   "courseCode": "CS6520",
   "fields": {
     "difficulty": {
-      "value": "medium",
-      "label": "适中",
-      "confidence": "disputed",
-      "sourceCount": 2,
-      "distinctSources": 1,
-      "note": "来源说法不一：适中×1、简单×1",
-      "variants": {
-        "medium": 1,
-        "easy": 1
-      }
+      "value": "unknown",
+      "confidence": "unknown",
+      "sourceCount": 0,
+      "label": "暂无数据"
     },
     "grading": {
       "value": "unknown",
@@ -38,15 +32,17 @@
       "label": "暂无数据"
     },
     "examFormat": {
-      "value": "unknown",
-      "confidence": "unknown",
-      "sourceCount": 0,
-      "label": "暂无数据"
+      "value": "project",
+      "label": "项目考核",
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "note": "以项目报告和展示考核。"
     }
   },
   "tips": [
-    "6 学分、跨两学期的小毕设，要求有实验、最好有一点创新，不能拿 Guided Study 旧内容充数。",
-    "可从学院题目列表或直接找老师；多数老师不刁难，完全划水难拿 A。"
+    "CS6520 是学生主导的 6 学分学术项目，需自己做文献、设计、实现、实验和报告展示。",
+    "它与 CS6521 / CS6538 / EC6001 互斥；若做过 Guided Study，不能把旧内容直接拿来充数。"
   ],
   "sources": [
     {
@@ -60,5 +56,21 @@
     }
   ],
   "commentSources": [],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-12-23",
+  "officialNotes": [
+    "按 AY2026-27 实习课指引的对照说明：CS6520 是学术、研究导向课程，学生在导师指导下独立完成项目，包括文献综述、系统设计、实现、实验、分析和报告，并以期末报告与展示收尾。",
+    "CS6520 与 CS6521、CS6538、EC6001 互斥，整个修业期间只能选其中一门。",
+    "社区经验提到，近年 Project 对 GPA 更严：有说法称 3.3 以上较容易获批，3.0–3.3 需额外审批。具体以当学期系里通知为准。"
+  ],
+  "gradeBreakdown": {
+    "homework": "无",
+    "midterm": "无",
+    "final": "无",
+    "group": "无",
+    "other": "项目报告与展示，具体比例以导师和课程大纲为准",
+    "note": "无笔试期末；社区未给出统一百分比。",
+    "confidence": "unknown"
+  },
+  "examRecalls": [],
+  "resources": []
 }

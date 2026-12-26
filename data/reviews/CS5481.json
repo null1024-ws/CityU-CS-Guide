@@ -2,60 +2,118 @@
   "courseCode": "CS5481",
   "fields": {
     "difficulty": {
-      "value": "medium",
-      "label": "适中",
-      "confidence": "confirmed",
-      "sourceCount": 13,
-      "distinctSources": 7
+      "value": "easy",
+      "label": "简单",
+      "confidence": "disputed",
+      "sourceCount": 7,
+      "distinctSources": 7,
+      "noteIds": [
+        "66bb33d10000000025030553",
+        "67584bb70000000002016c6b",
+        "676793ee000000000b00d2b1",
+        "68345b41000000002100ef66",
+        "695cf7a800000000220313b8",
+        "6ad19468000000000a0241d6",
+        "6b1dbbeb000000000c00e7bb"
+      ],
+      "variants": {
+        "easy": 5,
+        "medium": 2
+      }
     },
     "hasRecording": {
-      "value": "true",
-      "label": "有回放",
-      "confidence": "confirmed",
-      "sourceCount": 3,
-      "distinctSources": 3
+      "value": "false",
+      "label": "无回放",
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "note": "26 Fall 该学期无授课回放。"
     },
     "grading": {
       "value": "generous",
       "label": "给分友好",
       "confidence": "confirmed",
-      "sourceCount": 6,
-      "distinctSources": 5
+      "sourceCount": 3,
+      "distinctSources": 3,
+      "noteIds": [
+        "676793ee000000000b00d2b1",
+        "68345b41000000002100ef66",
+        "695c948d000000002102ad0b"
+      ]
     },
     "examFormat": {
       "value": "closed_book",
       "label": "闭卷",
       "confidence": "confirmed",
-      "sourceCount": 9,
-      "distinctSources": 7
-    },
-    "workload": {
-      "value": "unknown",
-      "confidence": "unknown",
-      "sourceCount": 0,
-      "label": "暂无数据"
+      "sourceCount": 7,
+      "distinctSources": 7,
+      "noteIds": [
+        "676793ee000000000b00d2b1",
+        "677ca41c000000001703a42a",
+        "68345b41000000002100ef66",
+        "695c948d000000002102ad0b",
+        "695cf7a800000000220313b8",
+        "6a0c17bd000000000702ea2c",
+        "6b1dbbeb000000000c00e7bb"
+      ]
     },
     "attendance": {
       "value": "not_strict",
       "label": "考勤松",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "6a0c17bd000000000702ea2c"
+      ]
+    },
+    "workload": {
+      "value": "unknown",
+      "confidence": "unknown",
+      "sourceCount": 0,
+      "label": "暂无数据"
     }
   },
   "tips": [
-    "必修。作业与小组项目给分较松，闭卷期末常考 SQL、B+ 树、正则；只看 review PPT 不够。无考勤。",
-    "老师语速偏慢、有录播的学期体验更好；可视化类选题容易扎堆，高分需额外投入。"
+    "必修。26 Fall 闭卷期末题量很大：前半概念陈述、后半应用；B+ 树与 SQL 手写常考，该届未考正则。作业与项目给分仍偏松。",
+    "老师语速慢；复习宜覆盖全部课件而不只 review PPT，含 LLM 与数据质量相关概念题。"
   ],
   "sources": [
     {
-      "noteId": "67584bb70000000002016c6b",
-      "url": "https://www.xiaohongshu.com/explore/67584bb70000000002016c6b?xsec_token=ABhZXb-pC1L8oCu156EiEoOJxK9dBvg9RkgF0cd482_cg=",
-      "excerpt": "内地老师，语速适中。内容含数据抓取、处理、可视化、一点大模型、B+/B 树、SQL/NoSQL、推荐系统等。tutorial 多为当堂编程。两次作业不难，小组项目可选老师题目，可视化类易划水。最后一节复习课过重点。有的学期有直播和录播。期末多为课上提过的内容。",
+      "noteId": "6b1dbbeb000000000c00e7bb",
+      "url": "https://www.xiaohongshu.com/explore/6b1dbbeb000000000c00e7bb?xsec_token=ABK3s33NWVqMayb-if5zv714PXw4tctvrkqlvfCMSyX2s=",
+      "excerpt": "2026/27 Sem A：HW 各 15%、小组 30%、闭卷期末 40%。期末题量大，概念+应用；B+ 树与 SQL 必练，该届未考正则。",
+      "extractedFrom": [
+        "ocr"
+      ],
+      "postTitle": "CityU CS MSc SemA 期末记录 &课程评价"
+    },
+    {
+      "noteId": "6ad19468000000000a0241d6",
+      "url": "https://www.xiaohongshu.com/explore/6ad19468000000000a0241d6?xsec_token=ABbc5f3B_1N2WncIiYXgI9z4wdd2E5jJJXgn1wAPyxC2A=",
+      "excerpt": "26 Fall 中期：作业、小组项目与期末；含数据清洗、B+ 树、SQL、正则表达式等，循序渐进但作业量不小。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "香港城市大学CS5481 Data Engineering"
+      "postTitle": "港城SEMA中期记录（学习篇-跨专业视角-必修）"
+    },
+    {
+      "noteId": "695cf7a800000000220313b8",
+      "url": "https://www.xiaohongshu.com/explore/695cf7a800000000220313b8?xsec_token=ABEu12Oqeav7P63iEcOwgFTvZelRDgYB-E0uSTMPkyT8Y=",
+      "excerpt": "30% 两次作业、30% 小组项目（可自拟或选给定题，验收问题通常不深）、40% 闭卷期末约五道题。B 树、SQL、正则几乎必现，难度不超过平时作业。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "CityU EC semA选课锐评（上）"
+    },
+    {
+      "noteId": "695c948d000000002102ad0b",
+      "url": "https://www.xiaohongshu.com/explore/695c948d000000002102ad0b?xsec_token=ABEu12Oqeav7P63iEcOwgFToKzt67ZG3sBpn2xBoLRDFs=",
+      "excerpt": "无 quiz，两作业给分高，小组项目，无期中，闭卷期末。口音清晰、语速慢。项目需全体线下 presentation。期末大题，宜重点复习 SQL、B+ 树、正则。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "CityU CS Master SemA"
     },
     {
       "noteId": "68345b41000000002100ef66",
@@ -85,24 +143,197 @@
       "postTitle": "cityu cs semA选课攻略（期末速成版）"
     },
     {
-      "noteId": "695c948d000000002102ad0b",
-      "url": "https://www.xiaohongshu.com/explore/695c948d000000002102ad0b?xsec_token=ABEu12Oqeav7P63iEcOwgFToKzt67ZG3sBpn2xBoLRDFs=",
-      "excerpt": "无 quiz，两作业给分高，小组项目，无期中，闭卷期末。口音清晰、语速慢。项目需全体线下 presentation。期末大题，宜重点复习 SQL、B+ 树、正则。",
+      "noteId": "67584bb70000000002016c6b",
+      "url": "https://www.xiaohongshu.com/explore/67584bb70000000002016c6b?xsec_token=ABhZXb-pC1L8oCu156EiEoOJxK9dBvg9RkgF0cd482_cg=",
+      "excerpt": "内地老师，语速适中。内容含数据抓取、处理、可视化、一点大模型、B+/B 树、SQL/NoSQL、推荐系统等。tutorial 多为当堂编程。两次作业不难，小组项目可选老师题目，可视化类易划水。最后一节复习课过重点。有的学期有直播和录播。期末多为课上提过的内容。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "CityU CS Master SemA"
-    },
-    {
-      "noteId": "695cf7a800000000220313b8",
-      "url": "https://www.xiaohongshu.com/explore/695cf7a800000000220313b8?xsec_token=ABEu12Oqeav7P63iEcOwgFTvZelRDgYB-E0uSTMPkyT8Y=",
-      "excerpt": "30% 两次作业、30% 小组项目（可自拟或选给定题，验收问题通常不深）、40% 闭卷期末约五道题。B 树、SQL、正则几乎必现，难度不超过平时作业。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityU EC semA选课锐评（上）"
+      "postTitle": "香港城市大学CS5481 Data Engineering"
     }
   ],
   "commentSources": [],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-12-12",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "30%",
+    "midterm": "无",
+    "final": "40%",
+    "group": "30%",
+    "other": "HW1/HW2 各 15%",
+    "note": "26 Fall 单源；与多数旧帖 30/30/40 一致。",
+    "confidence": "reported"
+  },
+  "examRecalls": [
+    {
+      "term": "26 Fall",
+      "summary": "闭卷纸笔 2 小时。概念题广（联邦学习、Centrality、爬取与质量、推荐、LLM、图表与 Prompt 等）；应用题含 B+ 树（非例题阶数设定）、手写 SQL、关系代数与 Min-Max、accuracy/precision、随机化回答估计等；该届未考正则。前半约 50 分概念陈述，后半约 50 分应用，小问多为三四分。",
+      "url": "https://www.xiaohongshu.com/explore/6b1dbbeb000000000c00e7bb?xsec_token=ABK3s33NWVqMayb-if5zv714PXw4tctvrkqlvfCMSyX2s=",
+      "noteId": "6b1dbbeb000000000c00e7bb",
+      "academicYear": "2026/27 Sem A",
+      "detailLevel": "topics",
+      "questions": [
+        {
+          "prompt": "联邦学习：给出示例，问具体 type。回忆者事后查对，认为可能是 Cross-Silo FL，此判断未经原卷核对。"
+        },
+        {
+          "prompt": "列举两个 Centrality 的类型并介绍。"
+        },
+        {
+          "prompt": "陈述 Crawling 和 Scraping 的区别。"
+        },
+        {
+          "prompt": "数据质量。"
+        },
+        {
+          "prompt": "推荐方法。"
+        },
+        {
+          "prompt": "若干 LLM 相关题。具体问法未记住。"
+        },
+        {
+          "prompt": "选择图表类型、写画图表的 Prompt，并亲手画出图表。"
+        },
+        {
+          "prompt": "列举并介绍一个聚类算法；回忆者提到描述 k-means 过程。"
+        },
+        {
+          "prompt": "其他概念题记不太清。"
+        },
+        {
+          "prompt": "B+ 树：手画树，多个小问。设定不同于例题，回忆写作「左 3 右 2」。原树图未给出。",
+          "missing": "原回忆未给出这棵 B+ 树的图或键值。"
+        },
+        {
+          "prompt": "SQL：手写代码，多个小问。题目下方提供常用语句的名称和顺序。"
+        },
+        {
+          "prompt": "关系代数：一小问，分数不多。具体式子未给出。"
+        },
+        {
+          "prompt": "计算 Min-Max。具体数据未给出。"
+        },
+        {
+          "prompt": "根据文字陈述计算 accuracy 和 precision，未给表格。具体数据未给出。"
+        },
+        {
+          "prompt": "随机化回答中的强制回答设计：给出说真话的比例、必须回答 True 的比例、必须回答 False 的比例（三者之和为 1），以及观测到回答为 True 的比例，反推真实比例。具体数值未给出。"
+        },
+        {
+          "prompt": "该届未考正则表达式，也未考分箱。"
+        }
+      ]
+    },
+    {
+      "term": "25 Fall",
+      "summary": "闭卷回忆，约五道大题，小题多为 3–4 分。覆盖数据概念、分箱与正则、B+ 树、SQL，以及图/异常检测与 LLM 相关简答。Q1 第 8 小题原回忆为空。",
+      "url": "https://www.yuque.com/mjwade/brgxr1/imdsnvn82h05urhk",
+      "questions": [
+        {
+          "prompt": "Q1（约 36 分）概念简答。每道小题基本上都是 3、4 分。"
+        },
+        {
+          "prompt": "区分 structured / unstructured / semi-structured data types，至少给出 1 个关键特征和 2 个例子（约 6 分）。"
+        },
+        {
+          "prompt": "什么是 web scraper，并给 2 个应用例子。原回忆写作 web scapar。"
+        },
+        {
+          "prompt": "给出 3 种 data transformation 方法。"
+        },
+        {
+          "prompt": "比较 bar chart 与 histogram，并各给一个适用场景。"
+        },
+        {
+          "prompt": "什么是 Matrix Factorization，它在推荐系统中的至少一项关键作用。"
+        },
+        {
+          "prompt": "处理 missing values 的方法，以及如何用 LLM 实现。"
+        },
+        {
+          "prompt": "描述一种 anomaly detection 方法。问法考生不完全确定。"
+        },
+        {
+          "prompt": "Q1 第 8 小题原回忆为空。",
+          "missing": "原回忆此处空白。"
+        },
+        {
+          "prompt": "说明 binning 的作用，并给出一种 bin 方法。"
+        },
+        {
+          "prompt": "对含 15 个整数的数组做 equal-frequency binning，分成 3 组，分别给出 bin means 与 bin boundaries 处理后的结果。边界情况包含分组后等于分割值的数据（约 3 分）。原数组未给出。",
+          "missing": "原回忆未给出这 15 个整数。"
+        },
+        {
+          "prompt": "正则：提取电话号码。"
+        },
+        {
+          "prompt": "正则：提取以 ing 结尾的单词。"
+        },
+        {
+          "prompt": "正则：提取 IPv4 地址。"
+        },
+        {
+          "prompt": "Q3 B+ 树（约 18 分）：给定一棵阶数为 4 的树。问叶节点至少应有多少 entries，内部节点至少应有多少指针；然后做插入，再基于插入后的树做删除。",
+          "missing": "原回忆未给出这棵 B+ 树的图或键值。"
+        },
+        {
+          "prompt": "Q4 SQL（约 18 分）。各小题通常要求 2–3 个排序键，升降序都可能出现。卷面提供关系代数写法、常用 SQL 关键字和 IF 函数。",
+          "figure": {
+            "type": "schema",
+            "caption": "回忆给出的表结构，未给出具体行数据。",
+            "tables": [
+              {
+                "name": "Players",
+                "columns": [
+                  "player_id",
+                  "name",
+                  "mask"
+                ]
+              },
+              {
+                "name": "Grades",
+                "columns": [
+                  "Grade（A–F）",
+                  "min_mask",
+                  "max_mask"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "列出 mask ≥ 75 的 player_id, name, mask。"
+        },
+        {
+          "prompt": "列出所有 player 的 player_id, name, grade。"
+        },
+        {
+          "prompt": "列出等级为 A 或 B 的 player_id, name, mask。"
+        },
+        {
+          "prompt": "列出所有 player 的 name, mask, grade；当 grade 为 F 时 name 显示为 REMEDIAL（约 6 分）。"
+        },
+        {
+          "prompt": "Q5（约 16 分）：如何表示题目中的网络（约 2 分）。原网络图未给出。",
+          "missing": "原回忆未给出该网络图。"
+        },
+        {
+          "prompt": "写出 adjacency matrix（约 3 分）。"
+        },
+        {
+          "prompt": "说明 LLM 如何利用时间、地点与文本语义，比传统统计或聚类方法更好地检测异常（约 4 分）。"
+        },
+        {
+          "prompt": "若数据集没有异常标签，应选 supervised / semi-supervised / unsupervised 中的哪一类，并简述步骤（约 4 分）。"
+        },
+        {
+          "prompt": "最后一小题考生只记得与 random choice 有关（约 3 分）。"
+        }
+      ],
+      "academicYear": "2025/26 Sem A",
+      "detailLevel": "questions"
+    }
+  ],
+  "resources": []
 }

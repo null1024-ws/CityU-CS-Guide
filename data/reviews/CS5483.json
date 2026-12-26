@@ -2,39 +2,67 @@
   "courseCode": "CS5483",
   "fields": {
     "difficulty": {
-      "value": "medium",
-      "label": "适中",
-      "confidence": "confirmed",
-      "sourceCount": 4,
-      "distinctSources": 4
+      "value": "hard",
+      "label": "较难",
+      "confidence": "disputed",
+      "sourceCount": 3,
+      "distinctSources": 3,
+      "noteIds": [
+        "669e38ab0000000027018fc3",
+        "66bf27a800000000250322f8",
+        "682d5b26000000000c039eaf"
+      ],
+      "variants": {
+        "hard": 2,
+        "easy": 1
+      }
     },
     "grading": {
-      "value": "harsh",
-      "label": "压分",
+      "value": "fair",
+      "label": "给分一般",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "669e38ab0000000027018fc3"
+      ]
     },
     "workload": {
       "value": "heavy",
       "label": "繁重",
       "confidence": "confirmed",
-      "sourceCount": 4,
-      "distinctSources": 3
-    },
-    "hasRecording": {
-      "value": "unknown",
-      "confidence": "unknown",
-      "sourceCount": 0,
-      "label": "暂无数据"
-    },
-    "attendance": {
-      "value": "unknown",
-      "confidence": "unknown",
-      "sourceCount": 0,
-      "label": "暂无数据"
+      "sourceCount": 3,
+      "distinctSources": 3,
+      "noteIds": [
+        "669e38ab0000000027018fc3",
+        "69fdd97b000000003601efb7",
+        "6a773731000000002500a5fa"
+      ]
     },
     "examFormat": {
+      "value": "computer",
+      "label": "上机考",
+      "confidence": "confirmed",
+      "sourceCount": 4,
+      "distinctSources": 4,
+      "noteIds": [
+        "682e95a7000000002301c25e",
+        "68a5b6d5000000001d00171a",
+        "6a0c1fc800000000080325e9",
+        "6a773731000000002500a5fa"
+      ]
+    },
+    "attendance": {
+      "value": "not_strict",
+      "label": "考勤松",
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "noteIds": [
+        "6a0c1fc800000000080325e9"
+      ]
+    },
+    "hasRecording": {
       "value": "unknown",
       "confidence": "unknown",
       "sourceCount": 0,
@@ -47,15 +75,6 @@
   ],
   "sources": [
     {
-      "noteId": "68a5b6d5000000001d00171a",
-      "url": "https://www.xiaohongshu.com/explore/68a5b6d5000000001d00171a?xsec_token=ABLbCQKSaUlLosgQZx1LBINEjZs2hLSND3wwOmdeOnIG8=",
-      "excerpt": "课名含 data warehouse，实际大部分是数据挖掘。课上 PPT 常留空、边讲边填。作业在老师部署的 JupyterLab 完成，Python + Weka，引导细。Problem Sets 与 Project 1 工作量不大，主要在 Project 2。期中期末线下机考，有模拟考。机考可逐题 check：失败扣分，不 check 则错题零分。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityU CS 选课血泪史6⃣"
-    },
-    {
       "noteId": "6a773731000000002500a5fa",
       "url": "https://www.xiaohongshu.com/explore/6a773731000000002500a5fa?xsec_token=ABRyAyBO3vKWbhccHEGpLfyOsS7XOb37bBAFXgSgK9B7I=",
       "excerpt": "MIT 背景老师，注重互动。每周 tutorial 量大但总分很少，没时间可放弃。个人 project 类似实验。小组 project 需录 presentation 并互评。期中期末用特制上机系统，可多次 check、错一次扣分，考前有模拟。熵计算几乎必考。概念题相对难。",
@@ -65,13 +84,22 @@
       "postTitle": "CityU Msc CS选课指南SEMB（下）（划水版）"
     },
     {
-      "noteId": "682d5b26000000000c039eaf",
-      "url": "https://www.xiaohongshu.com/explore/682d5b26000000000c039eaf?xsec_token=ABj8Mw-n4dJH8eywK3h7ZzXDBCztHqPWY9V-tjjcHk2BY=",
-      "excerpt": "约 10 次 tutorial 共 5%、个人 project 10%、小组 15%、期中 20%、期末 50%。tutorial 耗时、性价比低。期中期末有人觉得简单。某年期末考过 DBSCAN、BUC 排序、OPTICS、linkage/k-means、Apriori、FOIL/信息增益等，未考第十二章数据仓库。",
+      "noteId": "6a0c1fc800000000080325e9",
+      "url": "https://www.xiaohongshu.com/explore/6a0c1fc800000000080325e9?xsec_token=AB5R6guwSBj6EA1pFvWy5NXFfKEmlmrALa0OMg_f1kQTI=",
+      "excerpt": "讲课质量口碑好。机考有 check，考完能大致知道分数。大量 tutorial 合计仅 5 分，对考试帮助不大。期中偏 evaluation 与信息熵。期末大题含 DBSCAN、OPTICS、BUC 与 evaluation。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "Cityu cs semB 课程测评"
+      "postTitle": "cityu CS课程评价(二)"
+    },
+    {
+      "noteId": "68a5b6d5000000001d00171a",
+      "url": "https://www.xiaohongshu.com/explore/68a5b6d5000000001d00171a?xsec_token=ABLbCQKSaUlLosgQZx1LBINEjZs2hLSND3wwOmdeOnIG8=",
+      "excerpt": "课名含 data warehouse，实际大部分是数据挖掘。课上 PPT 常留空、边讲边填。作业在老师部署的 JupyterLab 完成，Python + Weka，引导细。Problem Sets 与 Project 1 工作量不大，主要在 Project 2。期中期末线下机考，有模拟考。机考可逐题 check：失败扣分，不 check 则错题零分。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "CityU CS 选课血泪史6⃣"
     },
     {
       "noteId": "682e95a7000000002301c25e",
@@ -83,15 +111,6 @@
       "postTitle": "港城计算机 CityU CS 学期B 选课"
     },
     {
-      "noteId": "66bf27a800000000250322f8",
-      "url": "https://www.xiaohongshu.com/explore/66bf27a800000000250322f8?xsec_token=AB-xgSHmDbSXkGFlv0-KwRmPlRUO1Ep8Swb_ryhGds79E=",
-      "excerpt": "含 assignment、project、期中、期末，tutorial 为附加分。强度略低于 ML，由浅入深。期中期末机答，听课或回放后复习 PPT 不难。project 不必很难，但细节要求高，presentation 会被追问报告里写含糊的地方。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityU Msc Computer Science选课2"
-    },
-    {
       "noteId": "682dfcfd00000000120000d9",
       "url": "https://www.xiaohongshu.com/explore/682dfcfd00000000120000d9?xsec_token=ABj8Mw-n4dJH8eywK3h7ZzXJmN-5eCm9wsW5rxrkWekUY=",
       "excerpt": "与 CS5489 在聚类、决策树等有挂钩。有 Zoom 和回放。tutorial 占比低但量大，用 Weka。期中期末均为机房机考、半交互系统，需提前熟悉。有个人 project 和小组作业，多在 Jupyter 提交。",
@@ -101,13 +120,22 @@
       "postTitle": "CityU CS SEMB"
     },
     {
-      "noteId": "6a0c1fc800000000080325e9",
-      "url": "https://www.xiaohongshu.com/explore/6a0c1fc800000000080325e9?xsec_token=AB5R6guwSBj6EA1pFvWy5NXFfKEmlmrALa0OMg_f1kQTI=",
-      "excerpt": "讲课质量口碑好。机考有 check，考完能大致知道分数。大量 tutorial 合计仅 5 分，对考试帮助不大。期中偏 evaluation 与信息熵。期末大题含 DBSCAN、OPTICS、BUC 与 evaluation。",
+      "noteId": "682d5b26000000000c039eaf",
+      "url": "https://www.xiaohongshu.com/explore/682d5b26000000000c039eaf?xsec_token=ABj8Mw-n4dJH8eywK3h7ZzXDBCztHqPWY9V-tjjcHk2BY=",
+      "excerpt": "约 10 次 tutorial 共 5%、个人 project 10%、小组 15%、期中 20%、期末 50%。tutorial 耗时、性价比低。期中期末有人觉得简单。某年期末考过 DBSCAN、BUC 排序、OPTICS、linkage/k-means、Apriori、FOIL/信息增益等，未考第十二章数据仓库。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "cityu CS课程评价(二)"
+      "postTitle": "Cityu cs semB 课程测评"
+    },
+    {
+      "noteId": "66bf27a800000000250322f8",
+      "url": "https://www.xiaohongshu.com/explore/66bf27a800000000250322f8?xsec_token=AB-xgSHmDbSXkGFlv0-KwRmPlRUO1Ep8Swb_ryhGds79E=",
+      "excerpt": "含 assignment、project、期中、期末，tutorial 为附加分。强度略低于 ML，由浅入深。期中期末机答，听课或回放后复习 PPT 不难。project 不必很难，但细节要求高，presentation 会被追问报告里写含糊的地方。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "CityU Msc Computer Science选课2"
     },
     {
       "noteId": "669e38ab0000000027018fc3",
@@ -120,5 +148,17 @@
     }
   ],
   "commentSources": [],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-08-08",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "暂无",
+    "midterm": "暂无",
+    "final": "暂无",
+    "group": "暂无",
+    "other": "",
+    "note": "社区尚未给出可核对的成绩构成。",
+    "confidence": "unknown"
+  },
+  "examRecalls": [],
+  "resources": []
 }

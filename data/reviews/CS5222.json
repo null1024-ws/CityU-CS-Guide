@@ -4,78 +4,123 @@
     "difficulty": {
       "value": "medium",
       "label": "适中",
-      "confidence": "confirmed",
-      "sourceCount": 10,
-      "distinctSources": 7
+      "confidence": "disputed",
+      "sourceCount": 6,
+      "distinctSources": 6,
+      "noteIds": [
+        "66bb33d10000000025030553",
+        "677bb65b000000001b0013a4",
+        "677bef1a000000001800eca7",
+        "695cf7a800000000220313b8",
+        "6a0c17bd000000000702ea2c",
+        "6a7729bb0000000005020799"
+      ],
+      "variants": {
+        "medium": 5,
+        "easy": 3
+      }
     },
     "hasRecording": {
       "value": "true",
       "label": "有回放",
       "confidence": "confirmed",
       "sourceCount": 3,
-      "distinctSources": 3
+      "distinctSources": 3,
+      "noteIds": [
+        "676793ee000000000b00d2b1",
+        "677bb65b000000001b0013a4",
+        "68345b41000000002100ef66"
+      ]
     },
     "examFormat": {
       "value": "open_book",
       "label": "开卷",
       "confidence": "confirmed",
-      "sourceCount": 12,
-      "distinctSources": 10
+      "sourceCount": 11,
+      "distinctSources": 11,
+      "noteIds": [
+        "676793ee000000000b00d2b1",
+        "677bb65b000000001b0013a4",
+        "677bef1a000000001800eca7",
+        "677ca41c000000001703a42a",
+        "68345b41000000002100ef66",
+        "68ab30eb000000001d034d6b",
+        "695baaae000000000b00bc31",
+        "695c948d000000002102ad0b",
+        "695cf7a800000000220313b8",
+        "6a7729bb0000000005020799",
+        "6b1dbbeb000000000c00e7bb"
+      ]
     },
     "grading": {
       "value": "harsh",
       "label": "压分",
-      "confidence": "confirmed",
+      "confidence": "disputed",
       "sourceCount": 3,
-      "distinctSources": 3
+      "distinctSources": 3,
+      "noteIds": [
+        "68ab30eb000000001d034d6b",
+        "695baaae000000000b00bc31",
+        "695c948d000000002102ad0b"
+      ],
+      "variants": {
+        "harsh": 2,
+        "generous": 1
+      }
     },
     "workload": {
       "value": "medium",
       "label": "适中",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "695cf7a800000000220313b8"
+      ]
     },
     "attendance": {
       "value": "not_strict",
       "label": "考勤松",
-      "confidence": "reported",
+      "confidence": "confirmed",
       "sourceCount": 2,
-      "distinctSources": 1,
-      "note": "帖子写不考勤。本学期同样不设考勤。"
+      "distinctSources": 2,
+      "noteIds": [
+        "695cf7a800000000220313b8",
+        "6a0c17bd000000000702ea2c"
+      ]
     }
   },
   "tips": [
-    "必修。期末开卷约占七成，题型多与 Tutorial/Assignment 相近，考前过一遍并带打印 PPT 即可；无小组项目、无期中、无考勤。",
-    "教材为自顶向下计网，与本科谢希仁/408 侧重不同；作业多为课后题改写，勿直接抄答案，TA 给分较严。"
+    "必修。26 Fall 期末开卷约占七成，题量明显大于往年，约十一道大题；仅约一半题型接近 Tutorial/Assignment，且不能打印教材，其他资料不限页数。",
+    "平时约三成（三次作业、Wireshark、研究报告），无小组、无期中；有人反馈答题纸写在试题册空白处，勿误用分发的草稿纸。"
   ],
   "sources": [
     {
-      "noteId": "677bb65b000000001b0013a4",
-      "url": "https://www.xiaohongshu.com/explore/677bb65b000000001b0013a4?xsec_token=ABrBs_Tyf5yyUss1RtIfuoAMpO9mDjxMO10iPyNokZy7M=",
-      "excerpt": "教材为《计算机网络：自顶向下》，与本科谢希仁/408 侧重不同。三个 Problem Set、一篇 Research Report、一次 Wireshark，难度不高。老师讲解清楚，有 Zoom。期末开卷可带打印 PPT。考题约七成类似 Tutorial/Assignment，题量不小。",
+      "noteId": "6b2555ab000000002901302b",
+      "url": "https://www.xiaohongshu.com/explore/6b2555ab000000002901302b?xsec_token=ABb2lCRxxfBO0sE4tNyaCc10T563SKJmmVyhgqlRzJA_4=",
+      "excerpt": "26 Fall：30% 三次作业 + Wireshark + report，70% 开卷期末，无小组、有回放。今年期末题量偏大，内容来自 Tutorial 变体与 PPT 案例，含时延、Reno、IP 掩码与分片等。",
       "extractedFrom": [
-        "post_body"
+        "ocr"
       ],
-      "postTitle": "CS终于出成绩啦！双A拿下附期末速成建议"
+      "postTitle": "cityu ec SemA"
     },
     {
-      "noteId": "68345b41000000002100ef66",
-      "url": "https://www.xiaohongshu.com/explore/68345b41000000002100ef66?xsec_token=ABD3MHiD_BCmA_DFiXj_aOjVAWDxzsSp-rHHeUsTmBsI8=",
-      "excerpt": "授课教师 Man Hon Michael Cheung。内容基于计网教材，与本科计网重合度高。Tutorial 带练对期末帮助大，有线上课。无小组项目，仅较简单的 Wireshark。作业多为课后题改写，直接抄答案有被抓风险。期末完全开卷、覆盖课上内容，题量大。",
+      "noteId": "6b1dbbeb000000000c00e7bb",
+      "url": "https://www.xiaohongshu.com/explore/6b1dbbeb000000000c00e7bb?xsec_token=ABK3s33NWVqMayb-if5zv714PXw4tctvrkqlvfCMSyX2s=",
+      "excerpt": "2026/27 Sem A：30% 平时 + 70% 开卷期末，不限页数但不能带教材。期末约十一道大题，题量大、范围广，仅约一半接近 Tutorial/Assignment；含 TCP、IP、Dijkstra、CSMA/CD、无线等。",
       "extractedFrom": [
-        "post_body"
+        "ocr"
       ],
-      "postTitle": "Cityu Msc CS SemA课程评价（上）"
+      "postTitle": "CityU CS MSc SemA 期末记录 &课程评价"
     },
     {
-      "noteId": "695baaae000000000b00bc31",
-      "url": "https://www.xiaohongshu.com/explore/695baaae000000000b00bc31?xsec_token=ABwa4erALNUbl0wtp1mvQPTVgaffraaJGuwg1eTe3eF_4=",
-      "excerpt": "三个小作业、一篇研究报告、一次 Wireshark。TA 对作业给分较严，小错可能整题零分。报告和 Wireshark 给分尚可。重点复习 Tutorial，开卷时带上 Tutorial 问答即可。lecture notes 很厚可酌量带。有一题用到高中程度微积分。",
+      "noteId": "6ad19468000000000a0241d6",
+      "url": "https://www.xiaohongshu.com/explore/6ad19468000000000a0241d6?xsec_token=ABbc5f3B_1N2WncIiYXgI9z4wdd2E5jJJXgn1wAPyxC2A=",
+      "excerpt": "26 Fall 中期记录：计网对非科班偏难，有教科书习题、Tutorial 与作业；考核含 Wireshark、研究报告与期末。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "CityU MSc CS Sem A课程评价"
+      "postTitle": "港城SEMA中期记录（学习篇-跨专业视角-必修）"
     },
     {
       "noteId": "6a7729bb0000000005020799",
@@ -96,33 +141,211 @@
       "postTitle": "CityU EC semA选课锐评（上）"
     },
     {
-      "noteId": "676793ee000000000b00d2b1",
-      "url": "https://www.xiaohongshu.com/explore/676793ee000000000b00d2b1?xsec_token=AB31yjXUEPGDkbmBuP1UCx10tD8c4A2YKtb5PWTQiH2J0=",
-      "excerpt": "必修。老师英语清晰，每节有 Zoom 回放。平时分约 30%（三次 assignment、research paper、Wireshark），期末 70% 开卷。有人几乎不去课、考前跟 tutorial 也能过，属速成个例。",
+      "noteId": "695baaae000000000b00bc31",
+      "url": "https://www.xiaohongshu.com/explore/695baaae000000000b00bc31?xsec_token=ABwa4erALNUbl0wtp1mvQPTVgaffraaJGuwg1eTe3eF_4=",
+      "excerpt": "三个小作业、一篇研究报告、一次 Wireshark。TA 对作业给分较严，小错可能整题零分。报告和 Wireshark 给分尚可。重点复习 Tutorial，开卷时带上 Tutorial 问答即可。lecture notes 很厚可酌量带。有一题用到高中程度微积分。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "cityu cs semA选课攻略（期末速成版）"
-    },
-    {
-      "noteId": "66bb33d10000000025030553",
-      "url": "https://www.xiaohongshu.com/explore/66bb33d10000000025030553?xsec_token=ABfJn-_AQHhYCFy7k5eFXg3HsLCGF5UuR2zpDLQGII-Fs=",
-      "excerpt": "成绩为 assignment 加 final。每章结束后有作业，另有 Wireshark 和网络技术调查报告。final 占比最大、题量较多。知识点较碎，需要听课。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityU Msc Computer Science选课1"
-    },
-    {
-      "noteId": "677ca41c000000001703a42a",
-      "url": "https://www.xiaohongshu.com/explore/677ca41c000000001703a42a?xsec_token=AB4XEJFVrKtPGxZKcCRHwnXPuU33TUuP41QbYOEZOnKnQ=",
-      "excerpt": "三次 assignment 15%、research report 5%、Wireshark 10%、开卷期末 70%。assignment 来自自顶向下课后题，整份照抄可能零分。final 宜重点复习 tutorial。有人遇到十一个大题写不完，零基础压力大。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "Cityu cs semA 课程测评"
+      "postTitle": "CityU MSc CS Sem A课程评价"
     }
   ],
   "commentSources": [],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-12-18",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "30%",
+    "midterm": "无",
+    "final": "70%",
+    "group": "无",
+    "other": "含三次作业 15%、Wireshark 10%、研究报告 5%（26 Fall 单源）",
+    "note": "26 Fall 与多数旧帖一致为 30/70；旧帖拆分为 15/10/5/70。",
+    "confidence": "reported"
+  },
+  "examRecalls": [
+    {
+      "term": "26 Fall",
+      "summary": "开卷纸笔 2 小时，十一道左右大题，每道含若干小题，覆盖广、题量大。含 TCP（慢启动、丢包序号）、时延、拥塞 Reno、IP 掩码与分片、Dijkstra、CSMA/CD、GBN、无线等；仅部分题能在材料里找到高度相似题，不能带自顶向下教材。",
+      "url": "https://www.xiaohongshu.com/explore/6b1dbbeb000000000c00e7bb?xsec_token=ABK3s33NWVqMayb-if5zv714PXw4tctvrkqlvfCMSyX2s=",
+      "noteId": "6b1dbbeb000000000c00e7bb",
+      "academicYear": "2026/27 Sem A",
+      "detailLevel": "topics",
+      "questions": [
+        {
+          "prompt": "时延计算。另一来源还提到拥塞 Reno、IP 有类/无类掩码、拆分 IP 数据报后倒推。"
+        },
+        {
+          "prompt": "TCP：慢启动折线图。"
+        },
+        {
+          "prompt": "TCP：字节编号与丢包。"
+        },
+        {
+          "prompt": "文件分发。"
+        },
+        {
+          "prompt": "BitTorrent。"
+        },
+        {
+          "prompt": "Dijkstra 最短路径。"
+        },
+        {
+          "prompt": "交换机相关题。回忆未给出具体问法。"
+        },
+        {
+          "prompt": "IP 地址相关题。"
+        },
+        {
+          "prompt": "CSMA/CD。"
+        },
+        {
+          "prompt": "GBN。"
+        },
+        {
+          "prompt": "窗口利用率。"
+        },
+        {
+          "prompt": "IPv4。"
+        },
+        {
+          "prompt": "无线，回忆为最后一道。第七章另有一题，具体题干未给出。"
+        }
+      ]
+    },
+    {
+      "term": "25 Fall",
+      "summary": "开卷回忆，题目顺序不完全确定。多为计算与协议分析，部分题由 Tutorial 或更早试卷改数据。缺图、缺数值处按回忆保留，不补造条件。",
+      "url": "https://www.yuque.com/mjwade/brgxr1/ztpmkrffqppp3iac",
+      "questions": [
+        {
+          "prompt": "计算 propagation delay。考生不确定是否同时要求计算 transmission delay。"
+        },
+        {
+          "prompt": "Annie 用浏览器发邮件，Bob 使用类似 Outlook 的非网页客户端。两人互发邮件共经历 6 段传输，写出每一段使用的协议。考场图在回忆配图基础上有改动，每条箭头对应一段传输。",
+          "figure": {
+            "type": "svg",
+            "id": "cs5222-mail",
+            "caption": "回忆配图：浏览器客户端经 SMTP 到邮件服务器，再经 SMTP 到另一服务器，最后由 mail access protocol（如 POP/IMAP）交给非网页客户端。考试图在此基础上有改动，未按考场原图复原。"
+          }
+        },
+        {
+          "prompt": "Tutorial 1 第 1 题 (b) 的变形：Tutorial 给出了具体数值，考试改为求通用公式。"
+        },
+        {
+          "prompt": "Tutorial 3 第 3 题的变形：Tutorial 中的 8 个 small objects 改为 15 个。"
+        },
+        {
+          "prompt": "计算 TCP 报文按 16-bit word 划分后的 checksum。"
+        },
+        {
+          "prompt": "Tutorial 8 第 2 题的变形：datagram 由 1600 bytes 改为 2020 bytes，MTU 由 500 bytes 改为 820 bytes。问产生多少 fragments，以及每个 fragment 的大小与 offset。"
+        },
+        {
+          "prompt": "回忆写作「21Fall 的期末考试卷第 4 题」，未给出该题题干。"
+        },
+        {
+          "prompt": "子网划分：两个子网地址均为 192.168.23.1/x 形式。一个子网需容纳 46 台主机，另一个主机数考生未记清（可能约 84，且小于 128）。考生记得题干可能出现 continuous 和最少 IP 数量，但具体表述不确定，后半句曾由回忆者借助 AI 补写。求各子网 address block，并判断这些地址是私有还是公有。"
+        },
+        {
+          "prompt": "Dijkstra 最短路径：按给定表格逐步填写，并画出 shortest-path tree。",
+          "figure": {
+            "type": "table",
+            "caption": "回忆配图中的 Dijkstra 表。原图下方网络拓扑被截断，未补画缺失的边与节点。",
+            "headers": [
+              "Step",
+              "N'",
+              "D(t),p(t)",
+              "D(u),p(u)",
+              "D(v),p(v)",
+              "D(w),p(w)",
+              "D(y),p(y)",
+              "D(z),p(z)"
+            ],
+            "rows": [
+              [
+                "0",
+                "x",
+                "∞",
+                "∞",
+                "3,x",
+                "6,x",
+                "6,x",
+                "8,x"
+              ],
+              [
+                "1",
+                "xv",
+                "7,v",
+                "6,v",
+                "",
+                "6,x",
+                "6,x",
+                "8,x"
+              ],
+              [
+                "2",
+                "xvu",
+                "7,v",
+                "",
+                "",
+                "6,x",
+                "6,x",
+                "8,x"
+              ],
+              [
+                "3",
+                "xvuw",
+                "7,v",
+                "",
+                "",
+                "",
+                "6,x",
+                "8,x"
+              ],
+              [
+                "4",
+                "xvuwy",
+                "7,v",
+                "",
+                "",
+                "",
+                "",
+                "8,x"
+              ],
+              [
+                "5",
+                "xvuwyt",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "8,x"
+              ],
+              [
+                "6",
+                "xvuwytz",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
+          "missing": "原回忆配图中的网络拓扑只露出一部分，节点与边无法完整复原。"
+        },
+        {
+          "prompt": "多节点接入效率题，接近更早试卷并改动：节点发送概率 p = 0.3；删去原 a 小问，新增一问——p 取何值时该 four-node system 的 efficiency 最高。"
+        },
+        {
+          "prompt": "计算 CRC：generator 为 4 bit，数据为 8 bit，求 remainder。可对照 Assignment 3 第 1 问的做法。"
+        }
+      ],
+      "academicYear": "2025/26 Sem A",
+      "detailLevel": "questions"
+    }
+  ],
+  "resources": []
 }

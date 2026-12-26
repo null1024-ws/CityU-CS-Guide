@@ -4,19 +4,32 @@
     "difficulty": {
       "value": "hard",
       "label": "较难",
-      "confidence": "confirmed",
+      "confidence": "disputed",
       "sourceCount": 4,
-      "distinctSources": 4
+      "distinctSources": 4,
+      "noteIds": [
+        "669e38ab0000000027018fc3",
+        "682d5b26000000000c039eaf",
+        "6878c023000000002400e000",
+        "6a0be1210000000035024644"
+      ],
+      "variants": {
+        "hard": 3,
+        "medium": 1
+      }
     },
     "grading": {
-      "value": "harsh",
-      "label": "压分",
+      "value": "mixed",
+      "label": "说法不一",
       "confidence": "disputed",
       "sourceCount": 2,
       "distinctSources": 2,
-      "note": "来源说法不一：压分×1、给分友好×1",
+      "noteIds": [
+        "669e38ab0000000027018fc3",
+        "6a0c1fc800000000080325e9"
+      ],
       "variants": {
-        "harsh": 1,
+        "fair": 1,
         "generous": 1
       }
     },
@@ -25,22 +38,36 @@
       "label": "开卷",
       "confidence": "confirmed",
       "sourceCount": 5,
-      "distinctSources": 5
+      "distinctSources": 5,
+      "noteIds": [
+        "682d5b26000000000c039eaf",
+        "682dfcfd00000000120000d9",
+        "6a0bd76e000000003700f86f",
+        "6a0be1210000000035024644",
+        "6a0f2914000000003501f1b4"
+      ]
     },
     "workload": {
       "value": "heavy",
       "label": "繁重",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
-    },
-    "hasRecording": {
-      "value": "unknown",
-      "confidence": "unknown",
-      "sourceCount": 0,
-      "label": "暂无数据"
+      "distinctSources": 1,
+      "noteIds": [
+        "6a0bd76e000000003700f86f"
+      ]
     },
     "attendance": {
+      "value": "not_strict",
+      "label": "考勤松",
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "noteIds": [
+        "6a0c1fc800000000080325e9"
+      ]
+    },
+    "hasRecording": {
       "value": "unknown",
       "confidence": "unknown",
       "sourceCount": 0,
@@ -53,13 +80,13 @@
   ],
   "sources": [
     {
-      "noteId": "682d5b26000000000c039eaf",
-      "url": "https://www.xiaohongshu.com/explore/682d5b26000000000c039eaf?xsec_token=ABj8Mw-n4dJH8eywK3h7ZzXDBCztHqPWY9V-tjjcHk2BY=",
-      "excerpt": "约三次 assignment 20%、两次 paper review 15%、project 25%、期末 40%。开卷，考前划的重点即考点。课件例题少，计算和画图几乎都会考（虚拟化、调度、Chord、WFQ、token bucket 等）。题量大，想混学分的不建议选。",
+      "noteId": "6a0f2914000000003501f1b4",
+      "url": "https://www.xiaohongshu.com/explore/6a0f2914000000003501f1b4?xsec_token=ABp3M15AaHTe7EJKyjHo9zD4bhAoAymljISCJ_zahf50Q=",
+      "excerpt": "作业三次，鼓捣 AWS，难度不大。论文阅读两次。project 可选偏业务主题，一天也能交，但分数会低。考试开卷、题非常多。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "Cityu cs semB 课程测评"
+      "postTitle": "cityu cs semb选课总结（混子版"
     },
     {
       "noteId": "6a0c1fc800000000080325e9",
@@ -71,15 +98,6 @@
       "postTitle": "cityu CS课程评价(二)"
     },
     {
-      "noteId": "682dfcfd00000000120000d9",
-      "url": "https://www.xiaohongshu.com/explore/682dfcfd00000000120000d9?xsec_token=ABj8Mw-n4dJH8eywK3h7ZzXJmN-5eCm9wsW5rxrkWekUY=",
-      "excerpt": "偏开发，tutorial 有 AWS 实操。从 Linux、计网、OS 讲起，核心是云计算（调度、Mesos 等），末尾衔接一点机器学习。有小组作业、平时作业和 paper review。考试题量大，可带资料。偏开发的人相对觉得不难。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityU CS SEMB"
-    },
-    {
       "noteId": "6a0be1210000000035024644",
       "url": "https://www.xiaohongshu.com/explore/6a0be1210000000035024644?xsec_token=ABhbQcz06VLSSPUzCUuOMVTBh5a1Z9Ph6bRU_dcPZPbpo=",
       "excerpt": "PPT 偏简略且常为 PDF。小组作业可单人完成。开卷考试难度偏高，计算和画图题量大。建议自备重点纸、计算器、铅笔和尺子。",
@@ -87,6 +105,15 @@
         "post_body"
       ],
       "postTitle": "CityU MSc CS Sem B课程评价（全A上岸啦）"
+    },
+    {
+      "noteId": "6a0bd76e000000003700f86f",
+      "url": "https://www.xiaohongshu.com/explore/6a0bd76e000000003700f86f?xsec_token=ABhbQcz06VLSSPUzCUuOMVTFnDu0p-O2fdsPAHbpU2Qn4=",
+      "excerpt": "无 quiz。三作业、两 paper review、一小组项目。无期中，期末全开卷。作业偏多。期末内容与计算都多，两小时常写不完，即使打印全部 PPT 也未必找得到。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "CityU CS Master SemB"
     },
     {
       "noteId": "6878c023000000002400e000",
@@ -98,22 +125,22 @@
       "postTitle": "🇭🇰CityU CS SemB选课"
     },
     {
-      "noteId": "6a0f2914000000003501f1b4",
-      "url": "https://www.xiaohongshu.com/explore/6a0f2914000000003501f1b4?xsec_token=ABp3M15AaHTe7EJKyjHo9zD4bhAoAymljISCJ_zahf50Q=",
-      "excerpt": "作业三次，鼓捣 AWS，难度不大。论文阅读两次。project 可选偏业务主题，一天也能交，但分数会低。考试开卷、题非常多。",
+      "noteId": "682dfcfd00000000120000d9",
+      "url": "https://www.xiaohongshu.com/explore/682dfcfd00000000120000d9?xsec_token=ABj8Mw-n4dJH8eywK3h7ZzXJmN-5eCm9wsW5rxrkWekUY=",
+      "excerpt": "偏开发，tutorial 有 AWS 实操。从 Linux、计网、OS 讲起，核心是云计算（调度、Mesos 等），末尾衔接一点机器学习。有小组作业、平时作业和 paper review。考试题量大，可带资料。偏开发的人相对觉得不难。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "cityu cs semb选课总结（混子版"
+      "postTitle": "CityU CS SEMB"
     },
     {
-      "noteId": "6a0bd76e000000003700f86f",
-      "url": "https://www.xiaohongshu.com/explore/6a0bd76e000000003700f86f?xsec_token=ABhbQcz06VLSSPUzCUuOMVTFnDu0p-O2fdsPAHbpU2Qn4=",
-      "excerpt": "无 quiz。三作业、两 paper review、一小组项目。无期中，期末全开卷。作业偏多。期末内容与计算都多，两小时常写不完，即使打印全部 PPT 也未必找得到。",
+      "noteId": "682d5b26000000000c039eaf",
+      "url": "https://www.xiaohongshu.com/explore/682d5b26000000000c039eaf?xsec_token=ABj8Mw-n4dJH8eywK3h7ZzXDBCztHqPWY9V-tjjcHk2BY=",
+      "excerpt": "约三次 assignment 20%、两次 paper review 15%、project 25%、期末 40%。开卷，考前划的重点即考点。课件例题少，计算和画图几乎都会考（虚拟化、调度、Chord、WFQ、token bucket 等）。题量大，想混学分的不建议选。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "CityU CS Master SemB"
+      "postTitle": "Cityu cs semB 课程测评"
     },
     {
       "noteId": "669e38ab0000000027018fc3",
@@ -126,5 +153,17 @@
     }
   ],
   "commentSources": [],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-05-21",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "暂无",
+    "midterm": "暂无",
+    "final": "暂无",
+    "group": "暂无",
+    "other": "",
+    "note": "社区尚未给出可核对的成绩构成。",
+    "confidence": "unknown"
+  },
+  "examRecalls": [],
+  "resources": []
 }

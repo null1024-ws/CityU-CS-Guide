@@ -12,7 +12,6 @@ import argparse
 import json
 import re
 import sys
-from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -127,8 +126,90 @@ def apply_one(review: dict, entry: dict | None) -> tuple[dict, list[str]]:
             logs.append(f"{code}: truncating {len(tips)} tips to 2")
             tips = tips[:2]
         review["tips"] = tips
-        review["lastUpdated"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         logs.append(f"{code}: set {len(tips)} editorial tip(s)")
+
+    if entry is not None and "fieldOverrides" in entry:
+        fields = dict(review.get("fields") or {})
+        for key, override in (entry.get("fieldOverrides") or {}).items():
+            if not isinstance(override, dict):
+                continue
+            # A full override replaces the scored field, including its vote counts.
+            merged = {} if "value" in override else dict(fields.get(key) or {})
+            merged.update(override)
+            fields[key] = merged
+        review["fields"] = fields
+        logs.append(f"{code}: set field override(s)")
+
+    if entry is not None and "officialNotes" in entry:
+        notes = [str(item).strip() for item in (entry.get("officialNotes") or []) if str(item).strip()]
+        review["officialNotes"] = notes
+        logs.append(f"{code}: set {len(notes)} official note(s)")
+    elif "officialNotes" not in review:
+        review["officialNotes"] = []
+
+    if entry is not None and "gradeBreakdown" in entry:
+        review["gradeBreakdown"] = entry.get("gradeBreakdown") or {}
+        logs.append(f"{code}: set grade breakdown")
+    elif "gradeBreakdown" not in review:
+        review["gradeBreakdown"] = {
+            "homework": "暂无",
+            "midterm": "暂无",
+            "final": "暂无",
+            "group": "暂无",
+            "other": "",
+            "note": "来源尚未给出可核对的成绩构成。",
+            "confidence": "unknown",
+        }
+
+    if entry is not None and "examRecalls" in entry:
+        recalls = []
+        for item in entry.get("examRecalls") or []:
+            if not isinstance(item, dict):
+                continue
+            summary = str(item.get("summary") or "").strip()
+            term = str(item.get("term") or "").strip()
+            if summary and term:
+                questions = []
+                for raw in item.get("questions") or []:
+                    if isinstance(raw, dict):
+                        prompt = str(raw.get("prompt") or raw.get("text") or "").strip()
+                        if not prompt:
+                            continue
+                        cleaned_q = dict(raw)
+                        cleaned_q["prompt"] = prompt
+                        questions.append(cleaned_q)
+                    else:
+                        text = str(raw).strip()
+                        if text:
+                            questions.append(text)
+                cleaned = dict(item)
+                if questions:
+                    cleaned["questions"] = questions
+                elif "questions" in cleaned:
+                    cleaned.pop("questions", None)
+                recalls.append(cleaned)
+        review["examRecalls"] = recalls
+        logs.append(f"{code}: set {len(recalls)} exam recall(s)")
+    elif "examRecalls" not in review:
+        review["examRecalls"] = []
+
+    if entry is not None and "resources" in entry:
+        resources = []
+        for item in entry.get("resources") or []:
+            if not isinstance(item, dict):
+                continue
+            label = str(item.get("label") or "").strip()
+            url = str(item.get("url") or "").strip()
+            if label and url:
+                cleaned = {"label": label, "url": url}
+                note = str(item.get("note") or "").strip()
+                if note:
+                    cleaned["note"] = note
+                resources.append(cleaned)
+        review["resources"] = resources
+        logs.append(f"{code}: set {len(resources)} resource link(s)")
+    elif "resources" not in review:
+        review["resources"] = []
     return review, logs
 
 

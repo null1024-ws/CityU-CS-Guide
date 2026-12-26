@@ -14,10 +14,13 @@
       "label": "暂无数据"
     },
     "workload": {
-      "value": "unknown",
-      "confidence": "unknown",
-      "sourceCount": 0,
-      "label": "暂无数据"
+      "value": "heavy",
+      "label": "繁重",
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "note": "全职实习约每周 40 小时，持续 180–210 天。",
+      "official": true
     },
     "hasRecording": {
       "value": "unknown",
@@ -32,14 +35,46 @@
       "label": "暂无数据"
     },
     "examFormat": {
-      "value": "unknown",
-      "confidence": "unknown",
-      "sourceCount": 0,
-      "label": "暂无数据"
+      "value": "pass_fail",
+      "label": "Pass/Fail",
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "note": "无笔试期末。",
+      "official": true
     }
   },
-  "tips": [],
+  "tips": [
+    "6 学分、跨 Year 2 两个学期；可做外部实习，或做导师发起的研究助理式项目。须先获批再开始。",
+    "与 CS6520 / CS6538 互斥。2026 cohort 须在 2027-01-10 前提交选课意向，2027-04-23 前提交实习证明。"
+  ],
   "sources": [],
   "commentSources": [],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "",
+  "officialNotes": [
+    "资格：全日制 MSCS；已修满至少 21 学分且完成三门必修 CS5222、CS5351、CS5481；此前未修 CS6520、CS6521、CS6538 或 EC6001。上述 Project / Internship 课程互斥，整个学位期间只能选一门。指引写明面向 2026 cohort。",
+    "成绩模式为 Pass/Fail。考核可包括报告与校内、企业导师评价。成绩于 Year 2 Semester B 结束时公布。",
+    "实习须为全职（约每周 40 小时），兼职不被接受；工作内容须与 Computer Science 或 IT 相关。学生需自行落实实习，学院可能提供雇主信息。实习地点可在香港境内或境外。",
+    "原则上只接受现场实习，远程或混合需特别批准。本人或家庭拥有的公司不能作为实习单位。",
+    "不能自行在系统里加选。须先把材料发到 csmscs@cityu.edu.hk，经实习协调人按个案批准后，由系里安排注册。未经批准就开始的实习可能不被承认。若实习未获批准，需在 Year 1 Summer Term 和/或 Year 2 补修课程以凑足毕业学分。",
+    "正式实习信须写明公司名称、岗位与职责、实习期限、每周工时，以及企业导师邮箱。学习计划须列出毕业前各学期拟修课程和预计毕业时间。逾期材料不受理。",
+    "也可改做导师指导的研究项目，但须与已修 Guided Study 区分，并提交系里规定、由导师和学生签署的确认信。",
+    "CS6521 为 6 学分，开设于 Year 2 的 Semester A 和 B。实习须完全落在 2027 年 9 月至 2028 年 4 月，时长 180 至 210 个日历日。",
+    "可拆到两家公司，但合计仍须 180–210 天、都在上述窗口内，并在 2027-04-23 前提交两份正式证明。不能提前到 2027 年 8 月开始，也不能延到 2028 年 5 月结束。",
+    "2026 cohort：2027-01-10 前提交选课意向和学习计划做预审；2027-04-23 前提交正式实习信。预审通过不等于最终批准。",
+    "修读 CS6521 意味着 Year 1 少修 6 学分，正常学制改为 2 年，最长 3 年。Year 2 Semester A 需按学校安排缴纳 6 学分学费；非本地学生须自行办理签证延期。实习期不得超出学生签证有效期。",
+    "若不及格，可在 Year 2 Summer Term 补修课程以凑足学分和 CGPA。",
+    "若走研究项目路径：题目须由导师发起，学生角色接近 Research Assistant，而不是像 CS6520 那样独立定义并主导课题。"
+  ],
+  "gradeBreakdown": {
+    "homework": "无",
+    "midterm": "无",
+    "final": "无",
+    "group": "无",
+    "other": "Pass/Fail；报告与校内、企业导师评价",
+    "note": "依据 AY2026-27 CS6538 & CS6521 实习课指引。",
+    "confidence": "reported"
+  },
+  "examRecalls": [],
+  "resources": []
 }

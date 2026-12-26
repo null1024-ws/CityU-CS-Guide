@@ -2,33 +2,45 @@
   "courseCode": "CS5351",
   "fields": {
     "examFormat": {
-      "value": "open_book",
-      "label": "开卷",
-      "confidence": "confirmed",
-      "sourceCount": 8,
-      "distinctSources": 6
+      "value": "computer",
+      "label": "上机考",
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "note": "26 Fall 期末为上机开卷；旧学期多为手写开卷。"
     },
     "difficulty": {
       "value": "hard",
       "label": "较难",
       "confidence": "confirmed",
-      "sourceCount": 3,
-      "distinctSources": 3
+      "sourceCount": 4,
+      "distinctSources": 4,
+      "noteIds": [
+        "677ca41c000000001703a42a",
+        "695c948d000000002102ad0b",
+        "6a0c17bd000000000702ea2c",
+        "6b1dbbeb000000000c00e7bb"
+      ]
     },
     "hasRecording": {
-      "value": "true",
-      "label": "有回放",
+      "value": "false",
+      "label": "无回放",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "note": "26 Fall 该学期无授课回放。"
     },
     "workload": {
-      "value": "heavy",
-      "label": "繁重",
+      "value": "mixed",
+      "label": "说法不一",
       "confidence": "disputed",
-      "sourceCount": 4,
+      "sourceCount": 3,
       "distinctSources": 3,
-      "note": "来源说法不一：繁重×2、轻松×2",
+      "noteIds": [
+        "68345b41000000002100ef66",
+        "695c948d000000002102ad0b",
+        "6a0c17bd000000000702ea2c"
+      ],
       "variants": {
         "heavy": 2,
         "light": 2
@@ -39,21 +51,72 @@
       "label": "压分",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "69f1a339000000003601cda6"
+      ]
     },
     "attendance": {
       "value": "not_strict",
       "label": "考勤松",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "6a0c17bd000000000702ea2c"
+      ]
     }
   },
   "tips": [
-    "必修，无考勤。本科有软件工程背景可尝试申请免修。",
-    "6–8 人大组 project 占比较高，组队比个人努力更影响体验；期中期末多为 case 简答题，期末一般可带 3 张 A4。"
+    "必修。26 Fall 课程重心转向 AI Agent 软件工程，大组 Project 负担重；Quiz 开卷，期末改为上机开卷（无网、禁自带设备），阅读量与题量都很大，与 25 Fall 手写卷体验不同。",
+    "有软工背景可申请免修；组队质量直接影响 Project，宜尽早开工。"
   ],
   "sources": [
+    {
+      "noteId": "6b1dbbeb000000000c00e7bb",
+      "url": "https://www.xiaohongshu.com/explore/6b1dbbeb000000000c00e7bb?xsec_token=ABK3s33NWVqMayb-if5zv714PXw4tctvrkqlvfCMSyX2s=",
+      "excerpt": "2026/27 Sem A：平时 60%（含 Assignment、Quiz、Project）+ 期末 40%。Quiz 开卷；期末上机开卷、无网，画图另发 A4。内容偏 AI Agent 软件工程，大组 Project 很重，期末题量大。",
+      "extractedFrom": [
+        "ocr"
+      ],
+      "postTitle": "CityU CS MSc SemA 期末记录 &课程评价"
+    },
+    {
+      "noteId": "6ad19468000000000a0241d6",
+      "url": "https://www.xiaohongshu.com/explore/6ad19468000000000a0241d6?xsec_token=ABbc5f3B_1N2WncIiYXgI9z4wdd2E5jJJXgn1wAPyxC2A=",
+      "excerpt": "26 Fall 中期：含 assessment（作业与 Quiz）、大组 Project 与期末；覆盖需求、设计与实现，作业含 Agent 方向实践。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "港城SEMA中期记录（学习篇-跨专业视角-必修）"
+    },
+    {
+      "noteId": "6a0c17bd000000000702ea2c",
+      "url": "https://www.xiaohongshu.com/explore/6a0c17bd000000000702ea2c?xsec_token=AB5R6guwSBj6EA1pFvWy5NXOhtamZoeiAb8GziJw-kOP8=",
+      "excerpt": "内容含 code review、debug 等。两次 quiz 多为场景题，合计约 20%。期末题量大，题型多在 quiz 出现过。group project 要求多，工作量偏大。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "cityu CS课程评价(一)"
+    },
+    {
+      "noteId": "695c948d000000002102ad0b",
+      "url": "https://www.xiaohongshu.com/explore/695c948d000000002102ad0b?xsec_token=ABEu12Oqeav7P63iEcOwgFToKzt67ZG3sBpn2xBoLRDFs=",
+      "excerpt": "两次 quiz 偏难，无作业，一个小组大项目加调研，无单独期中（或 quiz 充当），期末三张 A4 半开卷。口音难懂的反馈较多。开卷也要先理解才能找到对应内容。项目有线上展示。有软工背景的人常后悔没免修。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "CityU CS Master SemA"
+    },
+    {
+      "noteId": "68c2dbe2000000001d00a87b",
+      "url": "https://www.xiaohongshu.com/explore/68c2dbe2000000001d00a87b?xsec_token=AB1h-Jdb7HHcuMT00NiW-vktr9QUqovfmeHPyP16PKHyQ=",
+      "excerpt": "内容杂。期中期末像软工场景加阅读理解。小组作业 6–8 人，组队质量影响大。选题宜靠近就业方向或复用已有经验。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "港城计算机 CityU CS 学期A & ST 选课"
+    },
     {
       "noteId": "68ab30eb000000001d034d6b",
       "url": "https://www.xiaohongshu.com/explore/68ab30eb000000001d034d6b?xsec_token=ABsQzS1HyOFhISpcdikqcp8OlELVdvGsNmQdXykYkPe2c=",
@@ -73,22 +136,13 @@
       "postTitle": "Cityu Msc CS SemA课程评价（上）"
     },
     {
-      "noteId": "695c948d000000002102ad0b",
-      "url": "https://www.xiaohongshu.com/explore/695c948d000000002102ad0b?xsec_token=ABEu12Oqeav7P63iEcOwgFToKzt67ZG3sBpn2xBoLRDFs=",
-      "excerpt": "两次 quiz 偏难，无作业，一个小组大项目加调研，无单独期中（或 quiz 充当），期末三张 A4 半开卷。口音难懂的反馈较多。开卷也要先理解才能找到对应内容。项目有线上展示。有软工背景的人常后悔没免修。",
+      "noteId": "677ca41c000000001703a42a",
+      "url": "https://www.xiaohongshu.com/explore/677ca41c000000001703a42a?xsec_token=AB4XEJFVrKtPGxZKcCRHwnXPuU33TUuP41QbYOEZOnKnQ=",
+      "excerpt": "约 quiz 20%、research 10%、group project 30%、期末 40%（三张正反 A4）。期中全开卷、可带电脑。Java 不熟会较吃力。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "CityU CS Master SemA"
-    },
-    {
-      "noteId": "66bb33d10000000025030553",
-      "url": "https://www.xiaohongshu.com/explore/66bb33d10000000025030553?xsec_token=ABfJn-_AQHhYCFy7k5eFXg3HsLCGF5UuR2zpDLQGII-Fs=",
-      "excerpt": "成绩含 project、期中、期末。香港口音对大陆学生较难。TA 可用普通话。5–8 人开发工具/平台，可基于 GitHub 扩展，重过程。期中开卷，期末半开卷，开放题多。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityU Msc Computer Science选课1"
+      "postTitle": "Cityu cs semA 课程测评"
     },
     {
       "noteId": "676793ee000000000b00d2b1",
@@ -100,31 +154,13 @@
       "postTitle": "cityu cs semA选课攻略（期末速成版）"
     },
     {
-      "noteId": "6a0c17bd000000000702ea2c",
-      "url": "https://www.xiaohongshu.com/explore/6a0c17bd000000000702ea2c?xsec_token=AB5R6guwSBj6EA1pFvWy5NXOhtamZoeiAb8GziJw-kOP8=",
-      "excerpt": "内容含 code review、debug 等。两次 quiz 多为场景题，合计约 20%。期末题量大，题型多在 quiz 出现过。group project 要求多，工作量偏大。",
+      "noteId": "66bb33d10000000025030553",
+      "url": "https://www.xiaohongshu.com/explore/66bb33d10000000025030553?xsec_token=ABfJn-_AQHhYCFy7k5eFXg3HsLCGF5UuR2zpDLQGII-Fs=",
+      "excerpt": "成绩含 project、期中、期末。香港口音对大陆学生较难。TA 可用普通话。5–8 人开发工具/平台，可基于 GitHub 扩展，重过程。期中开卷，期末半开卷，开放题多。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "cityu CS课程评价(一)"
-    },
-    {
-      "noteId": "677ca41c000000001703a42a",
-      "url": "https://www.xiaohongshu.com/explore/677ca41c000000001703a42a?xsec_token=AB4XEJFVrKtPGxZKcCRHwnXPuU33TUuP41QbYOEZOnKnQ=",
-      "excerpt": "约 quiz 20%、research 10%、group project 30%、期末 40%（三张正反 A4）。期中全开卷、可带电脑。Java 不熟会较吃力。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "Cityu cs semA 课程测评"
-    },
-    {
-      "noteId": "68c2dbe2000000001d00a87b",
-      "url": "https://www.xiaohongshu.com/explore/68c2dbe2000000001d00a87b?xsec_token=AB1h-Jdb7HHcuMT00NiW-vktr9QUqovfmeHPyP16PKHyQ=",
-      "excerpt": "内容杂。期中期末像软工场景加阅读理解。小组作业 6–8 人，组队质量影响大。选题宜靠近就业方向或复用已有经验。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "港城计算机 CityU CS 学期A & ST 选课"
+      "postTitle": "CityU Msc Computer Science选课1"
     }
   ],
   "commentSources": [
@@ -137,7 +173,6 @@
       ],
       "postTitle": "CityUHK CS5351 课程锐评",
       "commentId": "69f49b60000000002803ba2f",
-      "author": "用户已注销",
       "likes": 0,
       "role": "supplement"
     },
@@ -150,10 +185,63 @@
       ],
       "postTitle": "CityUHK CS5351 课程锐评",
       "commentId": "69f1a70500000000270235bb",
-      "author": "嘻嘻哈哈",
       "likes": 2,
       "role": "supplement"
     }
   ],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-12-12",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "20%",
+    "midterm": "20%",
+    "final": "40%",
+    "group": "20%",
+    "other": "26 Fall：Assignment 20%（含 P1/P2 细分）、Quiz 20%、Project 20%；旧学期常见三张 A4 手写期末",
+    "note": "Quiz 在当学期充当期中考核；期末 26 Fall 为上机开卷。",
+    "confidence": "reported"
+  },
+  "examRecalls": [
+    {
+      "term": "26 Fall",
+      "summary": "上机开卷，无网，禁用自带电子设备，可带不限页打印材料；画图题另发 A4。阅读材料很长。回忆提到要在两小时内完成项目的需求分析与补充、架构图设计与分析、CI/CD 设计与改进、质量评估。未给出逐题原文。",
+      "url": "https://www.xiaohongshu.com/explore/6b1dbbeb000000000c00e7bb?xsec_token=ABK3s33NWVqMayb-if5zv714PXw4tctvrkqlvfCMSyX2s=",
+      "noteId": "6b1dbbeb000000000c00e7bb",
+      "academicYear": "2026/27 Sem A",
+      "detailLevel": "topics",
+      "questions": [
+        {
+          "prompt": "需求分析与补充。回忆者称第一个部分就花了一个多小时，阅读材料很长。"
+        },
+        {
+          "prompt": "架构图设计与分析。画图题另发 A4 答题纸。"
+        },
+        {
+          "prompt": "CI/CD 设计与改进。"
+        },
+        {
+          "prompt": "质量评估。"
+        }
+      ]
+    },
+    {
+      "term": "25 Fall",
+      "summary": "手写场景简答卷，共约 10 道大题。覆盖过程模型、技术债、需求、质量属性、设计原则、测试与调试、code review 流程和 MVC。与 26 Fall 上机开卷不是同一形态。",
+      "url": "https://www.yuque.com/mjwade/brgxr1/cql8bhiavtz5cfak",
+      "questions": [
+        "场景：项目持续错过截止日期，客户需求不断变化，且没有可交付的产品增量（原回忆写作 no product changing）。其一，说明为什么 incremental development 不适合处理该场景（约 4 分）。其二，指出可用何种软件过程方法，并说明该方法的哪些特性分别对应上述问题（约 6 分）。",
+        "场景：代码中存在大量 quick fix，团队尚未决定后续如何处理。分析该技术债的 4 个维度（约 4 分），并给出 3 种处理当前技术债的策略及解释（约 6 分）。",
+        "场景：客户需求很多，且彼此矛盾。分别说明如何处理需求过多，以及如何处理需求自相矛盾。",
+        "场景涉及向团队解释某一概念，并判断是否需要同时考虑全部质量属性（QA）及原因。考生另记得可能问到：为何不能把系统分解为子系统，并要求每个子系统都满足全部 QA。后半题干回忆不完整。",
+        "各举一个遵守和违反 Open-Closed Principle（OCP）的例子，可用代码、框图或文字说明。",
+        "给出一段写在 int main 中、用 if-else 统计字符串里字母/数字/其他字符个数的代码，数字计数存在翻倍错误。第 6 至 8 题共用这段代码。本题要求修改代码，使其同时满足封装、SRP、DIP、LSP 中的任意两项。",
+        "围绕 metamorphic testing：说明其特征；为上述程序写出一条 metamorphic relation；并判断 metamorphic testing 能否发现该代码中的缺陷。",
+        "对输入字符串 “CS5351 Software Debugging Semester A 2025/2026” 做 Delta debugging，将其最小化。题目给出 Actual Output 与 Expected Output。",
+        "给出课件中的 Modern Code Review 流程图，以及 Company A 的 5 条需求，大意包括：缺少对 last-minute commit 的单人审查；作者准备了 review material 但未用自动分析工具生成报告；评审意见经 Email、GitHub、电话等多渠道返回导致难以追踪；需由 team leader 做最终合并；评审人被过多请求淹没，需要能够拒绝请求。要求修改流程图，并说明 stakeholder actions；另一项作图要求考生未记住。可用框图替代原图。",
+        "MVC 架构改进。Model 周围有 persistent storage、redundancy、read data once 等说明，其余图示考生未记全。要求修改流程，以展示数据中的 k-top 元素，并说明 k-top 是对 data 某一子集排序后的前 k 个元素。"
+      ],
+      "academicYear": "2025/26 Sem A",
+      "detailLevel": "questions"
+    }
+  ],
+  "resources": []
 }

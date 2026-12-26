@@ -1,32 +1,46 @@
 {
   "courseCode": "CS5188",
   "fields": {
-    "examFormat": {
-      "value": "closed_book",
-      "label": "闭卷",
-      "confidence": "confirmed",
-      "sourceCount": 4,
-      "distinctSources": 3
-    },
     "workload": {
       "value": "heavy",
       "label": "繁重",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "69fc8470000000003601ea02"
+      ]
     },
     "grading": {
       "value": "generous",
       "label": "给分友好",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "6a016b410000000035021175"
+      ]
+    },
+    "examFormat": {
+      "value": "closed_book",
+      "label": "闭卷",
+      "confidence": "confirmed",
+      "sourceCount": 2,
+      "distinctSources": 2,
+      "noteIds": [
+        "6a0c2c9d0000000006033f16",
+        "6a772a24000000003300b3c9"
+      ]
     },
     "difficulty": {
-      "value": "unknown",
-      "confidence": "unknown",
-      "sourceCount": 0,
-      "label": "暂无数据"
+      "value": "medium",
+      "label": "适中",
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "noteIds": [
+        "6a772a24000000003300b3c9"
+      ]
     },
     "hasRecording": {
       "value": "unknown",
@@ -47,15 +61,6 @@
   ],
   "sources": [
     {
-      "noteId": "6898aaf1000000002501b0eb",
-      "url": "https://www.xiaohongshu.com/explore/6898aaf1000000002501b0eb?xsec_token=AB3fi6VFQfknG_oinjUL_HiUTk9FYCRm3jjj3n4SX6qBg=",
-      "excerpt": "老师英语带一点香港口音，能否适应因人而异。难度主要在 project：需用 UE5，并必须用到 VR/AR 设备（可向 lab 借 Oculus Rift、HoloLens 2）。第三次课左右发 project statement，需录 demo 视频。report 无字数限制，presentation 可选。老师更倾向有实际意义的应用，套模板游戏往往只有基础分。考试多为选择题加简答，题量不大。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityU CS 选课血泪史5⃣"
-    },
-    {
       "noteId": "6a772a24000000003300b3c9",
       "url": "https://www.xiaohongshu.com/explore/6a772a24000000003300b3c9?xsec_token=ABRyAyBO3vKWbhccHEGpLfyEHQN2VCiv6HDu0sspPhM-Y=",
       "excerpt": "有一次期中，与期末题型一致，均为概念简答、完全闭卷，概念多、复习负担重，实际考试不算很难。project 须在给定 AR 或 VR demo 上用 UE 开发，不能从头另起。要求做成有现实意义的程序而非简单游戏，还需报告和演示视频。不熟 UE 会非常耗时。",
@@ -63,6 +68,42 @@
         "post_body"
       ],
       "postTitle": "CityU Msc CS选课指南SEMB（上）（划水版）"
+    },
+    {
+      "noteId": "6a0c2c9d0000000006033f16",
+      "url": "https://www.xiaohongshu.com/explore/6a0c2c9d0000000006033f16?xsec_token=AB5R6guwSBj6EA1pFvWy5NXBinrzLDeId54GC6Vu498Qc=",
+      "excerpt": "香港本地口音，有人听不太懂。无平时作业，1–3 人 project 加期中期末，均为闭卷。无 UE5 基础则项目很耗时。期中为选择加概念，期末为选择、简答加综合，都出在 PPT 里，但需记忆的内容很多。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "港城课程体验"
+    },
+    {
+      "noteId": "6a016b410000000035021175",
+      "url": "https://www.xiaohongshu.com/explore/6a016b410000000035021175?xsec_token=AB-8OTA5utOCJ53TXk2zNgh5jrsSNnqRo5qA6I4xiayFo=",
+      "excerpt": "口音较清晰。考试多为概念题、无计算。项目有技术门槛，尤其建模。有人提到常规交互可在公开蓝图站点查找参考，但仍需自己集成。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "CityU MSc Computer Science 课程经验总结"
+    },
+    {
+      "noteId": "69fc8470000000003601ea02",
+      "url": "https://www.xiaohongshu.com/explore/69fc8470000000003601ea02?xsec_token=ABvm0UzM6ysaoj6vJetVWRPa4FYxEh_oK5XHoGD3LmAwc=",
+      "excerpt": "期中 20%、项目 30%、期末 50%。project 1–3 人、用 UE5，课程不建议做游戏。presentation 可选。内容含人眼成像、耳朵结构等，生僻词较多。有人认为期中偏背单词、项目工作量大，不推荐选。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "Cityu MSc in CS Semester B课程评价"
+    },
+    {
+      "noteId": "6898aaf1000000002501b0eb",
+      "url": "https://www.xiaohongshu.com/explore/6898aaf1000000002501b0eb?xsec_token=AB3fi6VFQfknG_oinjUL_HiUTk9FYCRm3jjj3n4SX6qBg=",
+      "excerpt": "老师英语带一点香港口音，能否适应因人而异。难度主要在 project：需用 UE5，并必须用到 VR/AR 设备（可向 lab 借 Oculus Rift、HoloLens 2）。第三次课左右发 project statement，需录 demo 视频。report 无字数限制，presentation 可选。老师更倾向有实际意义的应用，套模板游戏往往只有基础分。考试多为选择题加简答，题量不大。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "CityU CS 选课血泪史5⃣"
     },
     {
       "noteId": "68313764000000002001dc41",
@@ -81,35 +122,20 @@
         "post_body"
       ],
       "postTitle": "港城计算机 CityU CS 学期B 选课"
-    },
-    {
-      "noteId": "69fc8470000000003601ea02",
-      "url": "https://www.xiaohongshu.com/explore/69fc8470000000003601ea02?xsec_token=ABvm0UzM6ysaoj6vJetVWRPa4FYxEh_oK5XHoGD3LmAwc=",
-      "excerpt": "期中 20%、项目 30%、期末 50%。project 1–3 人、用 UE5，课程不建议做游戏。presentation 可选。内容含人眼成像、耳朵结构等，生僻词较多。有人认为期中偏背单词、项目工作量大，不推荐选。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "Cityu MSc in CS Semester B课程评价"
-    },
-    {
-      "noteId": "6a016b410000000035021175",
-      "url": "https://www.xiaohongshu.com/explore/6a016b410000000035021175?xsec_token=AB-8OTA5utOCJ53TXk2zNgh5jrsSNnqRo5qA6I4xiayFo=",
-      "excerpt": "口音较清晰。考试多为概念题、无计算。项目有技术门槛，尤其建模。有人提到常规交互可在公开蓝图站点查找参考，但仍需自己集成。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityU MSc Computer Science 课程经验总结"
-    },
-    {
-      "noteId": "6a0c2c9d0000000006033f16",
-      "url": "https://www.xiaohongshu.com/explore/6a0c2c9d0000000006033f16?xsec_token=AB5R6guwSBj6EA1pFvWy5NXBinrzLDeId54GC6Vu498Qc=",
-      "excerpt": "香港本地口音，有人听不太懂。无平时作业，1–3 人 project 加期中期末，均为闭卷。无 UE5 基础则项目很耗时。期中为选择加概念，期末为选择、简答加综合，都出在 PPT 里，但需记忆的内容很多。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "港城课程体验"
     }
   ],
   "commentSources": [],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-08-08",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "暂无",
+    "midterm": "暂无",
+    "final": "暂无",
+    "group": "暂无",
+    "other": "",
+    "note": "社区尚未给出可核对的成绩构成。",
+    "confidence": "unknown"
+  },
+  "examRecalls": [],
+  "resources": []
 }

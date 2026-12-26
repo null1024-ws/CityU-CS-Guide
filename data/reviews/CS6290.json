@@ -1,34 +1,64 @@
 {
   "courseCode": "CS6290",
   "fields": {
-    "examFormat": {
-      "value": "open_book",
-      "label": "开卷",
-      "confidence": "confirmed",
-      "sourceCount": 14,
-      "distinctSources": 8
-    },
     "difficulty": {
-      "value": "easy",
-      "label": "简单",
-      "confidence": "confirmed",
-      "sourceCount": 6,
-      "distinctSources": 2
+      "value": "mixed",
+      "label": "说法不一",
+      "confidence": "disputed",
+      "sourceCount": 5,
+      "distinctSources": 5,
+      "noteIds": [
+        "68a545a7000000001c030804",
+        "6a016b410000000035021175",
+        "6a0be1210000000035024644",
+        "6a0c731f000000003501caeb",
+        "6a772a24000000003300b3c9"
+      ],
+      "variants": {
+        "easy": 2,
+        "hard": 2,
+        "medium": 1
+      }
     },
     "hasRecording": {
       "value": "false",
       "label": "无回放",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "68a545a7000000001c030804"
+      ]
+    },
+    "examFormat": {
+      "value": "open_book",
+      "label": "开卷",
+      "confidence": "disputed",
+      "sourceCount": 6,
+      "distinctSources": 6,
+      "noteIds": [
+        "68a545a7000000001c030804",
+        "69fdd97b000000003601efb7",
+        "6a016b410000000035021175",
+        "6a0be1210000000035024644",
+        "6a0c731f000000003501caeb",
+        "6a772a24000000003300b3c9"
+      ],
+      "variants": {
+        "open_book": 5,
+        "closed_book": 1
+      }
     },
     "attendance": {
-      "value": "strict",
-      "label": "考勤严",
+      "value": "mixed",
+      "label": "说法不一",
       "confidence": "disputed",
       "sourceCount": 2,
       "distinctSources": 2,
-      "note": "来源说法不一：考勤严×1、考勤松×1",
+      "noteIds": [
+        "68a5b6d5000000001d00171a",
+        "6a0c731f000000003501caeb"
+      ],
       "variants": {
         "strict": 1,
         "not_strict": 1
@@ -38,8 +68,13 @@
       "value": "generous",
       "label": "给分友好",
       "confidence": "confirmed",
-      "sourceCount": 4,
-      "distinctSources": 4
+      "sourceCount": 3,
+      "distinctSources": 3,
+      "noteIds": [
+        "68c2dbe2000000001d00a87b",
+        "6a0c731f000000003501caeb",
+        "6a772a24000000003300b3c9"
+      ]
     },
     "workload": {
       "value": "unknown",
@@ -54,24 +89,6 @@
   ],
   "sources": [
     {
-      "noteId": "6a0c731f000000003501caeb",
-      "url": "https://www.xiaohongshu.com/explore/6a0c731f000000003501caeb?xsec_token=ABZj4YAJom_9FdFt1nfhNkR0z-pZPEGNPg6KMrnpq6c7s=",
-      "excerpt": "内容偏 Web3/区块链，理解门槛不低。四次作业各写一篇短文献综述（论文由老师给），四次 test 考这些论文。另有小组项目和 presentation，项目负担有人觉得不重。期末两页手写 cheatsheet，难度中高、相对好过。四次 test 加 presentation 意味着多次到场。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityUEE-SemB混分向选课体验"
-    },
-    {
-      "noteId": "68a545a7000000001c030804",
-      "url": "https://www.xiaohongshu.com/explore/68a545a7000000001c030804?xsec_token=ABBgAVu6GLiQ6g_H0bRvFnVsiz19cSS9_VvCoYT41yYoY=",
-      "excerpt": "Yuefeng Du。聚焦区块链与电子货币，与先前安全课关联少。Summer 课时短、节奏快。每三节课一次 Reading Assignment，DDL 当天课前约 10 分钟 quiz 考论文而非上课内容。鼓励用 AI 辅助阅读并在作业中体现交互，quiz 禁止用 AI。缺席 quiz 可能被要求补考。4 人项目可选开发或 survey，多数选 survey，展示压力小。期末闭卷、覆盖面广。无线上课。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "Cityu Msc CS St 课程评价"
-    },
-    {
       "noteId": "6a772a24000000003300b3c9",
       "url": "https://www.xiaohongshu.com/explore/6a772a24000000003300b3c9?xsec_token=ABRyAyBO3vKWbhccHEGpLfyEHQN2VCiv6HDu0sspPhM-Y=",
       "excerpt": "区块链，听课跟不上会很难。四次论文阅读加对应 quiz（约十道选择，多来自论文原句）。有中大型 project，需线下 presentation。期末题量大、多为较浅的概念简答，可带两页手写小抄，宜事先把 PPT 要点抄上。",
@@ -81,22 +98,13 @@
       "postTitle": "CityU Msc CS选课指南SEMB（上）（划水版）"
     },
     {
-      "noteId": "68a5b6d5000000001d00171a",
-      "url": "https://www.xiaohongshu.com/explore/68a5b6d5000000001d00171a?xsec_token=ABLbCQKSaUlLosgQZx1LBINEjZs2hLSND3wwOmdeOnIG8=",
-      "excerpt": "讲比特币、以太坊与 DeFi。课件很长，有人觉得不好懂。Tutorial 有时逐句读 paper。作业可用 AI。Summer 有基于阅读材料的 quiz，当天不去有补考风险。project 可选无代码的 survey，选题较重要。期末题量大，但考试占比有人认为不是最高。",
+      "noteId": "6a0c731f000000003501caeb",
+      "url": "https://www.xiaohongshu.com/explore/6a0c731f000000003501caeb?xsec_token=ABZj4YAJom_9FdFt1nfhNkR0z-pZPEGNPg6KMrnpq6c7s=",
+      "excerpt": "内容偏 Web3/区块链，理解门槛不低。四次作业各写一篇短文献综述（论文由老师给），四次 test 考这些论文。另有小组项目和 presentation，项目负担有人觉得不重。期末两页手写 cheatsheet，难度中高、相对好过。四次 test 加 presentation 意味着多次到场。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "CityU CS 选课血泪史6⃣"
-    },
-    {
-      "noteId": "6878c023000000002400e000",
-      "url": "https://www.xiaohongshu.com/explore/6878c023000000002400e000?xsec_token=ABGzEVEwXHY8jALIyJhiN2eicdLUslJ_paGqt-qxRtnDk=",
-      "excerpt": "适合想了解 Web3 的人。宜先熟悉基础概念和英文术语。四次个人作业、小组项目（有学期期中要开题汇报）、期末。Summer 为作出勤加过课堂 quiz。考试熟悉基础概念一般能过。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "🇭🇰CityU CS SemB选课"
+      "postTitle": "CityUEE-SemB混分向选课体验"
     },
     {
       "noteId": "6a0be1210000000035024644",
@@ -124,6 +132,33 @@
         "post_body"
       ],
       "postTitle": "为什么不推荐你速通港城cs硕（附选课攻略）"
+    },
+    {
+      "noteId": "68a5b6d5000000001d00171a",
+      "url": "https://www.xiaohongshu.com/explore/68a5b6d5000000001d00171a?xsec_token=ABLbCQKSaUlLosgQZx1LBINEjZs2hLSND3wwOmdeOnIG8=",
+      "excerpt": "讲比特币、以太坊与 DeFi。课件很长，有人觉得不好懂。Tutorial 有时逐句读 paper。作业可用 AI。Summer 有基于阅读材料的 quiz，当天不去有补考风险。project 可选无代码的 survey，选题较重要。期末题量大，但考试占比有人认为不是最高。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "CityU CS 选课血泪史6⃣"
+    },
+    {
+      "noteId": "68a545a7000000001c030804",
+      "url": "https://www.xiaohongshu.com/explore/68a545a7000000001c030804?xsec_token=ABBgAVu6GLiQ6g_H0bRvFnVsiz19cSS9_VvCoYT41yYoY=",
+      "excerpt": "Yuefeng Du。聚焦区块链与电子货币，与先前安全课关联少。Summer 课时短、节奏快。每三节课一次 Reading Assignment，DDL 当天课前约 10 分钟 quiz 考论文而非上课内容。鼓励用 AI 辅助阅读并在作业中体现交互，quiz 禁止用 AI。缺席 quiz 可能被要求补考。4 人项目可选开发或 survey，多数选 survey，展示压力小。期末闭卷、覆盖面广。无线上课。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "Cityu Msc CS St 课程评价"
+    },
+    {
+      "noteId": "6878c023000000002400e000",
+      "url": "https://www.xiaohongshu.com/explore/6878c023000000002400e000?xsec_token=ABGzEVEwXHY8jALIyJhiN2eicdLUslJ_paGqt-qxRtnDk=",
+      "excerpt": "适合想了解 Web3 的人。宜先熟悉基础概念和英文术语。四次个人作业、小组项目（有学期期中要开题汇报）、期末。Summer 为作出勤加过课堂 quiz。考试熟悉基础概念一般能过。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "🇭🇰CityU CS SemB选课"
     }
   ],
   "commentSources": [
@@ -136,10 +171,21 @@
       ],
       "postTitle": "CityU cs课程总结(SemB)",
       "commentId": "66d93f2d0000000020021f2c",
-      "author": "Nono",
       "likes": 1,
       "role": "supplement"
     }
   ],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-08-08",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "暂无",
+    "midterm": "暂无",
+    "final": "暂无",
+    "group": "暂无",
+    "other": "",
+    "note": "社区尚未给出可核对的成绩构成。",
+    "confidence": "unknown"
+  },
+  "examRecalls": [],
+  "resources": []
 }

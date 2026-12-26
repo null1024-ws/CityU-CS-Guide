@@ -5,43 +5,82 @@
       "value": "open_book",
       "label": "开卷",
       "confidence": "confirmed",
-      "sourceCount": 10,
-      "distinctSources": 9
-    },
-    "difficulty": {
-      "value": "easy",
-      "label": "简单",
-      "confidence": "confirmed",
-      "sourceCount": 6,
-      "distinctSources": 4
+      "sourceCount": 9,
+      "distinctSources": 9,
+      "noteIds": [
+        "682d5b26000000000c039eaf",
+        "683476a700000000220270f9",
+        "683fdcb50000000021005724",
+        "69fc8470000000003601ea02",
+        "6a016b410000000035021175",
+        "6a0bd76e000000003700f86f",
+        "6a0c2c9d0000000006033f16",
+        "6a0f2914000000003501f1b4",
+        "6a772a610000000028031cd2"
+      ]
     },
     "hasRecording": {
       "value": "true",
       "label": "有回放",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "683fdcb50000000021005724"
+      ]
     },
     "attendance": {
-      "value": "strict",
-      "label": "考勤严",
-      "confidence": "reported",
-      "sourceCount": 1,
-      "distinctSources": 1
+      "value": "mixed",
+      "label": "说法不一",
+      "confidence": "disputed",
+      "sourceCount": 2,
+      "distinctSources": 2,
+      "noteIds": [
+        "683fdcb50000000021005724",
+        "6a0c1fc800000000080325e9"
+      ],
+      "variants": {
+        "strict": 1,
+        "not_strict": 1
+      }
+    },
+    "difficulty": {
+      "value": "easy",
+      "label": "简单",
+      "confidence": "disputed",
+      "sourceCount": 4,
+      "distinctSources": 4,
+      "noteIds": [
+        "683fdcb50000000021005724",
+        "6a0bd76e000000003700f86f",
+        "6a0c1fc800000000080325e9",
+        "6a772a610000000028031cd2"
+      ],
+      "variants": {
+        "easy": 4,
+        "medium": 1,
+        "hard": 1
+      }
     },
     "workload": {
       "value": "light",
       "label": "轻松",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "69fc8470000000003601ea02"
+      ]
     },
     "grading": {
       "value": "generous",
       "label": "给分友好",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "6a772a610000000028031cd2"
+      ]
     }
   },
   "tips": [
@@ -49,6 +88,42 @@
     "有当堂/点名性质作业，project 建议早点做；无回放时可对照公开 CS188 材料。"
   ],
   "sources": [
+    {
+      "noteId": "6a772a610000000028031cd2",
+      "url": "https://www.xiaohongshu.com/explore/6a772a610000000028031cd2?xsec_token=ABRyAyBO3vKWbhccHEGpLfyOyKZG4YlqYjRFXJCSZ_GI0=",
+      "excerpt": "几次作业，题型与考试一致。期中期末开卷、以应用计算为主、无概念题，题型相对固定。有小型 project，无需 presentation。有学期期末明显变难。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "CityU Msc CS选课指南SEMB（中）（划水版）"
+    },
+    {
+      "noteId": "6a0f2914000000003501f1b4",
+      "url": "https://www.xiaohongshu.com/explore/6a0f2914000000003501f1b4?xsec_token=ABp3M15AaHTe7EJKyjHo9zD4bhAoAymljISCJ_zahf50Q=",
+      "excerpt": "有学期因期中题与往年过近，期末明显加难。平时有作业。曾有当堂作业。考试开卷，路径搜索与 α-β 剪枝常考。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "cityu cs semb选课总结（混子版"
+    },
+    {
+      "noteId": "6a0c2c9d0000000006033f16",
+      "url": "https://www.xiaohongshu.com/explore/6a0c2c9d0000000006033f16?xsec_token=AB5R6guwSBj6EA1pFvWy5NXBinrzLDeId54GC6Vu498Qc=",
+      "excerpt": "参考《人工智能：现代方法》。日常作业量不大，项目 1–3 人、选题广。期中期末基于 tutorial 例题稍作变动，开卷。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "港城课程体验"
+    },
+    {
+      "noteId": "6a0c1fc800000000080325e9",
+      "url": "https://www.xiaohongshu.com/explore/6a0c1fc800000000080325e9?xsec_token=AB5R6guwSBj6EA1pFvWy5NXFfKEmlmrALa0OMg_f1kQTI=",
+      "excerpt": "覆盖搜索、MDP、贝叶斯等。期末考过搜索树、minmax 剪枝及后段 tutorial。项目从给定选题里挑，负担可以控制。期中形式可能因学期而变。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "cityu CS课程评价(二)"
+    },
     {
       "noteId": "683fdcb50000000021005724",
       "url": "https://www.xiaohongshu.com/explore/683fdcb50000000021005724?xsec_token=AB1AA6djiKkTBHVlWPU2uj0AmaZiQ1V-H5VieURjxkOaY=",
@@ -68,15 +143,6 @@
       "postTitle": "Cityu Msc CS SemB课程评价（下）"
     },
     {
-      "noteId": "6a772a610000000028031cd2",
-      "url": "https://www.xiaohongshu.com/explore/6a772a610000000028031cd2?xsec_token=ABRyAyBO3vKWbhccHEGpLfyOyKZG4YlqYjRFXJCSZ_GI0=",
-      "excerpt": "几次作业，题型与考试一致。期中期末开卷、以应用计算为主、无概念题，题型相对固定。有小型 project，无需 presentation。有学期期末明显变难。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityU Msc CS选课指南SEMB（中）（划水版）"
-    },
-    {
       "noteId": "682e95a7000000002301c25e",
       "url": "https://www.xiaohongshu.com/explore/682e95a7000000002301c25e?xsec_token=AB1Um065PWuDvyhrZeeAtP6HqxQQGXq5npF_wkLKE1CMg=",
       "excerpt": "约 20% 作业、20% 期中、30% project、30% 期末。约每月一次数学作业，无回放。期中前给模拟题。内容含 Search、CSP、优化、MDP、强化学习、贝叶斯网。小组 project 可能提供 GPT API，有宽限交。",
@@ -84,33 +150,6 @@
         "post_body"
       ],
       "postTitle": "港城计算机 CityU CS 学期B 选课"
-    },
-    {
-      "noteId": "6a0c2c9d0000000006033f16",
-      "url": "https://www.xiaohongshu.com/explore/6a0c2c9d0000000006033f16?xsec_token=AB5R6guwSBj6EA1pFvWy5NXBinrzLDeId54GC6Vu498Qc=",
-      "excerpt": "参考《人工智能：现代方法》。日常作业量不大，项目 1–3 人、选题广。期中期末基于 tutorial 例题稍作变动，开卷。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "港城课程体验"
-    },
-    {
-      "noteId": "6a0f2914000000003501f1b4",
-      "url": "https://www.xiaohongshu.com/explore/6a0f2914000000003501f1b4?xsec_token=ABp3M15AaHTe7EJKyjHo9zD4bhAoAymljISCJ_zahf50Q=",
-      "excerpt": "有学期因期中题与往年过近，期末明显加难。平时有作业。曾有当堂作业。考试开卷，路径搜索与 α-β 剪枝常考。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "cityu cs semb选课总结（混子版"
-    },
-    {
-      "noteId": "6a0c1fc800000000080325e9",
-      "url": "https://www.xiaohongshu.com/explore/6a0c1fc800000000080325e9?xsec_token=AB5R6guwSBj6EA1pFvWy5NXFfKEmlmrALa0OMg_f1kQTI=",
-      "excerpt": "覆盖搜索、MDP、贝叶斯等。期末考过搜索树、minmax 剪枝及后段 tutorial。项目从给定选题里挑，负担可以控制。期中形式可能因学期而变。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "cityu CS课程评价(二)"
     },
     {
       "noteId": "682d5b26000000000c039eaf",
@@ -132,10 +171,21 @@
       ],
       "postTitle": "CityU CS5491 Artificial Intelligence经验",
       "commentId": "6840f9990000000003037a8e",
-      "author": "风压新枝",
       "likes": 1,
       "role": "supplement"
     }
   ],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-08-08",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "暂无",
+    "midterm": "暂无",
+    "final": "暂无",
+    "group": "暂无",
+    "other": "",
+    "note": "社区尚未给出可核对的成绩构成。",
+    "confidence": "unknown"
+  },
+  "examRecalls": [],
+  "resources": []
 }

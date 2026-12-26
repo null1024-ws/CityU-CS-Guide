@@ -82,16 +82,6 @@ def comment_text(c: dict) -> str:
     return ""
 
 
-def comment_author(c: dict) -> str:
-    for key in ("user_info", "userInfo"):
-        info = c.get(key)
-        if isinstance(info, dict) and info.get("nickname"):
-            return str(info["nickname"])
-    if c.get("nickname"):
-        return str(c["nickname"])
-    return ""
-
-
 def comment_likes(c: dict) -> int:
     for key in ("like_count", "likes", "likeCount"):
         val = c.get(key)
@@ -149,7 +139,6 @@ def build_bundle(note_file: Path) -> dict:
             "sourceRef": f"comment:{cid}",
             "commentId": cid,
             "likes": likes,
-            "author": comment_author(c),
         })
 
     codes = sorted(set(m.group(1).upper() for m in CODE_PATTERN.finditer("\n".join(c["text"] for c in chunks))))

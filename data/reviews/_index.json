@@ -2,17 +2,17 @@
   {
     "code": "CS5222",
     "coveredFields": 6,
-    "sourceCount": 8
+    "sourceCount": 6
   },
   {
     "code": "CS5351",
     "coveredFields": 6,
-    "sourceCount": 10
+    "sourceCount": 12
   },
   {
     "code": "CS5481",
     "coveredFields": 5,
-    "sourceCount": 6
+    "sourceCount": 8
   },
   {
     "code": "CS5487",
@@ -26,7 +26,7 @@
   },
   {
     "code": "CS6535",
-    "coveredFields": 0,
+    "coveredFields": 3,
     "sourceCount": 0
   },
   {
@@ -36,7 +36,7 @@
   },
   {
     "code": "CS5296",
-    "coveredFields": 4,
+    "coveredFields": 5,
     "sourceCount": 8
   },
   {
@@ -46,7 +46,7 @@
   },
   {
     "code": "CS6536",
-    "coveredFields": 0,
+    "coveredFields": 3,
     "sourceCount": 0
   },
   {
@@ -61,12 +61,12 @@
   },
   {
     "code": "CS6537",
-    "coveredFields": 1,
+    "coveredFields": 4,
     "sourceCount": 1
   },
   {
     "code": "CS5188",
-    "coveredFields": 3,
+    "coveredFields": 4,
     "sourceCount": 7
   },
   {
@@ -82,7 +82,7 @@
   {
     "code": "CS6382",
     "coveredFields": 2,
-    "sourceCount": 3
+    "sourceCount": 5
   },
   {
     "code": "CS6487",
@@ -101,12 +101,12 @@
   },
   {
     "code": "CS6521",
-    "coveredFields": 0,
+    "coveredFields": 2,
     "sourceCount": 0
   },
   {
     "code": "CS6538",
-    "coveredFields": 0,
+    "coveredFields": 2,
     "sourceCount": 0
   },
   {
@@ -117,7 +117,7 @@
   {
     "code": "CS5187",
     "coveredFields": 6,
-    "sourceCount": 5
+    "sourceCount": 4
   },
   {
     "code": "CS5486",
@@ -126,18 +126,18 @@
   },
   {
     "code": "CS5483",
-    "coveredFields": 3,
+    "coveredFields": 5,
     "sourceCount": 8
   },
   {
     "code": "CS5488",
-    "coveredFields": 5,
+    "coveredFields": 2,
     "sourceCount": 3
   },
   {
     "code": "CS5285",
     "coveredFields": 6,
-    "sourceCount": 9
+    "sourceCount": 7
   },
   {
     "code": "CS5288",
@@ -152,7 +152,7 @@
   {
     "code": "CS5182",
     "coveredFields": 5,
-    "sourceCount": 8
+    "sourceCount": 6
   },
   {
     "code": "CS5185",
@@ -176,7 +176,7 @@
   },
   {
     "code": "CS6491",
-    "coveredFields": 2,
+    "coveredFields": 1,
     "sourceCount": 2
   },
   {

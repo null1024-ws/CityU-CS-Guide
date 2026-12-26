@@ -2,18 +2,25 @@
   "courseCode": "CS6491",
   "fields": {
     "examFormat": {
-      "value": "open_book",
-      "label": "开卷",
-      "confidence": "confirmed",
-      "sourceCount": 3,
-      "distinctSources": 2
+      "value": "mixed",
+      "label": "说法不一",
+      "confidence": "disputed",
+      "sourceCount": 2,
+      "distinctSources": 2,
+      "noteIds": [
+        "69f9a60d000000003700dca9",
+        "6a0be10c00000000350215c2"
+      ],
+      "variants": {
+        "open_book": 1,
+        "closed_book": 1
+      }
     },
     "difficulty": {
-      "value": "hard",
-      "label": "较难",
-      "confidence": "reported",
-      "sourceCount": 1,
-      "distinctSources": 1
+      "value": "unknown",
+      "confidence": "unknown",
+      "sourceCount": 0,
+      "label": "暂无数据"
     },
     "grading": {
       "value": "unknown",
@@ -46,15 +53,6 @@
   ],
   "sources": [
     {
-      "noteId": "6a0be10c00000000350215c2",
-      "url": "https://www.xiaohongshu.com/explore/6a0be10c00000000350215c2?xsec_token=ABdp_KDrgAPqmbwDq_kTmXJW9QYHIUl_l9pbCSeCxYBmk=",
-      "excerpt": "四次需线下交的 tutorial、四次 assignment、期中、期末，基本全闭卷。纯数学优化，有人觉得比算法课更好上手。建议先复习微积分与导数，考前做 past paper。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityU CS PhD第一年课程评估（3节必修）"
-    },
-    {
       "noteId": "6a0be1210000000035024644",
       "url": "https://www.xiaohongshu.com/explore/6a0be1210000000035024644?xsec_token=ABhbQcz06VLSSPUzCUuOMVTBh5a1Z9Ph6bRU_dcPZPbpo=",
       "excerpt": "张老师上课把课件重新推导并补细节。期中期末有人觉得留了活路。数学底子弱须谨慎。题目是否沿用往年因学期而异。",
@@ -62,8 +60,29 @@
         "post_body"
       ],
       "postTitle": "CityU MSc CS Sem B课程评价（全A上岸啦）"
+    },
+    {
+      "noteId": "6a0be10c00000000350215c2",
+      "url": "https://www.xiaohongshu.com/explore/6a0be10c00000000350215c2?xsec_token=ABdp_KDrgAPqmbwDq_kTmXJW9QYHIUl_l9pbCSeCxYBmk=",
+      "excerpt": "四次需线下交的 tutorial、四次 assignment、期中、期末，基本全闭卷。纯数学优化，有人觉得比算法课更好上手。建议先复习微积分与导数，考前做 past paper。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "CityU CS PhD第一年课程评估（3节必修）"
     }
   ],
   "commentSources": [],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-05-19",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "暂无",
+    "midterm": "暂无",
+    "final": "暂无",
+    "group": "暂无",
+    "other": "",
+    "note": "社区尚未给出可核对的成绩构成。",
+    "confidence": "unknown"
+  },
+  "examRecalls": [],
+  "resources": []
 }

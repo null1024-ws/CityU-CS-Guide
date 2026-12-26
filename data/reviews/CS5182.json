@@ -1,40 +1,72 @@
 {
   "courseCode": "CS5182",
   "fields": {
-    "examFormat": {
-      "value": "closed_book",
-      "label": "闭卷",
-      "confidence": "confirmed",
-      "sourceCount": 5,
-      "distinctSources": 5
-    },
     "difficulty": {
-      "value": "easy",
-      "label": "简单",
-      "confidence": "confirmed",
-      "sourceCount": 11,
-      "distinctSources": 7
+      "value": "hard",
+      "label": "较难",
+      "confidence": "disputed",
+      "sourceCount": 7,
+      "distinctSources": 7,
+      "noteIds": [
+        "669e38ab0000000027018fc3",
+        "66c2b41e0000000025031b7f",
+        "6878c023000000002400e000",
+        "6a0bd76e000000003700f86f",
+        "6a0c1fc800000000080325e9",
+        "6a0f2914000000003501f1b4",
+        "6a773731000000002500a5fa"
+      ],
+      "variants": {
+        "hard": 4,
+        "easy": 3,
+        "medium": 2
+      }
     },
     "grading": {
       "value": "generous",
       "label": "给分友好",
-      "confidence": "confirmed",
-      "sourceCount": 4,
-      "distinctSources": 3
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "noteIds": [
+        "68346d6e000000002102f801"
+      ]
     },
     "workload": {
       "value": "light",
       "label": "轻松",
       "confidence": "confirmed",
       "sourceCount": 4,
-      "distinctSources": 4
+      "distinctSources": 4,
+      "noteIds": [
+        "68346d6e000000002102f801",
+        "69fdd97b000000003601efb7",
+        "6a0bd76e000000003700f86f",
+        "6a0f2914000000003501f1b4"
+      ]
+    },
+    "examFormat": {
+      "value": "closed_book",
+      "label": "闭卷",
+      "confidence": "confirmed",
+      "sourceCount": 4,
+      "distinctSources": 4,
+      "noteIds": [
+        "68346d6e000000002102f801",
+        "6a0bd76e000000003700f86f",
+        "6a0f2914000000003501f1b4",
+        "6a773731000000002500a5fa"
+      ]
     },
     "attendance": {
       "value": "not_strict",
       "label": "考勤松",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "6a0c1fc800000000080325e9"
+      ]
     },
     "hasRecording": {
       "value": "unknown",
@@ -49,15 +81,6 @@
   ],
   "sources": [
     {
-      "noteId": "68346d6e000000002102f801",
-      "url": "https://www.xiaohongshu.com/explore/68346d6e000000002102f801?xsec_token=ABD3MHiD_BCmA_DFiXj_aOjeyDV0dSYkdlI3uoWEP1r38=",
-      "excerpt": "Junhui Hou 授课，内容偏基础图形学，课下可用普通话讨论。1–3 人 project，有线下 presentation。老师提供选题，点云类题目偏简单、选的人多，高分更宜选其他题。无平时作业。期中期末完全闭卷，期中相对简单，期末更难。project 含深度学习，对电脑性能和环境配置要求高。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "Cityu Msc CS SemB课程评价（上）"
-    },
-    {
       "noteId": "6a773731000000002500a5fa",
       "url": "https://www.xiaohongshu.com/explore/6a773731000000002500a5fa?xsec_token=ABRyAyBO3vKWbhccHEGpLfyOsS7XOb37bBAFXgSgK9B7I=",
       "excerpt": "一次期中、一个小组 project，无平时作业。project 开发难度不高但对电脑性能要求高、较耗时，需线下 presentation。期中期末题型相近，概念加应用，闭卷。图形变换等固定应用题是得分点。",
@@ -65,33 +88,6 @@
         "post_body"
       ],
       "postTitle": "CityU Msc CS选课指南SEMB（下）（划水版）"
-    },
-    {
-      "noteId": "68980dce000000002501bcd8",
-      "url": "https://www.xiaohongshu.com/explore/68980dce000000002501bcd8?xsec_token=ABy0I5dDD4WxdjdDBnbqn0FsJsDgNjDptsTKJWfvo5zf8=",
-      "excerpt": "基础 CG 理论。课件信息较全。Hou 老师课上会停下来确认是否听懂，并会抛出可能出现在试卷中的 small question。有人认为只要到课并理解课件，考试难度不大。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityU CS 选课血泪史4⃣"
-    },
-    {
-      "noteId": "68313764000000002001dc41",
-      "url": "https://www.xiaohongshu.com/explore/68313764000000002001dc41?xsec_token=ABEbJ6DmFB17gcvCG11S9Kwlgw0cBWwYZT_aWO2NwrcaI=",
-      "excerpt": "考核为一个 project、一次期中、一次期末，无其他作业。期中与课件习题重叠度高。期末有复习 PPT，矩阵计算占比较大。project 1–3 人，对显卡有要求，无显卡需租用云算力。有人建议避免从头训练、可做微调以缩短实验。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityU CS5182 CS5188 课程经验分享"
-    },
-    {
-      "noteId": "66c2b41e0000000025031b7f",
-      "url": "https://www.xiaohongshu.com/explore/66c2b41e0000000025031b7f?xsec_token=ABzxwxMEJl_R9LqOxLpocTn-XDs8FrURJJ_HEYXiFlYRY=",
-      "excerpt": "成绩含期中、期末与 project。大陆老师，内容为基础图形学。tutorial 涉及神经网络图像处理。project 对设备要求高，处理图像和 3D 点云对零基础不友好。期中期末大多为课上内容。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityU Msc Computer Science选课3"
     },
     {
       "noteId": "6a0f2914000000003501f1b4",
@@ -103,13 +99,13 @@
       "postTitle": "cityu cs semb选课总结（混子版"
     },
     {
-      "noteId": "682e95a7000000002301c25e",
-      "url": "https://www.xiaohongshu.com/explore/682e95a7000000002301c25e?xsec_token=AB1Um065PWuDvyhrZeeAtP6HqxQQGXq5npF_wkLKE1CMg=",
-      "excerpt": "成绩构成约 15% 期中、25% project、60% 期末。平时无作业、无回放，考前会划重点。老师口音为大陆口音但较易懂。project 最多 3 人，点云 Neural Rendering 需要较好显卡。期末需会算 Matrix Transformation。",
+      "noteId": "68980dce000000002501bcd8",
+      "url": "https://www.xiaohongshu.com/explore/68980dce000000002501bcd8?xsec_token=ABy0I5dDD4WxdjdDBnbqn0FsJsDgNjDptsTKJWfvo5zf8=",
+      "excerpt": "基础 CG 理论。课件信息较全。Hou 老师课上会停下来确认是否听懂，并会抛出可能出现在试卷中的 small question。有人认为只要到课并理解课件，考试难度不大。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "港城计算机 CityU CS 学期B 选课"
+      "postTitle": "CityU CS 选课血泪史4⃣"
     },
     {
       "noteId": "6878c023000000002400e000",
@@ -119,8 +115,38 @@
         "post_body"
       ],
       "postTitle": "🇭🇰CityU CS SemB选课"
+    },
+    {
+      "noteId": "68346d6e000000002102f801",
+      "url": "https://www.xiaohongshu.com/explore/68346d6e000000002102f801?xsec_token=ABD3MHiD_BCmA_DFiXj_aOjeyDV0dSYkdlI3uoWEP1r38=",
+      "excerpt": "Junhui Hou 授课，内容偏基础图形学，课下可用普通话讨论。1–3 人 project，有线下 presentation。老师提供选题，点云类题目偏简单、选的人多，高分更宜选其他题。无平时作业。期中期末完全闭卷，期中相对简单，期末更难。project 含深度学习，对电脑性能和环境配置要求高。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "Cityu Msc CS SemB课程评价（上）"
+    },
+    {
+      "noteId": "68313764000000002001dc41",
+      "url": "https://www.xiaohongshu.com/explore/68313764000000002001dc41?xsec_token=ABEbJ6DmFB17gcvCG11S9Kwlgw0cBWwYZT_aWO2NwrcaI=",
+      "excerpt": "考核为一个 project、一次期中、一次期末，无其他作业。期中与课件习题重叠度高。期末有复习 PPT，矩阵计算占比较大。project 1–3 人，对显卡有要求，无显卡需租用云算力。有人建议避免从头训练、可做微调以缩短实验。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "CityU CS5182 CS5188 课程经验分享"
     }
   ],
   "commentSources": [],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-08-08",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "暂无",
+    "midterm": "暂无",
+    "final": "暂无",
+    "group": "暂无",
+    "other": "",
+    "note": "社区尚未给出可核对的成绩构成。",
+    "confidence": "unknown"
+  },
+  "examRecalls": [],
+  "resources": []
 }

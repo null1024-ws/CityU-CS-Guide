@@ -20,26 +20,60 @@
       "label": "暂无数据"
     },
     "hasRecording": {
-      "value": "unknown",
-      "confidence": "unknown",
-      "sourceCount": 0,
-      "label": "暂无数据"
+      "value": "false",
+      "label": "无回放",
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "note": "项目型课程，无常规授课回放。",
+      "official": true
     },
     "attendance": {
-      "value": "unknown",
-      "confidence": "unknown",
-      "sourceCount": 0,
-      "label": "暂无数据"
+      "value": "not_strict",
+      "label": "考勤松",
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "note": "无常规课堂考勤，但需参加展示。",
+      "official": true
     },
     "examFormat": {
-      "value": "unknown",
-      "confidence": "unknown",
-      "sourceCount": 0,
-      "label": "暂无数据"
+      "value": "none",
+      "label": "无笔试",
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "note": "按报告与展示考核，无笔试期末。",
+      "official": true
     }
   },
-  "tips": [],
+  "tips": [
+    "数据科学方向的一学期 Guided Study，无笔试；先确认 CGPA 与导师，再按 Proposal、中期报告、期末报告和展示推进。",
+    "只做文献综述最高 B+；想冲高分需要有方法或系统上的新意，并尽早和导师对齐交付物。"
+  ],
   "sources": [],
   "commentSources": [],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "",
+  "officialNotes": [
+    "Guided Study 是一学期的项目型课程，可单独修读，也可作为后续 Project 的准备。学生按兴趣自拟题目，并与导师讨论范围和可行性。",
+    "须自行联系研究方向匹配的导师。建议同一导师同时指导的 Guided Study / Project 学生不超过 6 人。",
+    "选课资格：CGPA 达到 3.30 或以上方可修读；CGPA 低于 3.00 不能选修。3.00 至 3.29 如何处理，这份指引没有单独写明。",
+    "是否需要实现取决于题目，须与导师确认交付物。部分题目可做初步实验，理论或分析型题目也可以只做研究。",
+    "考核：选题 0%；一页 Proposal 5%；进度管理 5%；中期报告约 10–15 页，占 10%；期末报告约 30 页（不含代码），报告质量 20% + 技术含量 40%；展示 20%。展示约 15 分钟，另加 3–5 分钟问答，导师与 Second Reader 参加，可通过 Zoom。",
+    "仅做文献综述的 Guided Study 最高 B+；要拿到 A 或 A+，需要有较强的创新部分。期末报告与中期报告重叠不得超过 50%。Turnitin 相似度超过 25% 可能被重罚。迟交每天扣该次考核满分的 20%。",
+    "可使用生成式 AI，但必须声明和引用；只做语言润色也要写明。报告用 Times New Roman 12 pt、单倍行距、页边距 2.54 cm，封面含姓名、学号、题目和导师姓名。",
+    "AY2026-27 Semester B：选题 2027-01-12，Proposal 2027-01-26，中期报告 2027-03-09，期末报告 2027-04-13，展示 2027-04-19 至 04-23。Summer Term：选题 2027-06-01，Proposal 2027-06-08，中期报告 2027-06-29，期末报告 2027-07-20，展示 2027-07-26 至 07-30。",
+    "选题阶段需把题目、学生信息、导师姓名及导师同意邮件发给课程协调人 Prof. HOU Junhui（jh.hou@cityu.edu.hk），并抄送 Ms LEE Kitson（kitson.lee@cityu.edu.hk）。"
+  ],
+  "gradeBreakdown": {
+    "homework": "无",
+    "midterm": "无",
+    "final": "无",
+    "group": "无",
+    "other": "Proposal 5% + 进度管理 5% + 中期报告 10% + 期末报告 60%（质量 20% + 技术 40%）+ 展示 20%",
+    "note": "依据 AY2026-27 Guided Study 学生指引；无笔试期末。",
+    "confidence": "reported"
+  },
+  "examRecalls": [],
+  "resources": []
 }

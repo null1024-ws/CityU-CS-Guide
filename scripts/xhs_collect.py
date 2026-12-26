@@ -385,6 +385,11 @@ def main() -> None:
         help="Clear checkpoint for global discovery queries before run",
     )
     parser.add_argument(
+        "--refresh",
+        action="store_true",
+        help="Clear checkpoint for queries in this run so newer posts can be discovered",
+    )
+    parser.add_argument(
         "--skip-global",
         action="store_true",
         help="Skip global discovery queries (useful when focusing on per-course search)",
@@ -440,6 +445,11 @@ def main() -> None:
         cleared = clear_checkpoint_queries(index, GLOBAL_QUERIES)
         save_raw_index(index)
         print(f"Cleared {cleared} global query checkpoint entries for rediscovery.")
+
+    if args.refresh:
+        cleared = clear_checkpoint_queries(index, queries)
+        save_raw_index(index)
+        print(f"Cleared {cleared} checkpoint entries for refresh.")
 
     max_pages = max(1, min(args.max_pages, 3))
     total = 0

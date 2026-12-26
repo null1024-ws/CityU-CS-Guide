@@ -2,12 +2,14 @@
   "courseCode": "CS6487",
   "fields": {
     "difficulty": {
-      "value": "hard",
-      "label": "较难",
+      "value": "mixed",
+      "label": "说法不一",
       "confidence": "disputed",
-      "sourceCount": 2,
+      "sourceCount": 1,
       "distinctSources": 1,
-      "note": "来源说法不一：较难×1、适中×1",
+      "noteIds": [
+        "6a0f8368000000003700faf0"
+      ],
       "variants": {
         "hard": 1,
         "medium": 1
@@ -60,5 +62,17 @@
     }
   ],
   "commentSources": [],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-05-21",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "无",
+    "midterm": "20%",
+    "final": "30%",
+    "group": "30%",
+    "other": "演讲约 20%",
+    "note": "单源给出期中 20%、演讲 20%、项目 30%、期末 30%。",
+    "confidence": "reported"
+  },
+  "examRecalls": [],
+  "resources": []
 }

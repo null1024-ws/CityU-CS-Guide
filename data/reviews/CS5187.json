@@ -4,33 +4,65 @@
     "difficulty": {
       "value": "easy",
       "label": "简单",
-      "confidence": "confirmed",
-      "sourceCount": 9,
-      "distinctSources": 6
+      "confidence": "disputed",
+      "sourceCount": 8,
+      "distinctSources": 8,
+      "noteIds": [
+        "676793ee000000000b00d2b1",
+        "677ca41c000000001703a42a",
+        "677cc900000000000b022a76",
+        "683460c10000000022025f97",
+        "68960125000000002501ac81",
+        "695c948d000000002102ad0b",
+        "6a7729bb0000000005020799",
+        "6b1dbbeb000000000c00e7bb"
+      ],
+      "variants": {
+        "easy": 6,
+        "medium": 2,
+        "hard": 1
+      }
     },
     "examFormat": {
       "value": "open_book",
       "label": "开卷",
       "confidence": "confirmed",
-      "sourceCount": 6,
-      "distinctSources": 6
+      "sourceCount": 7,
+      "distinctSources": 7,
+      "noteIds": [
+        "677ca41c000000001703a42a",
+        "683460c10000000022025f97",
+        "693da5fb000000001e023bc0",
+        "695c948d000000002102ad0b",
+        "69fdd97b000000003601efb7",
+        "6a7729bb0000000005020799",
+        "6b1dbbeb000000000c00e7bb"
+      ]
     },
     "grading": {
       "value": "generous",
       "label": "给分友好",
       "confidence": "confirmed",
       "sourceCount": 3,
-      "distinctSources": 3
+      "distinctSources": 3,
+      "noteIds": [
+        "677cc900000000000b022a76",
+        "683460c10000000022025f97",
+        "695c948d000000002102ad0b"
+      ]
     },
     "workload": {
-      "value": "medium",
-      "label": "适中",
+      "value": "mixed",
+      "label": "说法不一",
       "confidence": "disputed",
       "sourceCount": 2,
       "distinctSources": 2,
-      "note": "来源说法不一：适中×1、轻松×1",
+      "noteIds": [
+        "677cc900000000000b022a76",
+        "69fdd97b000000003601efb7"
+      ],
       "variants": {
-        "medium": 1,
+        "heavy": 1,
         "light": 1
       }
     },
@@ -39,38 +71,45 @@
       "label": "无回放",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "693da5fb000000001e023bc0"
+      ]
     },
     "attendance": {
       "value": "not_strict",
       "label": "考勤松",
-      "confidence": "reported",
-      "sourceCount": 1,
-      "distinctSources": 1
+      "confidence": "confirmed",
+      "sourceCount": 2,
+      "distinctSources": 2,
+      "noteIds": [
+        "693da5fb000000001e023bc0",
+        "6a0c17bd000000000702ea2c"
+      ]
     }
   },
   "tips": [
-    "传统 CV，老师讲课口碑很好；作业对零基础会有点折腾，考试很少卡后半段很难的内容。",
-    "project 会给选题参考；认真听课的人普遍觉得考试好应对。"
+    "传统 CV，口碑稳定；26 Fall 期末题量相对不大，前 50 分选择/判断、后 50 分计算大题。",
+    "作业对零基础略费劲；个人 project，无线下 pre。"
   ],
   "sources": [
     {
-      "noteId": "68960125000000002501ac81",
-      "url": "https://www.xiaohongshu.com/explore/68960125000000002501ac81?xsec_token=ABgRVz4lYuYJz3jUIsqsVeGs0tushWOkQaQS-nhz3N8Oo=",
-      "excerpt": "Dapeng Wu 用较基础的英语授课、口音不明显。前半学期内容较易。后半从 Stereo Vision 起课件不够清楚，考试一般不涉及最难部分。作业对完全没接触过 CV 的人会有点难，虽有示例代码仍需自己调试。project 会给选题参考链接。课上常有考试提示。",
+      "noteId": "6b2734f4000000000f0283f3",
+      "url": "https://www.xiaohongshu.com/explore/6b2734f4000000000f0283f3?xsec_token=ABmNF6cSKqUpWMV1rWx87pXRlRBeFaxI4GnwcfME1y_CI=",
+      "excerpt": "26 Fall 期末回忆：50 分选择与 50 分大题，覆盖卷积、pooling、平移估计与 Harris 等。",
       "extractedFrom": [
-        "post_body"
+        "ocr"
       ],
-      "postTitle": "CityU CS 选课血泪史2⃣"
+      "postTitle": "cityu cs 5187 期末考试回忆"
     },
     {
-      "noteId": "683460c10000000022025f97",
-      "url": "https://www.xiaohongshu.com/explore/683460c10000000022025f97?xsec_token=ABD3MHiD_BCmA_DFiXj_aOjaLX8iWuf2UQ5fUSOSM2jlc=",
-      "excerpt": "授课教师 Dapeng Wu。无 Zoom。个人 project，选题很多，简单题也能拿到不错分数，只需录讲解视频。作业对没接触过计算机视觉的人偏难，给分较松。该学期期末完全开卷，有人认为是 Sem A 里较轻松的考试。Tutorial 由 TA 上，内容与期末无关。",
+      "noteId": "6b1dbbeb000000000c00e7bb",
+      "url": "https://www.xiaohongshu.com/explore/6b1dbbeb000000000c00e7bb?xsec_token=ABK3s33NWVqMayb-if5zv714PXw4tctvrkqlvfCMSyX2s=",
+      "excerpt": "26 Fall：作业 30%、个人 Project 20%、开卷期末 50%。期末 10 道选择+几道简单计算，题量相对小；选择仍有一定区分度。",
       "extractedFrom": [
-        "post_body"
+        "ocr"
       ],
-      "postTitle": "Cityu Msc CS SemA课程评价（下）"
+      "postTitle": "CityU CS MSc SemA 期末记录 &课程评价"
     },
     {
       "noteId": "6a7729bb0000000005020799",
@@ -80,15 +119,6 @@
         "post_body"
       ],
       "postTitle": "CityU Msc CS选课指南SEMA（划水版）"
-    },
-    {
-      "noteId": "677ca41c000000001703a42a",
-      "url": "https://www.xiaohongshu.com/explore/677ca41c000000001703a42a?xsec_token=AB4XEJFVrKtPGxZKcCRHwnXPuU33TUuP41QbYOEZOnKnQ=",
-      "excerpt": "成绩构成约为两次作业 30%、个人 project 20%、开卷期末 50%。考试为选择题加大题。最后一节复习课较重要。project 题目自拟。有人转述老师很少给 B 以下。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "Cityu cs semA 课程测评"
     },
     {
       "noteId": "695c948d000000002102ad0b",
@@ -101,5 +131,257 @@
     }
   ],
   "commentSources": [],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-12-20",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "30%",
+    "midterm": "无",
+    "final": "50%",
+    "group": "无",
+    "other": "个人 Project 20%",
+    "note": "26 Fall 依据期末回忆帖；旧帖多源为 30/20/50。",
+    "confidence": "reported"
+  },
+  "examRecalls": [
+    {
+      "term": "26 Fall",
+      "summary": "开卷纸笔 2 小时。10 道不定项选择/判断（仿射、光流、特征、锐化、边缘、CNN pooling、Harris、相机参数、SIFT、插值）+ 4 道计算（卷积、pooling、平移最小二乘、Harris 窗口变大影响）。题面措辞与选项顺序按考后回忆整理。",
+      "url": "https://www.xiaohongshu.com/explore/6b2734f4000000000f0283f3?xsec_token=ABmNF6cSKqUpWMV1rWx87pXRlRBeFaxI4GnwcfME1y_CI=",
+      "noteId": "6b2734f4000000000f0283f3",
+      "academicYear": "2026/27 Sem A",
+      "detailLevel": "questions",
+      "questions": [
+        {
+          "prompt": "affine transformation（回忆标注选 TRUE）。",
+          "options": [
+            "A. rotating a camera → new image can be obtained by affine of previous image",
+            "B. translating …",
+            "C. zooming-in …",
+            "D. None above"
+          ],
+          "note": "B、C 选项后半句回忆未写全。"
+        },
+        {
+          "prompt": "L-K 方程（光流）需要的最小像素数。选项为 1 / 2 / 3 / 4。"
+        },
+        {
+          "prompt": "什么算 image 的 feature。",
+          "options": [
+            "角点",
+            "Blob",
+            "Bag-of-words representation",
+            "Color"
+          ]
+        },
+        {
+          "prompt": "回忆标题写作 shaping（回忆标注选 TRUE）。选项内容是 sharpening。",
+          "options": [
+            "A. to high-frequency details 可以 sharpen",
+            "B. linear filter 可以 achieve",
+            "C. mean filter can",
+            "D. Subtracting a blurry version of the image from the original image can"
+          ],
+          "note": "回忆备注：这题也可能记反了，原题或许是「选 NOT true」。两种问法答案相反。"
+        },
+        {
+          "prompt": "edge detection（回忆标注选 NOT true）。",
+          "options": [
+            "A. LoG filter cannot",
+            "B. Image gradient can",
+            "C. Canny is based on 2 阶 Gaussian",
+            "D. Filter banks can help"
+          ]
+        },
+        {
+          "prompt": "Max pooling in CNN（回忆标注选 NOT true）。",
+          "options": [
+            "A. 它 blurs 图",
+            "B. less sensitive to scaling",
+            "C. helps increase effective size of the receptive field",
+            "D. helps reduce feature size"
+          ]
+        },
+        {
+          "prompt": "Harris：λ1 ≤ λ2，threshold t（回忆标注选 not appropriate for 角点 detection）。",
+          "options": [
+            "A. λ2 < t",
+            "B. λ1λ2 / (λ1 + λ2) < t",
+            "C. λ1 < t",
+            "D. λ2 > t"
+          ]
+        },
+        {
+          "prompt": "上采样 by a factor of 8 per dimension，哪个相机参数会 change。",
+          "options": [
+            "A. cx & cy",
+            "B. k & l",
+            "C. Rotation angle",
+            "D. F",
+            "E. None above"
+          ],
+          "note": "回忆备注：原题在 B 选项后有括号，解释 k 与 l 为大意是每个单位长度对应多少像素，即 pixels per unit length。"
+        },
+        {
+          "prompt": "SIFT（回忆标注选 TRUE）。",
+          "options": [
+            "A. 它 rotation invariant",
+            "B. Cannot run in real-time",
+            "C. robust against changes in camera pose",
+            "D. 不能 cope with significant changes in lighting conditions"
+          ]
+        },
+        {
+          "prompt": "image interpolation（回忆标注选 NOT require）。",
+          "options": [
+            "A. Backward warping",
+            "B. L-K 光流",
+            "C. Harris",
+            "D. up-sampling"
+          ]
+        },
+        {
+          "prompt": "计算卷积：5×5 图像，卷积核 k 如下。回忆说明第 11 题是填中间 3×3。",
+          "figure": {
+            "type": "matrices",
+            "caption": "按考后回忆重排的卷积核与输入图像。",
+            "items": [
+              {
+                "label": "卷积核 k = 1/8 ×",
+                "rows": [
+                  [
+                    "0",
+                    "1",
+                    "0"
+                  ],
+                  [
+                    "1",
+                    "4",
+                    "1"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "0"
+                  ]
+                ]
+              },
+              {
+                "label": "输入图像",
+                "rows": [
+                  [
+                    "10",
+                    "10",
+                    "20",
+                    "20",
+                    "20"
+                  ],
+                  [
+                    "10",
+                    "10",
+                    "20",
+                    "20",
+                    "20"
+                  ],
+                  [
+                    "20",
+                    "20",
+                    "30",
+                    "10",
+                    "10"
+                  ],
+                  [
+                    "30",
+                    "30",
+                    "20",
+                    "10",
+                    "10"
+                  ],
+                  [
+                    "30",
+                    "30",
+                    "20",
+                    "10",
+                    "10"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "计算 pooling。回忆只给出结果：Average 为 2、5、2；Maximum 为 3、6、4、2。",
+          "note": "以上数字来自回忆给出的计算结果，不是本站补算。",
+          "missing": "原回忆未给出 pooling 的输入矩阵、窗口大小与步长。"
+        },
+        {
+          "prompt": "已知平移的 least square 估计。点的对应关系如下。",
+          "figure": {
+            "type": "table",
+            "caption": "回忆给出的平移对应点。",
+            "headers": [
+              "原坐标",
+              "平移后"
+            ],
+            "rows": [
+              [
+                "(7, 12)",
+                "(8, 14)"
+              ],
+              [
+                "(21, 48)",
+                "(23, 51)"
+              ],
+              [
+                "(88, 31)",
+                "(90, 35)"
+              ]
+            ]
+          },
+          "note": "回忆答案写作 (5/3, 3)。此为考生回忆，不是官方答案。"
+        },
+        {
+          "prompt": "Harris 窗口从 3×3 改成 5×5 会发生什么，为什么。"
+        }
+      ]
+    },
+    {
+      "term": "25 Fall",
+      "summary": "开卷回忆：前半为选择/判断，后半为卷积、仿射、光流窗口与双相机投影等计算或简答。题目顺序与个别选项按考生回忆编排，缺漏处已标明。",
+      "url": "https://www.yuque.com/mjwade/brgxr1/bpa85p78l48q556b",
+      "questions": [
+        "下列哪些是 SIFT 具备尺度不变性的原因？回忆到的选项包括：构建 scale space 并在某一尺度上计算 keypoint；按各方向计算权重；根据 orientation 计算 SIFT 特征。另有一个选项考生未记住。",
+        "在 Brightness Constancy Constraint 中，未知数的个数是多少？选项为 1、2、3、4。",
+        "下列关于 SIFT 的说法哪一项不正确？选项包括：尺度不变；旋转不变；对相机姿态变化鲁棒；无法应对明显光照变化。",
+        "下列哪一项不能视为图像特征？回忆选项包括 LBP、SIFT feature、Blob feature（考生不确定是否为此项）、单个原始像素。",
+        "下列关于图像锐化的说法哪一项不正确？选项包括：锐化可以降噪；锐化可以增强高频分量；加入高频可以锐化图像；以上都不是。",
+        "下列哪些不用于边缘检测？回忆到 histogram、gradient、non-maximum suppression，另有选项未记住。",
+        {
+          "prompt": "给定 3×3 图像及 LBP 规则：邻域像素小于等于中心 p 则 bit 为 0，否则为 1；从左上角起顺时针编号。计算该窗口的 LBP 编码。四个选项中，正确项以 1 开头。",
+          "missing": "原回忆未给出这张 3×3 图像的像素值。"
+        },
+        "下列关于 RANSAC 的说法哪一项不正确？回忆选项大意包括：RANSAC 对 outlier 鲁棒；SIFT 需要数据不含 outlier 才能得到正确结果；迭代次数可自适应；同一数据集总是得到相同结果。考生对题干记忆不完全。",
+        {
+          "prompt": "若相机位置改变，下列哪些量会变化？回忆选项包括主点相关量、k 与 l（像素尺度）、焦距、以上都不是。题干中部分符号考生未记全。",
+          "missing": "原回忆配图中的主点符号未完整保留。"
+        },
+        "下列哪一项需要插值？选项包括 backward warping、upsampling、Lucas-Kanade、以上都不是。",
+        {
+          "prompt": "大题（约 15 分）：对 4×4 灰度图做卷积，像素值均为 10 的倍数；卷积核为 [[0,1,0],[1,4,1],[0,1,0]]。求卷积后 3×3 结果。",
+          "missing": "原回忆未给出这张 4×4 灰度图的具体像素值。"
+        },
+        {
+          "prompt": "大题（约 10 分）：给出 3 个点及其仿射变换后的坐标，六点坐标均由 0 和 1 组成，求仿射变换矩阵。",
+          "missing": "原回忆未给出这六个点的具体坐标。"
+        },
+        "大题（约 10 分）：为什么 optical flow 公式使用局部窗口（例如 5×5），而不是单个像素？",
+        {
+          "prompt": "大题（约 15 分）：给出内参矩阵 K，以及相机 C2 的投影矩阵 M = K[I|0]。C2 坐标系与世界坐标系对齐；C1 在 C2 中的坐标为 [100, 0, 0]；两相机内参相同、光轴平行。求某空间点经 C2 投影后的二维图像坐标。个别相机编号考生不确定。",
+          "missing": "原回忆配图中的内参矩阵数值与空间点坐标未完整保留。"
+        }
+      ],
+      "academicYear": "2025/26 Sem A",
+      "detailLevel": "questions"
+    }
+  ],
+  "resources": []
 }

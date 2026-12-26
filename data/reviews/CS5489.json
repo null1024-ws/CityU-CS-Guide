@@ -6,40 +6,51 @@
       "label": "给分友好",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "66bf27a800000000250322f8"
+      ]
     },
     "examFormat": {
       "value": "open_book",
       "label": "开卷",
       "confidence": "confirmed",
       "sourceCount": 2,
-      "distinctSources": 2
+      "distinctSources": 2,
+      "noteIds": [
+        "681a0b60000000000f03b478",
+        "682dfcfd00000000120000d9"
+      ]
     },
     "difficulty": {
-      "value": "hard",
-      "label": "较难",
-      "confidence": "disputed",
-      "sourceCount": 2,
+      "value": "medium",
+      "label": "适中",
+      "confidence": "reported",
+      "sourceCount": 1,
       "distinctSources": 1,
-      "note": "来源说法不一：较难×1、适中×1",
-      "variants": {
-        "hard": 1,
-        "medium": 1
-      }
+      "noteIds": [
+        "682d5b26000000000c039eaf"
+      ]
     },
     "hasRecording": {
       "value": "true",
       "label": "有回放",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "682dfcfd00000000120000d9"
+      ]
     },
     "workload": {
       "value": "heavy",
       "label": "繁重",
-      "confidence": "confirmed",
-      "sourceCount": 2,
-      "distinctSources": 2
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "noteIds": [
+        "6878c023000000002400e000"
+      ]
     },
     "attendance": {
       "value": "unknown",
@@ -54,13 +65,13 @@
   ],
   "sources": [
     {
-      "noteId": "66bf27a800000000250322f8",
-      "url": "https://www.xiaohongshu.com/explore/66bf27a800000000250322f8?xsec_token=AB-xgSHmDbSXkGFlv0-KwRmPlRUO1Ep8Swb_ryhGds79E=",
-      "excerpt": "含 tutorial、assignment、期中、期末、project。覆盖机器学习方法与神经网络。每节后 tutorial 耗时半小时到三小时不等。两次 assignment 与 project 类似，按 tutorial 做即可，不必强创新。期中期末都难，概念和应用要熟，开放原理题不多。语速快、内容多。后期神经网络较难，期末往往只占一道。",
+      "noteId": "6878c023000000002400e000",
+      "url": "https://www.xiaohongshu.com/explore/6878c023000000002400e000?xsec_token=ABGzEVEwXHY8jALIyJhiN2eicdLUslJ_paGqt-qxRtnDk=",
+      "excerpt": "相对 5487 偏应用，数学弱但想学 ML 可以选。十次 tutorial、两次个人作业、小组项目、期中期末。工作量大，内容多，考试难以突击。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "CityU Msc Computer Science选课2"
+      "postTitle": "🇭🇰CityU CS SemB选课"
     },
     {
       "noteId": "682dfcfd00000000120000d9",
@@ -81,13 +92,13 @@
       "postTitle": "Cityu cs semB 课程测评"
     },
     {
-      "noteId": "6878c023000000002400e000",
-      "url": "https://www.xiaohongshu.com/explore/6878c023000000002400e000?xsec_token=ABGzEVEwXHY8jALIyJhiN2eicdLUslJ_paGqt-qxRtnDk=",
-      "excerpt": "相对 5487 偏应用，数学弱但想学 ML 可以选。十次 tutorial、两次个人作业、小组项目、期中期末。工作量大，内容多，考试难以突击。",
+      "noteId": "66bf27a800000000250322f8",
+      "url": "https://www.xiaohongshu.com/explore/66bf27a800000000250322f8?xsec_token=AB-xgSHmDbSXkGFlv0-KwRmPlRUO1Ep8Swb_ryhGds79E=",
+      "excerpt": "含 tutorial、assignment、期中、期末、project。覆盖机器学习方法与神经网络。每节后 tutorial 耗时半小时到三小时不等。两次 assignment 与 project 类似，按 tutorial 做即可，不必强创新。期中期末都难，概念和应用要熟，开放原理题不多。语速快、内容多。后期神经网络较难，期末往往只占一道。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "🇭🇰CityU CS SemB选课"
+      "postTitle": "CityU Msc Computer Science选课2"
     }
   ],
   "commentSources": [
@@ -100,10 +111,21 @@
       ],
       "postTitle": "香港城市大学 CS5489机器学习 继续吐槽",
       "commentId": "681a17a6000000000b0174a8",
-      "author": "Babe",
       "likes": 2,
       "role": "supplement"
     }
   ],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2025-12-03",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "暂无",
+    "midterm": "暂无",
+    "final": "暂无",
+    "group": "暂无",
+    "other": "",
+    "note": "社区尚未给出可核对的成绩构成。",
+    "confidence": "unknown"
+  },
+  "examRecalls": [],
+  "resources": []
 }

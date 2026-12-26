@@ -2,18 +2,31 @@
   "courseCode": "CS5488",
   "fields": {
     "difficulty": {
-      "value": "medium",
-      "label": "适中",
-      "confidence": "confirmed",
-      "sourceCount": 5,
-      "distinctSources": 2
+      "value": "mixed",
+      "label": "说法不一",
+      "confidence": "disputed",
+      "sourceCount": 2,
+      "distinctSources": 2,
+      "noteIds": [
+        "66bb33d10000000025030553",
+        "695c948d000000002102ad0b"
+      ],
+      "variants": {
+        "easy": 1,
+        "medium": 1,
+        "hard": 1
+      }
     },
     "examFormat": {
       "value": "closed_book",
       "label": "闭卷",
       "confidence": "confirmed",
-      "sourceCount": 4,
-      "distinctSources": 3
+      "sourceCount": 2,
+      "distinctSources": 2,
+      "noteIds": [
+        "677bdd60000000001a034fd9",
+        "695c948d000000002102ad0b"
+      ]
     },
     "grading": {
       "value": "unknown",
@@ -22,41 +35,29 @@
       "label": "暂无数据"
     },
     "workload": {
-      "value": "heavy",
-      "label": "繁重",
-      "confidence": "reported",
-      "sourceCount": 1,
-      "distinctSources": 1
+      "value": "unknown",
+      "confidence": "unknown",
+      "sourceCount": 0,
+      "label": "暂无数据"
     },
     "hasRecording": {
-      "value": "false",
-      "label": "无回放",
-      "confidence": "reported",
-      "sourceCount": 1,
-      "distinctSources": 1
+      "value": "unknown",
+      "confidence": "unknown",
+      "sourceCount": 0,
+      "label": "暂无数据"
     },
     "attendance": {
-      "value": "not_strict",
-      "label": "考勤松",
-      "confidence": "reported",
-      "sourceCount": 1,
-      "distinctSources": 1
+      "value": "unknown",
+      "confidence": "unknown",
+      "sourceCount": 0,
+      "label": "暂无数据"
     }
   },
   "tips": [
-    "作业量较大，大多能拿满，贯穿并行（Spark 等）。小组项目可小做，但必须体现并行。无回放，无考勤。",
-    "闭卷期末既有代码/实践也有概念默写，复习负担不轻。"
+    "作业与 Lab 认真做则期末压力较小；闭卷期末贴合 Canvas 习题、Lab 与最后一课随堂测，代码题吃平时积累。",
+    "小组项目须体现并行思想；期末卷面需达到约 30% 才算过线（课程硬性要求）。"
   ],
   "sources": [
-    {
-      "noteId": "677bdd60000000001a034fd9",
-      "url": "https://www.xiaohongshu.com/explore/677bdd60000000001a034fd9?xsec_token=AB9wdBcBIohhkYUX9WJBvzOUwGSCcSlKLl-OX_507fQXI=",
-      "excerpt": "含多次 assignment、期末、小组项目。assignment 大多能拿满。project 约 3–4 人，可以做得较小。课程贯穿并行（Spark、Python/R 并行库等），作业和 tutorial 认真做则期末较有把握。闭卷期末既有写代码等实践题，也有需记忆的概念。老师会在课上讲重点。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityU CS SEMA: Part II"
-    },
     {
       "noteId": "695c948d000000002102ad0b",
       "url": "https://www.xiaohongshu.com/explore/695c948d000000002102ad0b?xsec_token=ABEu12Oqeav7P63iEcOwgFToKzt67ZG3sBpn2xBoLRDFs=",
@@ -65,6 +66,15 @@
         "post_body"
       ],
       "postTitle": "CityU CS Master SemA"
+    },
+    {
+      "noteId": "677bdd60000000001a034fd9",
+      "url": "https://www.xiaohongshu.com/explore/677bdd60000000001a034fd9?xsec_token=AB9wdBcBIohhkYUX9WJBvzOUwGSCcSlKLl-OX_507fQXI=",
+      "excerpt": "含多次 assignment、期末、小组项目。assignment 大多能拿满。project 约 3–4 人，可以做得较小。课程贯穿并行（Spark、Python/R 并行库等），作业和 tutorial 认真做则期末较有把握。闭卷期末既有写代码等实践题，也有需记忆的概念。老师会在课上讲重点。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "CityU CS SEMA: Part II"
     },
     {
       "noteId": "66bb33d10000000025030553",
@@ -77,5 +87,139 @@
     }
   ],
   "commentSources": [],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-01-06",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "20%",
+    "midterm": "无",
+    "final": "50%",
+    "group": "30%",
+    "other": "平时 Lab 10 次",
+    "note": "26 Fall 考生回忆；旧帖偶有期中，以当学期 Canvas 为准。",
+    "confidence": "reported"
+  },
+  "examRecalls": [
+    {
+      "term": "26 Fall",
+      "summary": "闭卷四大题各 25%：并行与体系结构概念；作业/Lab 风格代码（Kmeans、OpenMP、MPI、Spark 操作分类）；Pig/Hive/Spark/RDD 概念；并行设计因素、Pig Latin WordCount 与双表统计等。",
+      "url": "https://www.xiaohongshu.com/explore/6b213f65000000000a03f4fe?xsec_token=ABdFbyWPIZXlqL4GALsOT2UTRWKnoyhP2Jt0QCG0_86ho=",
+      "noteId": "6b213f65000000000a03f4fe",
+      "academicYear": "2026/27 Sem A",
+      "detailLevel": "questions",
+      "questions": [
+        {
+          "label": "第 1 题",
+          "prompt": "本大题占 25%。",
+          "parts": [
+            {
+              "prompt": "Flynn 并行分类。"
+            },
+            {
+              "prompt": "冯诺依曼架构组成。",
+              "note": "评论区有人记得这一点考的是内存模型，共享与分布式两种。两处说法并存。"
+            },
+            {
+              "prompt": "大数据四层结构。"
+            },
+            {
+              "prompt": "BASE 四大特性。"
+            },
+            {
+              "prompt": "CAP 定理。"
+            }
+          ]
+        },
+        {
+          "label": "第 2 题",
+          "prompt": "本大题占 25%，题目来自平时作业与上机实验。",
+          "parts": [
+            {
+              "prompt": "Kmeans Scala 实验知识点。",
+              "missing": "原回忆未给出具体问法。"
+            },
+            {
+              "prompt": "OpenMP + C 语言代码题：并行打印 16 次 Hello World。"
+            },
+            {
+              "prompt": "MPI 八大函数分类。",
+              "missing": "原回忆未列出这八个函数名。"
+            },
+            {
+              "prompt": "课堂 Lab 四大核心函数的定义与解释。",
+              "missing": "原回忆未列出这四个函数名。"
+            },
+            {
+              "prompt": "区分 Spark 操作是 Transformation 还是 Action，判断 5 个操作。",
+              "missing": "原回忆未列出这 5 个操作。"
+            }
+          ]
+        },
+        {
+          "label": "第 3 题",
+          "prompt": "本大题占 25%。",
+          "parts": [
+            {
+              "prompt": "Pig Latin 与 Hive 的核心区别。"
+            },
+            {
+              "prompt": "Apache Spark 的核心优势与特点。"
+            },
+            {
+              "prompt": "催生 Spark 的四大行业趋势。"
+            },
+            {
+              "prompt": "RDD 定义，以及三大核心特性。"
+            }
+          ]
+        },
+        {
+          "label": "第 4 题",
+          "prompt": "本大题占 25%。",
+          "parts": [
+            {
+              "prompt": "5 个并行程序设计需要考量的核心因素。",
+              "note": "来自最后一节课随堂测验原题。",
+              "missing": "原回忆未列出这 5 个因素。"
+            },
+            {
+              "prompt": "Pig Latin 手写 WordCount：读取 hadoop.log 文件实现词频统计。"
+            },
+            {
+              "prompt": "Pig Latin 表格统计：双表联查，根据用户访问数据，统计每个 Category 下 Top10 高热度页面。",
+              "figure": {
+                "type": "schema",
+                "caption": "回忆给出的表结构，未给出具体行数据。",
+                "tables": [
+                  {
+                    "name": "表1",
+                    "columns": [
+                      "user",
+                      "url",
+                      "time"
+                    ]
+                  },
+                  {
+                    "name": "表2",
+                    "columns": [
+                      "user",
+                      "url",
+                      "category",
+                      "pagerank"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "label": "Quiz 与课堂练习整理",
+      "url": "https://null1024-ws.github.io/CS5488-Final-Exercise/",
+      "note": "26 Fall 期末出现过其中原题。学生整理的 Canvas Exercise 1–8 与课堂 quiz 练习，可在浏览器作答评分；不是官方试卷。"
+    }
+  ]
 }

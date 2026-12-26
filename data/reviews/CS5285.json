@@ -4,50 +4,84 @@
     "difficulty": {
       "value": "hard",
       "label": "较难",
-      "confidence": "confirmed",
-      "sourceCount": 14,
-      "distinctSources": 9
+      "confidence": "disputed",
+      "sourceCount": 3,
+      "distinctSources": 3,
+      "noteIds": [
+        "677cc900000000000b022a76",
+        "6896d8f6000000002501cfe6",
+        "695cf7a800000000220313b8"
+      ],
+      "variants": {
+        "hard": 2,
+        "medium": 1,
+        "easy": 1
+      }
     },
     "workload": {
       "value": "light",
       "label": "轻松",
-      "confidence": "disputed",
-      "sourceCount": 3,
-      "distinctSources": 3,
-      "note": "来源说法不一：轻松×1、适中×1、繁重×1",
-      "variants": {
-        "light": 1,
-        "medium": 1,
-        "heavy": 1
-      }
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "noteIds": [
+        "677bb65b000000001b0013a4"
+      ]
     },
     "examFormat": {
       "value": "open_book",
       "label": "开卷",
       "confidence": "confirmed",
-      "sourceCount": 14,
-      "distinctSources": 8
+      "sourceCount": 7,
+      "distinctSources": 7,
+      "noteIds": [
+        "677bb65b000000001b0013a4",
+        "677d3dbb000000000b016faf",
+        "67d048c600000000070342ec",
+        "683460c10000000022025f97",
+        "68ab30eb000000001d034d6b",
+        "693da5fb000000001e023bc0",
+        "695cf7a800000000220313b8"
+      ]
     },
     "grading": {
       "value": "generous",
       "label": "给分友好",
-      "confidence": "confirmed",
-      "sourceCount": 12,
-      "distinctSources": 6
+      "confidence": "disputed",
+      "sourceCount": 5,
+      "distinctSources": 5,
+      "noteIds": [
+        "677d3dbb000000000b016faf",
+        "67d048c600000000070342ec",
+        "695cf7a800000000220313b8",
+        "695d1a80000000001a02ced4",
+        "69fdd97b000000003601efb7"
+      ],
+      "variants": {
+        "generous": 4,
+        "harsh": 1
+      }
     },
     "hasRecording": {
       "value": "true",
       "label": "有回放",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "693da5fb000000001e023bc0"
+      ]
     },
     "attendance": {
       "value": "not_strict",
       "label": "考勤松",
       "confidence": "confirmed",
-      "sourceCount": 3,
-      "distinctSources": 3
+      "sourceCount": 2,
+      "distinctSources": 2,
+      "noteIds": [
+        "693da5fb000000001e023bc0",
+        "695cf7a800000000220313b8"
+      ]
     }
   },
   "tips": [
@@ -56,42 +90,6 @@
   ],
   "sources": [
     {
-      "noteId": "67d048c600000000070342ec",
-      "url": "https://www.xiaohongshu.com/explore/67d048c600000000070342ec?xsec_token=AB4StWrMX1RJuIDU6IrnibLrqmdssJJz3UE8kSI_1iDAQ=",
-      "excerpt": "无组队、无 presentation。Gerhard Hancke 口音清晰、语速略快。成绩约期末 60%（卷面需达一定正确率）、期中 20%、两次 problem set 各 10%。前半对称/非对称加密相对好懂，后半密钥管理、认证、证书较抽象。有 tutorial 讲解。部分学期有 Zoom。期末可带 cheatsheet，考前有复习课。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "聊聊香港城市大学CS5285 信息安全"
-    },
-    {
-      "noteId": "677bb65b000000001b0013a4",
-      "url": "https://www.xiaohongshu.com/explore/677bb65b000000001b0013a4?xsec_token=ABrBs_Tyf5yyUss1RtIfuoAMpO9mDjxMO10iPyNokZy7M=",
-      "excerpt": "有信息安全或密码学基础会轻松很多。仅两个 Problem Set。期中开卷。老师讲课清楚，该学期无 Zoom。期末半开卷（双面 A4），notes 会标 interest only 与必掌握内容。作业计算（gcd、逆元、模幂、RSA 等）需练熟，否则考场可能算不完。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CS终于出成绩啦！双A拿下附期末速成建议"
-    },
-    {
-      "noteId": "683460c10000000022025f97",
-      "url": "https://www.xiaohongshu.com/explore/683460c10000000022025f97?xsec_token=ABD3MHiD_BCmA_DFiXj_aOjaLX8iWuf2UQ5fUSOSM2jlc=",
-      "excerpt": "EC 必修。Hancke 英语很好，语速快，部分人听不清。聚焦密码学入门。课后有带标注的 PPT 笔记。无项目。两个 Problem Set，计算题多，课后给答案。期中可带电子设备开卷。期末一张 cheatsheet。期中相对简单，期末题量大，认证机制设计题较难。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "Cityu Msc CS SemA课程评价（下）"
-    },
-    {
-      "noteId": "6896d8f6000000002501cfe6",
-      "url": "https://www.xiaohongshu.com/explore/6896d8f6000000002501cfe6?xsec_token=ABnJrmcUjbNGsgI0MPfRdyWPgHz_fluN0VnY_9fJUX1zI=",
-      "excerpt": "语速比其他老师快，听力一般需课后啃课件。每节课后上传带注释课件。无 project，两次作业量相对较大。考试占比高。期中比期末简单但只有一小时。有学期在期中后把作业与期中总占比调到约 50%。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "CityU CS 选课血泪史3⃣"
-    },
-    {
       "noteId": "695d1a80000000001a02ced4",
       "url": "https://www.xiaohongshu.com/explore/695d1a80000000001a02ced4?xsec_token=ABJCuwhDw3MPqhrzYKbdwhVMZpcCeXY_DCqDg6u3A1-XM=",
       "excerpt": "覆盖面广、深度一般，需理解与应用，通过不难、高分难。平时作业略难于考试。期中期末题型较稳定，可看往年题。无 project。有人提到难题不要空着、老师会捞人。",
@@ -99,6 +97,15 @@
         "post_body"
       ],
       "postTitle": "cityu cs samA 课程平价从夯到拉（中)"
+    },
+    {
+      "noteId": "695cf7a800000000220313b8",
+      "url": "https://www.xiaohongshu.com/explore/695cf7a800000000220313b8?xsec_token=ABEu12Oqeav7P63iEcOwgFTvZelRDgYB-E0uSTMPkyT8Y=",
+      "excerpt": "EC 必修，不考勤，无小组作业。20% 两份作业（时间较久）、20% 开卷期中（题量多、改卷较松，下一节发卷）、60% 期末（计算器 + 一张双面 A4）。复杂协议设计题可先跳过。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "CityU EC semA选课锐评（上）"
     },
     {
       "noteId": "68ab30eb000000001d034d6b",
@@ -110,29 +117,25 @@
       "postTitle": "CityU Msc CS 选课体验 1"
     },
     {
-      "noteId": "695cf7a800000000220313b8",
-      "url": "https://www.xiaohongshu.com/explore/695cf7a800000000220313b8?xsec_token=ABEu12Oqeav7P63iEcOwgFTvZelRDgYB-E0uSTMPkyT8Y=",
-      "excerpt": "EC 必修，不考勤，无小组作业。20% 两份作业（时间较久）、20% 开卷期中（题量多、改卷较松，下一节发卷）、60% 期末（计算器 + 一张双面 A4）。复杂协议设计题可先跳过。",
+      "noteId": "6896d8f6000000002501cfe6",
+      "url": "https://www.xiaohongshu.com/explore/6896d8f6000000002501cfe6?xsec_token=ABnJrmcUjbNGsgI0MPfRdyWPgHz_fluN0VnY_9fJUX1zI=",
+      "excerpt": "语速比其他老师快，听力一般需课后啃课件。每节课后上传带注释课件。无 project，两次作业量相对较大。考试占比高。期中比期末简单但只有一小时。有学期在期中后把作业与期中总占比调到约 50%。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "CityU EC semA选课锐评（上）"
+      "postTitle": "CityU CS 选课血泪史3⃣"
+    },
+    {
+      "noteId": "683460c10000000022025f97",
+      "url": "https://www.xiaohongshu.com/explore/683460c10000000022025f97?xsec_token=ABD3MHiD_BCmA_DFiXj_aOjaLX8iWuf2UQ5fUSOSM2jlc=",
+      "excerpt": "EC 必修。Hancke 英语很好，语速快，部分人听不清。聚焦密码学入门。课后有带标注的 PPT 笔记。无项目。两个 Problem Set，计算题多，课后给答案。期中可带电子设备开卷。期末一张 cheatsheet。期中相对简单，期末题量大，认证机制设计题较难。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "Cityu Msc CS SemA课程评价（下）"
     }
   ],
   "commentSources": [
-    {
-      "noteId": "677d6c92000000000800e8a7",
-      "url": "https://www.xiaohongshu.com/explore/677d6c92000000000800e8a7?xsec_token=AB2o9CfZn__ofkuLhTbnXlK6D70gawyf3zl6T-5Jk7dwU=",
-      "excerpt": "有人认为是体验较好的课之一，PPT 带 notes，便于自学和复习。",
-      "extractedFrom": [
-        "comment"
-      ],
-      "postTitle": "CityU港城ds semA结算画面",
-      "commentId": "6789144d000000001b02d716",
-      "author": "曦言[new world.ver]",
-      "likes": 2,
-      "role": "supplement"
-    },
     {
       "noteId": "67d048c600000000070342ec",
       "url": "https://www.xiaohongshu.com/explore/67d048c600000000070342ec?xsec_token=AB4StWrMX1RJuIDU6IrnibLrqmdssJJz3UE8kSI_1iDAQ=",
@@ -142,10 +145,33 @@
       ],
       "postTitle": "聊聊香港城市大学CS5285 信息安全",
       "commentId": "68eccbf40000000033027d2a",
-      "author": "Richett_L",
       "likes": 0,
+      "role": "supplement"
+    },
+    {
+      "noteId": "677d6c92000000000800e8a7",
+      "url": "https://www.xiaohongshu.com/explore/677d6c92000000000800e8a7?xsec_token=AB2o9CfZn__ofkuLhTbnXlK6D70gawyf3zl6T-5Jk7dwU=",
+      "excerpt": "有人认为是体验较好的课之一，PPT 带 notes，便于自学和复习。",
+      "extractedFrom": [
+        "comment"
+      ],
+      "postTitle": "CityU港城ds semA结算画面",
+      "commentId": "6789144d000000001b02d716",
+      "likes": 2,
       "role": "supplement"
     }
   ],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-08-25",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "20%",
+    "midterm": "20%",
+    "final": "60%",
+    "group": "无",
+    "other": "两次 problem set 各约 10%",
+    "note": "多源给出约 20/20/60；有学期把作业与期中合计调到约 50%。",
+    "confidence": "confirmed"
+  },
+  "examRecalls": [],
+  "resources": []
 }

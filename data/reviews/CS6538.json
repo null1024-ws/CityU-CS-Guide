@@ -14,10 +14,13 @@
       "label": "暂无数据"
     },
     "workload": {
-      "value": "unknown",
-      "confidence": "unknown",
-      "sourceCount": 0,
-      "label": "暂无数据"
+      "value": "heavy",
+      "label": "繁重",
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "note": "全职实习约每周 40 小时，考核期至少 61 天。",
+      "official": true
     },
     "hasRecording": {
       "value": "unknown",
@@ -32,14 +35,44 @@
       "label": "暂无数据"
     },
     "examFormat": {
-      "value": "unknown",
-      "confidence": "unknown",
-      "sourceCount": 0,
-      "label": "暂无数据"
+      "value": "pass_fail",
+      "label": "Pass/Fail",
+      "confidence": "reported",
+      "sourceCount": 1,
+      "distinctSources": 1,
+      "note": "无笔试期末。",
+      "official": true
     }
   },
-  "tips": [],
+  "tips": [
+    "3 学分，只在 Year 1 Summer Term 开设；须全职实习至少 61 天，并覆盖 2027-06-07 至 08-06 的考核期。",
+    "与 CS6520 / CS6521 互斥。2026 cohort 须在 2027-01-10 前提交正式实习信和学习计划，获批后才能开始。"
+  ],
   "sources": [],
   "commentSources": [],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "",
+  "officialNotes": [
+    "资格：全日制 MSCS；已修满至少 21 学分且完成三门必修 CS5222、CS5351、CS5481；此前未修 CS6520、CS6521、CS6538 或 EC6001。上述 Project / Internship 课程互斥，整个学位期间只能选一门。指引写明面向 2026 cohort。",
+    "成绩模式为 Pass/Fail。考核可包括报告与校内、企业导师评价。成绩于 Year 1 Summer Term 结束时公布。",
+    "实习须为全职（约每周 40 小时），兼职不被接受；工作内容须与 Computer Science 或 IT 相关。学生需自行落实实习，学院可能提供雇主信息。实习地点可在香港境内或境外。",
+    "原则上只接受现场实习，远程或混合需特别批准。本人或家庭拥有的公司不能作为实习单位。",
+    "不能自行在系统里加选。须先把材料发到 csmscs@cityu.edu.hk，经实习协调人按个案批准后，由系里安排注册。未经批准就开始的实习可能不被承认。若实习未获批准，需在 Year 1 Summer Term 和/或 Year 2 补修课程以凑足毕业学分。",
+    "正式实习信须写明公司名称、岗位与职责、实习期限、每周工时，以及企业导师邮箱。学习计划须列出毕业前各学期拟修课程和预计毕业时间。逾期材料不受理。",
+    "也可改做导师指导的研究项目，但须与已修 Guided Study 区分，并提交系里规定、由导师和学生签署的确认信。",
+    "CS6538 为 3 学分，只在 Year 1 Summer Term 开设，不能改到 Year 2 的 Semester A 或 B。",
+    "实习最早可从 2027-04-19（Semester B 复习期开始）起算，但必须覆盖 2027-06-07 至 2027-08-06 共 61 个日历日，且不得超出签证或预计毕业日期。",
+    "2026 cohort 须在 2027-01-10 前提交正式实习 offer 和学习计划。正常学制仍为 1 年，最长 2.5 年。",
+    "实习期不得超出学生签证有效期。若不及格，可在 Year 2 补修课程以凑足学分和 CGPA。"
+  ],
+  "gradeBreakdown": {
+    "homework": "无",
+    "midterm": "无",
+    "final": "无",
+    "group": "无",
+    "other": "Pass/Fail；报告与校内、企业导师评价",
+    "note": "依据 AY2026-27 CS6538 & CS6521 实习课指引。",
+    "confidence": "reported"
+  },
+  "examRecalls": [],
+  "resources": []
 }

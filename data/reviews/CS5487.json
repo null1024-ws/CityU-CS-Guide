@@ -6,35 +6,58 @@
       "label": "给分友好",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "6758479a00000000020179ad"
+      ]
     },
     "difficulty": {
       "value": "hard",
       "label": "较难",
-      "confidence": "confirmed",
+      "confidence": "disputed",
       "sourceCount": 4,
-      "distinctSources": 4
+      "distinctSources": 4,
+      "noteIds": [
+        "6758479a00000000020179ad",
+        "677a9b800000000013009ebc",
+        "677ca41c000000001703a42a",
+        "689598a60000000025015346"
+      ],
+      "variants": {
+        "hard": 3,
+        "medium": 1
+      }
     },
     "examFormat": {
       "value": "open_book",
       "label": "开卷",
       "confidence": "confirmed",
       "sourceCount": 2,
-      "distinctSources": 2
+      "distinctSources": 2,
+      "noteIds": [
+        "675bf7a000000000020245ee",
+        "6a0be10c00000000350215c2"
+      ]
     },
     "hasRecording": {
       "value": "true",
       "label": "有回放",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "689598a60000000025015346"
+      ]
     },
     "workload": {
       "value": "heavy",
       "label": "繁重",
       "confidence": "reported",
       "sourceCount": 1,
-      "distinctSources": 1
+      "distinctSources": 1,
+      "noteIds": [
+        "6a0be10c00000000350215c2"
+      ]
     },
     "attendance": {
       "value": "unknown",
@@ -58,13 +81,13 @@
       "postTitle": "CityU CS PhD第一年课程评估（3节必修）"
     },
     {
-      "noteId": "677ca41c000000001703a42a",
-      "url": "https://www.xiaohongshu.com/explore/677ca41c000000001703a42a?xsec_token=AB4XEJFVrKtPGxZKcCRHwnXPuU33TUuP41QbYOEZOnKnQ=",
-      "excerpt": "约 9 次理论作业 10%、2 次编程 20%、期中 10%（单面手写）、project 30%、期末 30%（双面 A4）。作业可迟交。期中常考 MLE/MAP/贝叶斯。期末常考 EM、BDR、SVM、Kernel perceptron 一类，与往年题接近。project 可自拟、可单人。",
+      "noteId": "68c2dbe2000000001d00a87b",
+      "url": "https://www.xiaohongshu.com/explore/68c2dbe2000000001d00a87b?xsec_token=AB1h-Jdb7HHcuMT00NiW-vktr9QUqovfmeHPyP16PKHyQ=",
+      "excerpt": "有学期 Sem A 往实践调整，仍可能是 Antoni 加新老师。听课吃力可另找白板推导材料。",
       "extractedFrom": [
         "post_body"
       ],
-      "postTitle": "Cityu cs semA 课程测评"
+      "postTitle": "港城计算机 CityU CS 学期A & ST 选课"
     },
     {
       "noteId": "689598a60000000025015346",
@@ -76,6 +99,15 @@
       "postTitle": "CityU CS 选课血泪史1⃣"
     },
     {
+      "noteId": "677ca41c000000001703a42a",
+      "url": "https://www.xiaohongshu.com/explore/677ca41c000000001703a42a?xsec_token=AB4XEJFVrKtPGxZKcCRHwnXPuU33TUuP41QbYOEZOnKnQ=",
+      "excerpt": "约 9 次理论作业 10%、2 次编程 20%、期中 10%（单面手写）、project 30%、期末 30%（双面 A4）。作业可迟交。期中常考 MLE/MAP/贝叶斯。期末常考 EM、BDR、SVM、Kernel perceptron 一类，与往年题接近。project 可自拟、可单人。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "Cityu cs semA 课程测评"
+    },
+    {
       "noteId": "677a9b800000000013009ebc",
       "url": "https://www.xiaohongshu.com/explore/677a9b800000000013009ebc?xsec_token=ABfKeqv7r6AQ_N5jSKPpIJR8ImqvS-RKAIY4G4aTdfjac=",
       "excerpt": "与博士及多个学院一起上，从底层推导算法。常无 PPT、课上板书。每周作业，数学与 ML 理论基础要求高。也有人认为把底层逻辑啃下来收获大。EE 另有偏应用的机器学习课。",
@@ -83,15 +115,6 @@
         "post_body"
       ],
       "postTitle": "cityu ee 课程测评续"
-    },
-    {
-      "noteId": "68c2dbe2000000001d00a87b",
-      "url": "https://www.xiaohongshu.com/explore/68c2dbe2000000001d00a87b?xsec_token=AB1h-Jdb7HHcuMT00NiW-vktr9QUqovfmeHPyP16PKHyQ=",
-      "excerpt": "有学期 Sem A 往实践调整，仍可能是 Antoni 加新老师。听课吃力可另找白板推导材料。",
-      "extractedFrom": [
-        "post_body"
-      ],
-      "postTitle": "港城计算机 CityU CS 学期A & ST 选课"
     }
   ],
   "commentSources": [
@@ -104,7 +127,18 @@
       ],
       "postTitle": "Cityu cs semA 课程测评",
       "commentId": "68a531a400000000300271e4",
-      "author": "十一",
+      "likes": 0,
+      "role": "supplement"
+    },
+    {
+      "noteId": "675bf7a000000000020245ee",
+      "url": "https://www.xiaohongshu.com/explore/675bf7a000000000020245ee?xsec_token=ABaBQIAAwiPSWJd2WX2SEAedyDVazJt3LRKQ_1lu8Mrgw=",
+      "excerpt": "即使题目在 cheatsheet 上，时间紧也可能抄不完。",
+      "extractedFrom": [
+        "comment"
+      ],
+      "postTitle": "CS5487学习经历与未来的选课建议",
+      "commentId": "675c04a5000000000e00d00f",
       "likes": 0,
       "role": "supplement"
     },
@@ -117,7 +151,6 @@
       ],
       "postTitle": "香港城市大学CS5487浅浅吐槽",
       "commentId": "67584c63000000000c012956",
-      "author": "似雪生寒",
       "likes": 8,
       "role": "supplement"
     },
@@ -130,7 +163,6 @@
       ],
       "postTitle": "香港城市大学CS5487浅浅吐槽",
       "commentId": "67591a470000000007016316",
-      "author": "momo",
       "likes": 3,
       "role": "correction"
     },
@@ -143,23 +175,21 @@
       ],
       "postTitle": "香港城市大学CS5487浅浅吐槽",
       "commentId": "6758e9af0000000007001dfe",
-      "author": "Richett_L",
       "likes": 2,
-      "role": "supplement"
-    },
-    {
-      "noteId": "675bf7a000000000020245ee",
-      "url": "https://www.xiaohongshu.com/explore/675bf7a000000000020245ee?xsec_token=ABaBQIAAwiPSWJd2WX2SEAedyDVazJt3LRKQ_1lu8Mrgw=",
-      "excerpt": "即使题目在 cheatsheet 上，时间紧也可能抄不完。",
-      "extractedFrom": [
-        "comment"
-      ],
-      "postTitle": "CS5487学习经历与未来的选课建议",
-      "commentId": "675c04a5000000000e00d00f",
-      "author": "Raven_br",
-      "likes": 0,
       "role": "supplement"
     }
   ],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-09-01",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "暂无",
+    "midterm": "暂无",
+    "final": "暂无",
+    "group": "暂无",
+    "other": "",
+    "note": "社区尚未给出可核对的成绩构成。",
+    "confidence": "unknown"
+  },
+  "examRecalls": [],
+  "resources": []
 }

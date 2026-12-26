@@ -1,19 +1,29 @@
 {
   "courseCode": "CS6382",
   "fields": {
-    "examFormat": {
-      "value": "open_book",
-      "label": "开卷",
-      "confidence": "reported",
-      "sourceCount": 1,
-      "distinctSources": 1
-    },
     "difficulty": {
       "value": "hard",
       "label": "较难",
       "confidence": "confirmed",
-      "sourceCount": 4,
-      "distinctSources": 3
+      "sourceCount": 3,
+      "distinctSources": 3,
+      "noteIds": [
+        "677bef1a000000001800eca7",
+        "68a5d917000000001c0354a9",
+        "6a0be10c00000000350215c2"
+      ]
+    },
+    "examFormat": {
+      "value": "open_book",
+      "label": "开卷",
+      "confidence": "confirmed",
+      "sourceCount": 3,
+      "distinctSources": 3,
+      "noteIds": [
+        "677bef1a000000001800eca7",
+        "6b1dbbeb000000000c00e7bb",
+        "6b2735b9000000000a03fa99"
+      ]
     },
     "grading": {
       "value": "unknown",
@@ -41,18 +51,27 @@
     }
   },
   "tips": [
-    "前半算法、后半博弈论；作业偏证明、期中很难，无基础会很吃力。",
-    "期末开卷且常有送分计算题，通过不难，想学懂仍需预习和课堂跟进。"
+    "26 Fall 考试侧重博弈论；期中闭卷、期末可带一张单面手写 A4。前几道常来自作业/tutorial 套路，压轴证明难。",
+    "算法作业对基础弱的人很吃力；开卷单词表类材料复习性价比高。"
   ],
   "sources": [
     {
-      "noteId": "677bef1a000000001800eca7",
-      "url": "https://www.xiaohongshu.com/explore/677bef1a000000001800eca7?xsec_token=AB9wdBcBIohhkYUX9WJBvzOdDPV--CHYvtgwkwCQM21Rs=",
-      "excerpt": "有期中 quiz，期末开卷。宜有算法和博弈论基础。三次 assignment 题量小但难度递增。期中只考算法、很难，有学期均分不到 50。期末常有较易计算题、一道可尝试的证明、一道很难的压轴。课上爱互动但不点名，预习更容易跟上。",
+      "noteId": "6b2735b9000000000a03fa99",
+      "url": "https://www.xiaohongshu.com/explore/6b2735b9000000000a03fa99?xsec_token=ABmNF6cSKqUpWMV1rWx87pXashoZny2MSbhXItMOhBwG4=",
+      "excerpt": "26 Fall 期末回忆：Shapley/Core、Hedonic、VCG、选址市场新题与 MMS；非原卷，细节或有出入。",
       "extractedFrom": [
-        "post_body"
+        "ocr"
       ],
-      "postTitle": "cityu cs sem a 期末成绩评价"
+      "postTitle": "cityu cs 6382 期末考试回忆"
+    },
+    {
+      "noteId": "6b1dbbeb000000000c00e7bb",
+      "url": "https://www.xiaohongshu.com/explore/6b1dbbeb000000000c00e7bb?xsec_token=ABK3s33NWVqMayb-if5zv714PXw4tctvrkqlvfCMSyX2s=",
+      "excerpt": "26 Fall：In-class 10%、两次 Assignment 各 5%、Quiz 20%、期末 60%。期中闭卷、期末单面手写 A4；该届期末偏博弈论，套路题+难题组合。",
+      "extractedFrom": [
+        "ocr"
+      ],
+      "postTitle": "CityU CS MSc SemA 期末记录 &课程评价"
     },
     {
       "noteId": "6a0be10c00000000350215c2",
@@ -62,6 +81,15 @@
         "post_body"
       ],
       "postTitle": "CityU CS PhD第一年课程评估（3节必修）"
+    },
+    {
+      "noteId": "677bef1a000000001800eca7",
+      "url": "https://www.xiaohongshu.com/explore/677bef1a000000001800eca7?xsec_token=AB9wdBcBIohhkYUX9WJBvzOdDPV--CHYvtgwkwCQM21Rs=",
+      "excerpt": "有期中 quiz，期末开卷。宜有算法和博弈论基础。三次 assignment 题量小但难度递增。期中只考算法、很难，有学期均分不到 50。期末常有较易计算题、一道可尝试的证明、一道很难的压轴。课上爱互动但不点名，预习更容易跟上。",
+      "extractedFrom": [
+        "post_body"
+      ],
+      "postTitle": "cityu cs sem a 期末成绩评价"
     }
   ],
   "commentSources": [
@@ -74,10 +102,65 @@
       ],
       "postTitle": "有上过CS6382的吗？",
       "commentId": "68a68db00000000030015c5b",
-      "author": "winterspring",
       "likes": 2,
       "role": "supplement"
     }
   ],
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-12-20",
+  "officialNotes": [],
+  "gradeBreakdown": {
+    "homework": "20%",
+    "midterm": "20%",
+    "final": "60%",
+    "group": "无",
+    "other": "In-class 10%（可 +5% bonus）；Assignment 2×5%",
+    "note": "26 Fall 单源拆分；期中按 Quiz 计入。",
+    "confidence": "reported"
+  },
+  "examRecalls": [
+    {
+      "term": "26 Fall",
+      "summary": "单面手写 A4 半开卷。五道大题各 20 分：单调性/Shapley/Core、Hedonic envy 小例、VCG 咖啡蛋糕、选址与市场新题（Nash 与 subconvex）、MMS 分配算法设计。前三道偏套路，后两道费时。回忆可能有记忆或概念理解偏差。",
+      "url": "https://www.xiaohongshu.com/explore/6b2735b9000000000a03fa99?xsec_token=ABmNF6cSKqUpWMV1rWx87pXashoZny2MSbhXItMOhBwG4=",
+      "noteId": "6b2735b9000000000a03fa99",
+      "academicYear": "2026/27 Sem A",
+      "detailLevel": "questions",
+      "questions": [
+        {
+          "prompt": "经典的单调、超可加、Shapley、Core。Core 部分回忆为只判断 Shapley 在不在 Core 里，没有要求算出所有 Core。具体博弈数值未给出。",
+          "missing": "原回忆未给出该题的具体数值或联盟函数。"
+        },
+        {
+          "prompt": "Hedonic。定义和见过的题略有区别：在严格大于之外，还引入等于、大于等于。以及三个 envy 概念。几道小题都是三个人互相嫉妒的小例子。",
+          "options": [
+            "a 严格嫉妒 b，想替代 b 进入 b 的家庭。",
+            "在第一条的基础上，b 的家人也都能接受这个替身变化（大于等于）。",
+            "在第一条的基础上，b 的家人也都更喜欢这个替身变化（严格大于）。"
+          ],
+          "missing": "原回忆未给出具体三人例子的偏好表。"
+        },
+        {
+          "prompt": "经典 VCG，三人抢咖啡和蛋糕。算要付的钱：如果我退出后别人拿到多少，与我未退出时别人拿到多少，这两个差价。第二小题：为什么会有人不满意——预算明明比实际其他两人付的总价更高，却什么也没得到。回忆称与期中和作业同类，只改了数字。",
+          "missing": "原回忆未给出咖啡、蛋糕与三人估值/预算的具体数字。"
+        },
+        {
+          "prompt": "选址与市场新概念题。图为三列：N 人、L 地点、M 市场。每个人 i 连接若干地点 l，每个市场 j 连接若干地点 l。地点 l 到市场 j 的边有 cost c_lj，未连边视为正无穷。每个市场 j 有 value v_j。人可以到地点给市场提供服务。分配方案 s = {s1, …, sn}，T 为被选中的地点集合。市场由 charge 最少的人占据；若多人相同则随机选一个。payoff 等于 charge 减去 cost。第一小问的竞争设定：市场 j 愿意被 charge 的金额为 min{value_j, 第二小的 cost_lj}（对所有属于 T 的 l）。第一小问给了数字例子，要求计算 pure Nash 均衡并证明。",
+          "figure": {
+            "type": "svg",
+            "id": "cs6382-q4",
+            "caption": "按考后回忆重绘，非原卷。图中 ℓ1 到 M1 的 cost 标为 2，ℓ2 到 M2 的 cost 标为 3；回忆注明这两个数值待核对。未连线的 cost 为正无穷。"
+          }
+        },
+        {
+          "prompt": "第四题第二小问：charge 表达式改为 min{value_j, 最小的 cost_lj}（对所有属于 T 的 l）。社会福利函数 W = Σ(v_j − charge_j)，W 只和 T 相关。要求证明 W 对于 T 满足 subconvex。题目给出的定义：若 T 是 S 的子集，另有不属于 S 的 u，则 f(T ∪ {u}) − f(T) ≥ f(S ∪ {u}) − f(S)。",
+          "note": "回忆者的做法是把 u 分三类讨论：给两个 min 都没带来改变、只给一个带来改变、给两个都带来改变。此为考生自述，不是官方解答。"
+        },
+        {
+          "prompt": "MMS，两个小问，都要求设计多项式时间分配算法并说明。n 个人，m 个不可分割资源，多对一。x = {x1, …, xm} 表示每个资源的人数，总和为 n。人 i 若选资源 j，价值为 v_i(j, x_j)，且单调不增：v_i(j, x_j + 1) ≤ v_i(j, x_j)。第一小问：对特定的 i，用什么算法分配 x，使 i 的 MMS 大于等于阈值 t。第二小问：已知每个人的 MMS，用什么算法分配 x，使每个人无论属于哪一个资源，都至少拿到自己的 MMS。",
+          "note": "小问表述来自考生回忆，用了「应该是」。"
+        }
+      ]
+    }
+  ],
+  "resources": []
 }
