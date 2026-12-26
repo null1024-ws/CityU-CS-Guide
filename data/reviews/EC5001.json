@@ -129,14 +129,178 @@
   "lastUpdated": "2026-09-03",
   "officialNotes": [],
   "gradeBreakdown": {
-    "homework": "暂无",
-    "midterm": "暂无",
-    "final": "暂无",
-    "group": "暂无",
-    "other": "",
-    "note": "社区尚未给出可核对的成绩构成。",
-    "confidence": "unknown"
+    "homework": "15%",
+    "midterm": "无",
+    "final": "50%",
+    "group": "25%",
+    "other": "课堂讨论 10%",
+    "note": "依据 CityU 官方课纲；期末 2 小时，且至少要拿到期末满分的 30% 才能及格",
+    "confidence": "reported"
   },
-  "examRecalls": [],
+  "examRecalls": [
+    {
+      "term": "26 Fall",
+      "summary": "共 5 道大题：Tech 部分 3 题（点单系统与 DTD、AI、名词解释），Business 部分 2 题（网络攻击、Tesla 波特五力）。题目按考生回忆的大意整理。",
+      "academicYear": "2026/27 Sem A",
+      "detailLevel": "questions",
+      "questions": [
+        {
+          "prompt": "Tech 部分：线上点单系统。",
+          "parts": [
+            {
+              "prompt": "为一个线上点单系统设计 DTD，会用到表示数量的 *、+、?。",
+              "note": "补充：? 是 0 或 1 个，* 是 0 个或多个，+ 是 1 个或多个，不写就是正好 1 个。"
+            },
+            {
+              "prompt": "你设计的这个 DTD 结构适合什么场景？这样设计好不好？说明理由。"
+            },
+            {
+              "prompt": "给出三个不同的 App（如点单、预订酒店等），判断各自适合做成 Native App、Web App 还是 Hybrid App。"
+            },
+            {
+              "prompt": "为了加快开发进度，打算基于开源项目做二次开发。应该选择哪种开源协议的项目（如 BSD、GNU GPL）？"
+            }
+          ]
+        },
+        {
+          "prompt": "Tech 部分：AI。",
+          "parts": [
+            {
+              "prompt": "欧盟 EU AI Act 对 AI 的定义是什么？写出定义中的三个关键词并分别解释。",
+              "note": "补充：可以从 autonomy（自主性）、adaptiveness（适应性）、inference（推断）三个词作答，见法案第 3 条第 1 款。"
+            },
+            {
+              "prompt": "generative、predictive、agentic AI 分别是什么意思？各举一个商业应用。"
+            }
+          ]
+        },
+        {
+          "prompt": "Tech 部分：名词解释，约 5 个，以下为回忆到的 4 个。",
+          "parts": [
+            {
+              "prompt": "Headless web system"
+            },
+            {
+              "prompt": "Content-based filter"
+            },
+            {
+              "prompt": "Scale down to zero"
+            },
+            {
+              "prompt": "TLD（与 DNS 有关）",
+              "note": "补充：TLD 即 Top-Level Domain，顶级域名。"
+            }
+          ]
+        },
+        {
+          "prompt": "Business 部分：给出一小段文字，描述某公司遇到的多种病毒或攻击。",
+          "parts": [
+            {
+              "prompt": "根据描述，分析这家公司可能遭遇了哪五种 attack。"
+            },
+            {
+              "prompt": "针对这五种 attack，给出两个建议。"
+            }
+          ]
+        },
+        {
+          "prompt": "Business 部分：Tesla。问法与 25 Fall 的 BYD 题相同。",
+          "parts": [
+            {
+              "prompt": "用波特五力模型分析 Tesla。"
+            },
+            {
+              "prompt": "写出 Tesla 的两个 digital 技术和两个 social 技术。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "25 Fall",
+      "summary": "同样分 Tech 和 Business 两部分，据称共 5 道大题，但现有回忆只能分出 4 块，题号不确定。内容来自同学群聊，原整理者和链接不详，已改写整理。",
+      "academicYear": "2025/26 Sem A",
+      "detailLevel": "topics",
+      "questions": [
+        {
+          "prompt": "Tech 部分：小说网站。",
+          "parts": [
+            {
+              "prompt": "用 XML 结构来存小说好不好？"
+            },
+            {
+              "prompt": "为 novel 设计一个 DTD，考到了默认值和枚举。",
+              "missing": "具体字段要求没有记录。"
+            },
+            {
+              "prompt": "小说 App 应该做成 Native App 还是 Web App？"
+            },
+            {
+              "prompt": "给出小说网站的 4 种盈利方式。"
+            },
+            {
+              "prompt": "搜索引擎能抓取到小说内容，怎么解决？"
+            },
+            {
+              "prompt": "作者版权意识不高，把小说版权给了小说网站。现在有导演想改编成电影，这样做可以吗？",
+              "note": "原题里有个英文词没记清，考生也不确定题意。"
+            },
+            {
+              "prompt": "有些作者用 AI 写大纲，再自己补充内容，这可以吗？"
+            },
+            {
+              "prompt": "有些狂热粉丝想知道作者的邮箱来发邮件，或者要求公司代为转发，这样对吗？"
+            }
+          ]
+        },
+        {
+          "prompt": "Tech 部分：概念对比。",
+          "parts": [
+            {
+              "prompt": "SaaS 与 IaaS"
+            },
+            {
+              "prompt": "IP 与 URL"
+            },
+            {
+              "prompt": "Wi-Fi 与蓝牙"
+            },
+            {
+              "prompt": "苹果应用开发技术与安卓应用开发技术"
+            },
+            {
+              "prompt": "HTTP 与 HTML"
+            }
+          ]
+        },
+        {
+          "prompt": "Business 部分：集资网站。",
+          "parts": [
+            {
+              "prompt": "分析一个集资网站的 Canvas 中的几个部分。",
+              "note": "补充：Canvas 应指 Business Model Canvas（商业模式画布）。",
+              "missing": "具体是哪几个部分没有记录。"
+            },
+            {
+              "prompt": "写出这个网站的两个 challenge。",
+              "note": "不确定问的是集资网站还是前面的小说网站。"
+            }
+          ]
+        },
+        {
+          "prompt": "Business 部分：BYD。",
+          "parts": [
+            {
+              "prompt": "用波特五力模型分析 BYD。",
+              "note": "补充：五力是现有竞争者、新进入者的威胁、替代品的威胁、供应商议价能力、买方议价能力。"
+            },
+            {
+              "prompt": "写出 BYD 的两个 digital 技术和两个 social 技术。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "resources": []
 }

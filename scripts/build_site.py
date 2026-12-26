@@ -413,7 +413,7 @@ def render_question_extras(raw) -> tuple[str, str, str, str]:
     note = str(raw.get("note") or "").strip()
     missing = str(raw.get("missing") or "").strip()
     if note:
-        prefix = "" if note.startswith("回忆备注") else "回忆备注："
+        prefix = "" if note.startswith(("回忆备注", "补充：")) else "回忆备注："
         note_html = f'<p class="exam-note">{prefix}{esc(note)}</p>'
     if missing:
         missing_html = f'<p class="exam-missing">缺漏：{esc(missing)}</p>'
