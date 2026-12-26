@@ -216,7 +216,7 @@ tbody tr:last-child td{border-bottom:none}
 .official-notes li{margin:0 0 8px;line-height:1.65}
 .pick-slot{display:inline-flex;width:10px;height:1em;flex:0 0 10px;align-items:center;justify-content:center;vertical-align:middle}
 .pick-dot{display:inline-block;width:7px;height:7px;margin:0;border-radius:50%;background:var(--brand);flex-shrink:0;vertical-align:middle}
-.pick-dot-live{box-shadow:0 0 0 0 rgba(27,54,93,.4);animation:pick-pulse 1.6s ease-out 3}
+.pick-dot-live{box-shadow:0 0 0 0 rgba(27,54,93,.4);animation:pick-pulse 2.4s ease-out infinite}
 @keyframes pick-pulse{0%{box-shadow:0 0 0 0 rgba(27,54,93,.45)}70%{box-shadow:0 0 0 7px rgba(27,54,93,0)}100%{box-shadow:0 0 0 0 rgba(27,54,93,0)}}
 .legend .pick-dot{flex-shrink:0}
 .site-footer{margin-top:56px;padding-top:28px;border-top:1px solid var(--border-soft);font-size:14px;color:var(--stone)}
