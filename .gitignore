@@ -4,7 +4,7 @@ __pycache__/
 .venv/
 venv/
 site/dist/
-data/raw/images/
+data/raw/
 xiaohongshu-cli/
 *.egg-info/
 .DS_Store
